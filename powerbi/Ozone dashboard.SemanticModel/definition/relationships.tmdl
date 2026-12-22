@@ -1,0 +1,8 @@
+relationship 6b03063d-c88a-4efe-85b0-acdbf9fcd459
+	fromColumn: city_year.city_id
+	toColumn: city.city_id
+
+relationship 422851df-e370-47ec-bb27-c852aaa06124
+	fromColumn: station.city_id
+	toColumn: city.city_id
+

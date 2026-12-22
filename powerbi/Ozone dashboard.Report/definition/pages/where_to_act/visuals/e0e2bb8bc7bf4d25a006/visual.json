@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "e0e2bb8bc7bf4d25a006",
+  "position": {
+    "x": 20,
+    "y": 680,
+    "z": 10000,
+    "height": 34,
+    "width": 1240
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Limit (NOM-020-SSA1-2021): 0.051 ppm over 8 h or 0.090 ppm over 1 h. A year counts if at least one station measured 75% of its days. Population: municipalities with a station. Sources: SINAICA (INECC), 2020 Census (INEGI).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#5F6B7A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

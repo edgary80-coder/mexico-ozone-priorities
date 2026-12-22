@@ -1,0 +1,74 @@
+﻿city_id,city,state,region,population,latitude,longitude,stations,sufficient_years,valid_days,coverage,coverage_order,in_ranking,rank,avg_days,avg_pct_over,days_2019,days_2023,change_days,trend,action,action_order
+1,Abasolo,Guanajuato,Central,92040,20.450917,-101.528686,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+2,Aguascalientes,Aguascalientes,North Central,948990,21.878546,-102.293538,4,1,2051,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+3,Apizaco,Tlaxcala,Central,80725,19.409853,-98.150011,1,2,712,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+4,Atitalaquia,Hidalgo,Central,31525,20.06,-99.221944,1,5,1663,Complete (5 years),1,1,9.0,101.0,27.726,120.0,74.0,-46.0,Improved,Reduce ozone,1
+5,Atotonilco,Hidalgo,Central,62470,20.006667,-99.218889,1,5,1599,Complete (5 years),1,1,12.0,93.0,25.513,114.0,52.0,-62.0,Improved,Reduce ozone,1
+6,Baja California Sur,Baja California Sur,North Central,292241,24.153176,-110.308136,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+7,Calpulalpan,Tlaxcala,Central,51172,19.588275,-98.570272,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+8,Celaya,Guanajuato,Central,521169,20.5375,-100.815556,3,5,4390,Complete (5 years),1,1,5.0,130.0,35.68,122.0,89.0,-33.0,Improved,Reduce ozone,1
+9,Chihuahua,Chihuahua,North,937674,28.652222,-106.085556,3,4,2813,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+10,Ciudad Juárez,Chihuahua,North,1512450,31.708664,-106.457611,5,5,3643,Complete (5 years),1,1,6.0,126.0,34.395,166.0,85.0,-81.0,Improved,Reduce ozone,1
+11,Coatzacoalcos,Veracruz de Ignacio de la Llave,South,310698,18.140806,-94.427417,1,1,348,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+12,Colima,Colima,North Central,149762,19.262128,-103.724033,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+13,Cuautla,Morelos,Central,187118,18.812987,-98.955306,1,0,371,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+14,Cuernavaca,Morelos,Central,378476,18.921818,-99.234897,1,3,1578,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+15,Durango,Durango,North Central,688697,24.034472,-104.645028,3,2,1019,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+16,Ensenada,Baja California,North,443807,31.8667,-116.5964,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+17,Guadalajara,Jalisco,North Central,5079762,20.640967,-103.355435,13,5,11761,Complete (5 years),1,1,3.0,154.0,42.261,163.0,231.0,68.0,Worsened,Reduce ozone,1
+18,Guanajuato,Guanajuato,Central,194500,21.017583,-101.257361,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+19,Gómez Palacio,Durango,North Central,372750,25.561569,-103.500167,2,1,542,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+20,Hermosillo,Sonora,North,936263,29.081389,-110.970556,1,1,348,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+21,Huichapan,Hidalgo,Central,47425,20.375111,-99.654444,1,5,1600,Complete (5 years),1,1,16.0,60.0,16.57,142.0,56.0,-86.0,Improved,Reduce ozone,1
+22,Irapuato,Guanajuato,Central,592953,20.666446,-101.352358,3,5,4742,Complete (5 years),1,1,11.0,98.0,26.982,129.0,46.0,-83.0,Improved,Reduce ozone,1
+23,Lerdo,Durango,North Central,163313,25.544667,-103.529083,2,1,438,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+24,León,Guanajuato,Central,1721215,21.108611,-101.68,3,5,4460,Complete (5 years),1,1,17.0,54.0,14.928,49.0,12.0,-37.0,Improved,Reduce ozone,1
+25,Los Mochis (Ahome),Sinaloa,North Central,459310,25.783333,-108.990139,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+26,Mazatlán,Sinaloa,North Central,501441,23.249861,-106.385222,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+27,Mexicali,Baja California,North,1049792,32.631111,-115.478272,5,2,1663,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+28,Minatitlán,Veracruz de Ignacio de la Llave,South,144776,18.005675,-94.555336,1,0,527,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+29,Mineral de la Reforma,Hidalgo,Central,202749,20.057373,-98.718409,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+30,Mixquiahuala de Juárez,Hidalgo,Central,47222,20.230747,-99.214249,1,0,68,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+31,Monclova,Coahuila de Zaragoza,North,237951,26.903278,-101.448,1,2,1019,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+32,Monterrey,Nuevo León,North,4913193,25.73,-100.309722,15,5,17664,Complete (5 years),1,1,8.0,110.0,30.048,101.0,92.0,-9.0,Stable,Reduce ozone,1
+33,Morelia,Michoacán de Ocampo,North Central,849053,19.691978,-101.195,3,0,232,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+34,Mérida,Yucatán,South,995129,20.973272,-89.624811,1,1,1132,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+35,Nogales,Sonora,North,264782,31.293111,-110.952306,1,0,488,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+36,Oaxaca,Oaxaca,South,270955,17.094667,-96.752167,2,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+37,Ocuituco,Morelos,Central,19219,18.8775,-98.775556,1,2,1230,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+38,Pachuca,Hidalgo,Central,314331,20.101667,-98.757361,2,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+39,Piedras Negras,Coahuila de Zaragoza,North,176327,28.707667,-100.5265,1,1,937,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+40,Poza Rica,Veracruz de Ignacio de la Llave,South,189457,20.533483,-97.461081,1,0,305,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+41,Puebla,Puebla,Central,2363860,19.049028,-98.237458,8,5,8036,Complete (5 years),1,1,7.0,118.0,32.394,72.0,130.0,58.0,Worsened,Reduce ozone,1
+42,Purísima del Rincón,Guanajuato,Central,83842,21.040239,-101.876283,1,2,1140,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+43,Querétaro,Querétaro,Central,1262344,20.610597,-100.437597,5,5,6096,Complete (5 years),1,1,10.0,99.0,27.19,151.0,134.0,-17.0,Improved,Reduce ozone,1
+44,Ramos Arizpe,Coahuila de Zaragoza,North,122243,25.539218,-100.947684,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+45,Salamanca,Guanajuato,Central,273417,20.565,-101.198889,3,5,5098,Complete (5 years),1,1,14.0,85.0,23.245,89.0,56.0,-33.0,Improved,Reduce ozone,1
+46,Saltillo,Coahuila de Zaragoza,North,879958,25.421472,-100.996861,1,3,1185,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+47,San Andrés Tuxtla,Veracruz de Ignacio de la Llave,South,162428,18.452536,-95.223147,1,1,367,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+48,San Juan del Rio,Querétaro,Central,297804,20.389961,-99.991728,1,4,1532,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+49,San Luis Potosí,San Luis Potosí,North Central,911908,22.155347,-100.985,4,5,3611,Complete (5 years),1,1,18.0,39.0,10.753,9.0,84.0,75.0,Worsened,Reduce ozone,1
+50,San Luis Río Colorado,Sonora,North,199021,32.466389,-114.768611,1,2,999,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+51,San Luis de la Paz,Guanajuato,Central,128536,21.295861,-100.523306,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+52,San Miguel de Allende,Guanajuato,Central,174615,20.914756,-100.743806,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+53,Silao,Guanajuato,Central,203556,20.947778,-101.425833,1,4,1559,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+54,Tecate,Baja California,North,108440,32.567056,-116.626431,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+55,Tepeapulco,Hidalgo,Central,56245,19.771694,-98.577694,1,5,1599,Complete (5 years),1,1,19.0,29.0,8.0,133.0,2.0,-131.0,Improved,Reduce ozone,1
+56,Tepeji,Hidalgo,Central,90546,19.904972,-99.341583,1,5,1566,Complete (5 years),1,1,4.0,140.0,38.241,136.0,222.0,86.0,Worsened,Reduce ozone,1
+57,Tepic,Nayarit,North Central,425924,21.484936,-104.881329,2,2,1671,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+58,Tijuana,Baja California,North,1922523,32.513481,-116.949112,2,2,980,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+59,Tizayuca,Hidalgo,Central,168302,19.840583,-98.981333,1,5,1680,Complete (5 years),1,1,13.0,93.0,25.508,67.0,73.0,6.0,Stable,Reduce ozone,1
+60,Tlaxcala,Tlaxcala,Central,99896,19.317583,-98.237306,1,0,32,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+61,Toluca,México,Central,1548042,19.27925,-99.620458,8,5,11709,Complete (5 years),1,1,2.0,200.0,54.769,218.0,214.0,-4.0,Stable,Reduce ozone,1
+62,Torreón,Coahuila de Zaragoza,North,720848,25.522694,-103.395806,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+63,Tula,Hidalgo,Central,115107,20.031729,-99.341966,2,0,162,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+64,Tulancingo,Hidalgo,Central,168369,20.08525,-98.366639,1,5,1618,Complete (5 years),1,1,15.0,68.0,18.671,82.0,101.0,19.0,Worsened,Reduce ozone,1
+65,Tuxpan,Veracruz de Ignacio de la Llave,South,154600,20.952467,-97.416906,1,1,381,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+66,Tuxtla Gutiérrez,Chiapas,South,604147,16.753167,-93.114944,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+67,Valle de México,Ciudad de México,Central,14605374,19.418194,-99.11875,30,5,38805,Complete (5 years),1,1,1.0,226.0,61.812,226.0,237.0,11.0,Worsened,Reduce ozone,1
+68,Veracruz,Veracruz de Ignacio de la Llave,South,607209,19.177339,-96.134353,1,0,337,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+69,Villahermosa,Tabasco,South,683607,18.022722,-92.905081,1,1,357,Minimal (1 year),3,0,,,,,,,,Complete monitoring,2
+70,Xalapa,Veracruz de Ignacio de la Llave,South,488531,19.536283,-96.931031,1,3,1274,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2
+71,ZM de Rioverde - Cd Fernández,San Luis Potosí,North Central,97943,21.932256,-99.993042,1,0,125,Insufficient (data with gaps),4,0,,,,,,,,Invest in monitoring,3
+72,Zacatecas,Zacatecas,North Central,211740,22.774286,-102.570266,1,0,0,No validated data,5,0,,,,,,,,Invest in monitoring,3
+73,Zacatepec,Morelos,Central,36094,18.654444,-99.183333,1,3,1501,Partial (2 to 4 years),2,0,,,,,,,,Complete monitoring,2

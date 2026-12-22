@@ -1,0 +1,74 @@
+﻿city,networks,stations,valid_days,avg_pct_days,max_sufficient_stations,sufficient_years,year_list,coverage,in_ranking
+Valle de México,Valle de México,30,38805,70.841,20,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Monterrey,Monterrey,15,17664,64.508,15,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Guadalajara,Guadalajara,13,11761,49.542,7,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Toluca,Toluca,8,11709,80.165,8,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Puebla,Puebla,8,8036,55.018,5,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Querétaro,Zona Metropolitana de Querétaro,5,6096,66.792,5,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Salamanca,Salamanca,3,5098,93.067,3,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Irapuato,Irapuato,3,4742,86.567,3,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+León,León,3,4460,81.42,3,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Celaya,Celaya,3,4390,80.147,3,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Ciudad Juárez,"Ciudad Juárez 2, Municipio de Juárez",5,3643,39.912,4,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+San Luis Potosí,San Luis Potosí Estatal,4,3611,49.425,2,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Tizayuca,Tizayuca,1,1680,92.0,1,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Atitalaquia,Atitalaquia,1,1663,91.08,1,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Tulancingo,Tulancingo,1,1618,88.64,1,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Huichapan,Huichapan,1,1600,87.62,1,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Atotonilco,Atotonilco,1,1599,87.58,1,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Tepeapulco,Tepeapulco,1,1599,87.58,1,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Tepeji,Tepeji,1,1566,85.74,1,5,"2019, 2020, 2021, 2022, 2023",Complete (5 years),True
+Chihuahua,"CHIH1, CHIH2",3,2813,51.347,2,4,"2020, 2021, 2022, 2023",Partial (2 to 4 years),False
+Silao,Silao,1,1559,85.42,1,4,"2020, 2021, 2022, 2023",Partial (2 to 4 years),False
+San Juan del Rio,San Juan del Rio,1,1532,83.92,1,4,"2019, 2021, 2022, 2023",Partial (2 to 4 years),False
+Cuernavaca,Cuernavaca,1,1578,86.44,1,3,"2019, 2020, 2021",Partial (2 to 4 years),False
+Zacatepec,Zacatepec,1,1501,82.22,1,3,"2019, 2020, 2021",Partial (2 to 4 years),False
+Xalapa,Xalapa,1,1274,69.74,1,3,"2019, 2020, 2021",Partial (2 to 4 years),False
+Saltillo,Saltillo,1,1185,64.88,1,3,"2019, 2020, 2021",Partial (2 to 4 years),False
+Tepic,Tepic,2,1671,45.73,1,2,"2019, 2022",Partial (2 to 4 years),False
+Mexicali,"Mexicali, Municipio de Mexicali",5,1663,18.216,1,2,"2020, 2023",Partial (2 to 4 years),False
+Ocuituco,Ocuituco,1,1230,67.34,1,2,"2020, 2021",Partial (2 to 4 years),False
+Purísima del Rincón,Purísima del Rincón,1,1140,62.48,1,2,"2022, 2023",Partial (2 to 4 years),False
+Durango,Durango,3,1019,18.573,1,2,"2020, 2021",Partial (2 to 4 years),False
+Monclova,Monclova,1,1019,55.78,1,2,"2020, 2022",Partial (2 to 4 years),False
+San Luis Río Colorado,San Luis Río Colorado,1,999,54.76,1,2,"2019, 2022",Partial (2 to 4 years),False
+Tijuana,Tijuana,2,980,26.85,2,2,"2019, 2021",Partial (2 to 4 years),False
+Apizaco,Apizaco,1,712,39.02,1,2,"2022, 2023",Partial (2 to 4 years),False
+Aguascalientes,Aguascalientes,4,2051,28.07,1,1,2023,Minimal (1 year),False
+Mérida,Mérida,1,1132,61.98,1,1,2019,Minimal (1 year),False
+Piedras Negras,Piedras Negras,1,937,51.3,1,1,2020,Minimal (1 year),False
+Gómez Palacio,Gómez Palacio,2,542,14.82,1,1,2020,Minimal (1 year),False
+Lerdo,Lerdo,2,438,11.97,1,1,2020,Minimal (1 year),False
+Tuxpan,Tuxpan,1,381,20.88,1,1,2023,Minimal (1 year),False
+San Andrés Tuxtla,San Andrés Tuxtla,1,367,20.12,1,1,2023,Minimal (1 year),False
+Villahermosa,Centro,1,357,19.56,1,1,2019,Minimal (1 year),False
+Coatzacoalcos,Coatzacoalcos,1,348,19.08,1,1,2023,Minimal (1 year),False
+Hermosillo,Hermosillo,1,348,19.06,1,1,2023,Minimal (1 year),False
+Minatitlán,Minatitlán,1,527,28.86,0,0,,Insufficient (data with gaps),False
+Nogales,Nogales,1,488,26.74,0,0,,Insufficient (data with gaps),False
+Cuautla,Cuautla,1,371,20.34,0,0,,Insufficient (data with gaps),False
+Veracruz,Veracruz,1,337,18.48,0,0,,Insufficient (data with gaps),False
+Poza Rica,Poza Rica,1,305,16.7,0,0,,Insufficient (data with gaps),False
+Morelia,Morelia,3,232,4.227,0,0,,Insufficient (data with gaps),False
+Tula,Tula,2,162,4.44,0,0,,Insufficient (data with gaps),False
+ZM de Rioverde - Cd Fernández,ZM de Rioverde - Cd Fernández,1,125,6.84,0,0,,Insufficient (data with gaps),False
+Mixquiahuala de Juárez,Mixquiahuala de Juárez,1,68,3.72,0,0,,Insufficient (data with gaps),False
+Tlaxcala,Tlaxcala,1,32,1.76,0,0,,Insufficient (data with gaps),False
+Abasolo,Abasolo,1,0,0.0,0,0,,No validated data,False
+Baja California Sur,Baja California Sur,1,0,0.0,0,0,,No validated data,False
+Calpulalpan,Calpulalpan,1,0,0.0,0,0,,No validated data,False
+Colima,Colima,1,0,0.0,0,0,,No validated data,False
+Ensenada,Ensenada,1,0,0.0,0,0,,No validated data,False
+Guanajuato,Guanajuato,1,0,0.0,0,0,,No validated data,False
+Los Mochis (Ahome),Los Mochis (Ahome),1,0,0.0,0,0,,No validated data,False
+Mazatlán,Mazatlán,1,0,0.0,0,0,,No validated data,False
+Mineral de la Reforma,Mineral de la Reforma,1,0,0.0,0,0,,No validated data,False
+Oaxaca,Oaxaca,2,0,0.0,0,0,,No validated data,False
+Pachuca,Pachuca,2,0,0.0,0,0,,No validated data,False
+Ramos Arizpe,Ramos Arizpe,1,0,0.0,0,0,,No validated data,False
+San Luis de la Paz,San Luis de la Paz,1,0,0.0,0,0,,No validated data,False
+San Miguel de Allende,San Miguel de Allende,1,0,0.0,0,0,,No validated data,False
+Tecate,Tecate,1,0,0.0,0,0,,No validated data,False
+Torreón,Torreón,1,0,0.0,0,0,,No validated data,False
+Tuxtla Gutiérrez,Tuxtla Gutiérrez,1,0,0.0,0,0,,No validated data,False
+Zacatecas,Zacatecas,1,0,0.0,0,0,,No validated data,False

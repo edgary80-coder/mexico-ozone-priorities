@@ -1,0 +1,98 @@
+table station
+	lineageTag: c9226e02-e8cd-46d4-bde2-6d39370f28a1
+
+	column station_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f0f356f-b067-4b1b-98e7-393afcadbb46
+		summarizeBy: none
+		sourceColumn: station_id
+
+	column code
+		dataType: string
+		lineageTag: 5cc10e63-ca81-47ec-a2fc-4fc73675eaf0
+		summarizeBy: none
+		sourceColumn: code
+
+	column station
+		dataType: string
+		lineageTag: 73dbb6e6-d431-4c9c-bef3-fe57055c1574
+		summarizeBy: none
+		sourceColumn: station
+
+	column network
+		dataType: string
+		lineageTag: 05151427-90a5-477a-8d4e-122189a900ca
+		summarizeBy: none
+		sourceColumn: network
+
+	column city_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 31bdcb8e-5101-469e-acff-5cc304a5039c
+		summarizeBy: none
+		sourceColumn: city_id
+
+	column municipality
+		dataType: string
+		lineageTag: 5655ccd8-aeb0-4271-be2a-c7f770ad9cda
+		summarizeBy: none
+		sourceColumn: municipality
+
+	column state
+		dataType: string
+		lineageTag: b6ef5c76-cf18-4552-957d-94886a66998c
+		summarizeBy: none
+		sourceColumn: state
+
+	column latitude
+		dataType: double
+		lineageTag: 5f912e71-10c5-4b55-8811-9a603e2c66a2
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		lineageTag: 8e10a47d-72d7-40ee-9fbf-6d561724fff8
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column altitude_m
+		dataType: double
+		lineageTag: c6f2ce7e-f565-458a-99b2-2d75d36bc79b
+		summarizeBy: none
+		sourceColumn: altitude_m
+
+	column coord_warning
+		dataType: string
+		lineageTag: a04bb745-f6e7-4ac7-ae54-079ac1935fc9
+		summarizeBy: none
+		sourceColumn: coord_warning
+
+	column sufficient_years
+		dataType: int64
+		formatString: 0
+		lineageTag: f3d63f6d-2ff1-495e-8a0e-4089549ba886
+		summarizeBy: sum
+		sourceColumn: sufficient_years
+
+	column valid_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 16f55574-6a21-42c7-9f5b-4fb053dbfb3c
+		summarizeBy: sum
+		sourceColumn: valid_days
+
+	partition station = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "station.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.TransformColumns(Headers, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"station_id", Int64.Type}, {"code", type text}, {"station", type text}, {"network", type text}, {"city_id", Int64.Type}, {"municipality", type text}, {"state", type text}, {"latitude", type number}, {"longitude", type number}, {"altitude_m", type number}, {"coord_warning", type text}, {"sufficient_years", Int64.Type}, {"valid_days", Int64.Type}}, "en-US")
+				in
+				    Typed
+

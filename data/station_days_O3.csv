@@ -1,0 +1,387 @@
+﻿city,network,station_id,station,year,valid_days,days_over,days_over_2022,pct_over,pct_over_2022
+Aguascalientes,Aguascalientes,32,Secretaría de Medio Ambiente,2023,361,37,0,10.249,0.0
+Apizaco,Apizaco,438,Centro de Salud,2022,290,129,29,44.483,10.0
+Apizaco,Apizaco,438,Centro de Salud,2023,326,185,76,56.748,23.313
+Atitalaquia,Atitalaquia,82,Centro de Salud,2019,337,111,47,32.938,13.947
+Atitalaquia,Atitalaquia,82,Centro de Salud,2020,303,54,10,17.822,3.3
+Atitalaquia,Atitalaquia,82,Centro de Salud,2021,345,149,66,43.188,19.13
+Atitalaquia,Atitalaquia,82,Centro de Salud,2022,351,86,19,24.501,5.413
+Atitalaquia,Atitalaquia,82,Centro de Salud,2023,327,66,8,20.183,2.446
+Atotonilco,Atotonilco,83,Primaria Revolución,2019,317,99,51,31.23,16.088
+Atotonilco,Atotonilco,83,Primaria Revolución,2020,300,82,30,27.333,10.0
+Atotonilco,Atotonilco,83,Primaria Revolución,2021,326,103,41,31.595,12.577
+Atotonilco,Atotonilco,83,Primaria Revolución,2022,343,79,30,23.032,8.746
+Atotonilco,Atotonilco,83,Primaria Revolución,2023,313,45,1,14.377,0.319
+Celaya,Celaya,68,Policía,2019,280,95,19,33.929,6.786
+Celaya,Celaya,68,Policía,2020,276,180,56,65.217,20.29
+Celaya,Celaya,68,Policía,2022,363,55,3,15.152,0.826
+Celaya,Celaya,68,Policía,2023,353,116,20,32.861,5.666
+Celaya,Celaya,69,Tecnológico,2019,349,160,50,45.845,14.327
+Celaya,Celaya,69,Tecnológico,2020,339,163,58,48.083,17.109
+Celaya,Celaya,69,Tecnológico,2021,334,61,1,18.263,0.299
+Celaya,Celaya,69,Tecnológico,2022,278,142,47,51.079,16.906
+Celaya,Celaya,70,San Juanico,2019,315,65,12,20.635,3.81
+Celaya,Celaya,70,San Juanico,2021,296,154,50,52.027,16.892
+Celaya,Celaya,70,San Juanico,2022,358,71,2,19.832,0.559
+Celaya,Celaya,70,San Juanico,2023,343,55,10,16.035,2.915
+Chihuahua,CHIH1,53,SUR,2020,281,60,5,21.352,1.779
+Chihuahua,CHIH1,53,SUR,2023,341,10,0,2.933,0.0
+Chihuahua,CHIH1,54,Centro,2020,353,0,0,0.0,0.0
+Chihuahua,CHIH1,54,Centro,2021,348,7,0,2.011,0.0
+Chihuahua,CHIH1,54,Centro,2022,282,1,0,0.355,0.0
+Chihuahua,CHIH1,54,Centro,2023,277,51,9,18.412,3.249
+Ciudad Juárez,Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2019,360,164,30,45.556,8.333
+Ciudad Juárez,Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2020,352,151,30,42.898,8.523
+Ciudad Juárez,Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2021,308,120,27,38.961,8.766
+Ciudad Juárez,Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2022,302,99,32,32.781,10.596
+Ciudad Juárez,Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2023,320,32,7,10.0,2.188
+Ciudad Juárez,Municipio de Juárez,111,Canales Lira,2022,316,54,11,17.089,3.481
+Ciudad Juárez,Municipio de Juárez,111,Canales Lira,2023,341,77,5,22.581,1.466
+Ciudad Juárez,Municipio de Juárez,112,Advance - Keytronic,2022,352,29,0,8.239,0.0
+Ciudad Juárez,Municipio de Juárez,112,Advance - Keytronic,2023,323,109,17,33.746,5.263
+Ciudad Juárez,Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2022,328,87,14,26.524,4.268
+Ciudad Juárez,Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2023,341,93,6,27.273,1.76
+Coatzacoalcos,Coatzacoalcos,476,Bomberos y Protección Civil Municipal,2023,297,21,5,7.071,1.684
+Cuernavaca,Cuernavaca,134,Cuernavaca 01,2019,362,130,47,35.912,12.983
+Cuernavaca,Cuernavaca,134,Cuernavaca 01,2020,334,174,65,52.096,19.461
+Cuernavaca,Cuernavaca,134,Cuernavaca 01,2021,363,119,42,32.782,11.57
+Durango,Durango,59,IPN,2021,317,0,0,0.0,0.0
+Durango,Durango,60,SRNyMA,2020,302,0,0,0.0,0.0
+Guadalajara,Guadalajara,101,Atemajac,2019,334,117,32,35.03,9.581
+Guadalajara,Guadalajara,102,Centro,2019,319,84,23,26.332,7.21
+Guadalajara,Guadalajara,102,Centro,2021,287,84,31,29.268,10.801
+Guadalajara,Guadalajara,102,Centro,2022,326,107,40,32.822,12.27
+Guadalajara,Guadalajara,102,Centro,2023,325,216,105,66.462,32.308
+Guadalajara,Guadalajara,103,Las Águilas,2019,345,216,122,62.609,35.362
+Guadalajara,Guadalajara,103,Las Águilas,2020,339,131,55,38.643,16.224
+Guadalajara,Guadalajara,103,Las Águilas,2023,330,226,119,68.485,36.061
+Guadalajara,Guadalajara,104,Las Pintas,2019,302,146,86,48.344,28.477
+Guadalajara,Guadalajara,104,Las Pintas,2020,281,137,62,48.754,22.064
+Guadalajara,Guadalajara,104,Las Pintas,2021,293,69,24,23.549,8.191
+Guadalajara,Guadalajara,104,Las Pintas,2023,334,185,91,55.389,27.246
+Guadalajara,Guadalajara,105,Loma Dorada,2019,346,151,26,43.642,7.514
+Guadalajara,Guadalajara,105,Loma Dorada,2023,278,175,63,62.95,22.662
+Guadalajara,Guadalajara,106,Miravalle,2022,314,88,34,28.025,10.828
+Guadalajara,Guadalajara,107,Oblatos,2019,358,135,38,37.709,10.615
+Guadalajara,Guadalajara,109,Tlaquepaque,2019,352,208,138,59.091,39.205
+Guadalajara,Guadalajara,109,Tlaquepaque,2021,317,108,45,34.069,14.196
+Guadalajara,Guadalajara,110,Vallarta,2020,321,155,55,48.287,17.134
+Guadalajara,Guadalajara,110,Vallarta,2021,325,58,11,17.846,3.385
+Guadalajara,Guadalajara,110,Vallarta,2022,310,108,30,34.839,9.677
+Gómez Palacio,Gómez Palacio,430,Parque La Esperanza,2020,342,0,0,0.0,0.0
+Hermosillo,Hermosillo,186,Universidad de Sonora,2023,348,62,8,17.816,2.299
+Huichapan,Huichapan,85,Hospital,2019,333,130,37,39.039,11.111
+Huichapan,Huichapan,85,Hospital,2020,310,58,10,18.71,3.226
+Huichapan,Huichapan,85,Hospital,2021,326,12,0,3.681,0.0
+Huichapan,Huichapan,85,Hospital,2022,322,20,2,6.211,0.621
+Huichapan,Huichapan,85,Hospital,2023,309,47,1,15.21,0.324
+Irapuato,Irapuato,71,Sec. Oficial,2019,326,56,19,17.178,5.828
+Irapuato,Irapuato,71,Sec. Oficial,2020,292,138,49,47.26,16.781
+Irapuato,Irapuato,71,Sec. Oficial,2021,337,68,12,20.178,3.561
+Irapuato,Irapuato,71,Sec. Oficial,2023,336,18,3,5.357,0.893
+Irapuato,Irapuato,72,Bomberos,2019,300,143,61,47.667,20.333
+Irapuato,Irapuato,72,Bomberos,2020,338,191,89,56.509,26.331
+Irapuato,Irapuato,72,Bomberos,2021,319,37,2,11.599,0.627
+Irapuato,Irapuato,72,Bomberos,2022,347,40,4,11.527,1.153
+Irapuato,Irapuato,72,Bomberos,2023,330,65,5,19.697,1.515
+Irapuato,Irapuato,73,Teódula,2019,357,147,57,41.176,15.966
+Irapuato,Irapuato,73,Teódula,2020,359,155,30,43.175,8.357
+Irapuato,Irapuato,73,Teódula,2021,362,79,7,21.823,1.934
+Irapuato,Irapuato,73,Teódula,2022,343,99,11,28.863,3.207
+Lerdo,Lerdo,67,SAGARPA,2020,305,0,0,0.0,0.0
+León,León,74,CICEG - Bomberos,2019,299,29,0,9.699,0.0
+León,León,74,CICEG - Bomberos,2020,340,118,19,34.706,5.588
+León,León,74,CICEG - Bomberos,2021,284,48,8,16.901,2.817
+León,León,74,CICEG - Bomberos,2022,345,86,15,24.928,4.348
+León,León,74,CICEG - Bomberos,2023,336,11,0,3.274,0.0
+León,León,75,Facultad de Medicina,2019,357,73,21,20.448,5.882
+León,León,75,Facultad de Medicina,2020,318,60,0,18.868,0.0
+León,León,75,Facultad de Medicina,2021,362,43,6,11.878,1.657
+León,León,75,Facultad de Medicina,2022,336,21,3,6.25,0.893
+León,León,76,T21,2019,301,31,0,10.299,0.0
+León,León,76,T21,2020,307,97,8,31.596,2.606
+León,León,76,T21,2021,317,41,4,12.934,1.262
+Mexicali,Municipio de Mexicali,437,Centro Cívico,2020,355,88,19,24.789,5.352
+Mexicali,Municipio de Mexicali,437,Centro Cívico,2023,275,75,24,27.273,8.727
+Monclova,Monclova,305,Jurisdicción Sanitaria,2020,288,110,15,38.194,5.208
+Monclova,Monclova,305,Jurisdicción Sanitaria,2022,306,53,1,17.32,0.327
+Monterrey,Monterrey,139,Santa Catarina,2021,322,162,87,50.311,27.019
+Monterrey,Monterrey,139,Santa Catarina,2022,329,119,49,36.17,14.894
+Monterrey,Monterrey,139,Santa Catarina,2023,332,79,24,23.795,7.229
+Monterrey,Monterrey,140,San Bernabé,2021,285,167,66,58.596,23.158
+Monterrey,Monterrey,140,San Bernabé,2022,326,139,54,42.638,16.564
+Monterrey,Monterrey,140,San Bernabé,2023,315,94,28,29.841,8.889
+Monterrey,Monterrey,141,Obispado,2020,289,146,72,50.519,24.913
+Monterrey,Monterrey,141,Obispado,2021,306,107,45,34.967,14.706
+Monterrey,Monterrey,141,Obispado,2022,341,101,30,29.619,8.798
+Monterrey,Monterrey,141,Obispado,2023,335,116,50,34.627,14.925
+Monterrey,Monterrey,142,San Nicolás,2021,302,92,26,30.464,8.609
+Monterrey,Monterrey,142,San Nicolás,2022,336,59,11,17.56,3.274
+Monterrey,Monterrey,142,San Nicolás,2023,323,76,27,23.529,8.359
+Monterrey,Monterrey,143,ITNL,2019,341,119,42,34.897,12.317
+Monterrey,Monterrey,143,ITNL,2020,292,91,26,31.164,8.904
+Monterrey,Monterrey,143,ITNL,2021,330,99,29,30.0,8.788
+Monterrey,Monterrey,143,ITNL,2022,351,104,29,29.63,8.262
+Monterrey,Monterrey,143,ITNL,2023,344,88,35,25.581,10.174
+Monterrey,Monterrey,144,Escobedo,2021,279,68,19,24.373,6.81
+Monterrey,Monterrey,144,Escobedo,2022,339,98,29,28.909,8.555
+Monterrey,Monterrey,144,Escobedo,2023,314,76,24,24.204,7.643
+Monterrey,Monterrey,145,García,2021,338,33,8,9.763,2.367
+Monterrey,Monterrey,145,García,2022,354,143,52,40.395,14.689
+Monterrey,Monterrey,145,García,2023,345,137,51,39.71,14.783
+Monterrey,Monterrey,146,Apodaca,2021,297,21,3,7.071,1.01
+Monterrey,Monterrey,146,Apodaca,2022,346,24,5,6.936,1.445
+Monterrey,Monterrey,146,Apodaca,2023,328,60,15,18.293,4.573
+Monterrey,Monterrey,147,Juárez,2022,333,89,32,26.727,9.61
+Monterrey,Monterrey,147,Juárez,2023,356,61,22,17.135,6.18
+Monterrey,Monterrey,148,San Pedro,2019,355,144,62,40.563,17.465
+Monterrey,Monterrey,148,San Pedro,2020,352,149,67,42.33,19.034
+Monterrey,Monterrey,148,San Pedro,2021,351,133,56,37.892,15.954
+Monterrey,Monterrey,148,San Pedro,2022,351,111,44,31.624,12.536
+Monterrey,Monterrey,148,San Pedro,2023,354,94,35,26.554,9.887
+Monterrey,Monterrey,424,Cadereyta,2019,362,27,4,7.459,1.105
+Monterrey,Monterrey,424,Cadereyta,2021,334,48,11,14.371,3.293
+Monterrey,Monterrey,424,Cadereyta,2022,358,73,30,20.391,8.38
+Monterrey,Monterrey,424,Cadereyta,2023,343,39,18,11.37,5.248
+Monterrey,Monterrey,425,UANL,2021,316,71,23,22.468,7.278
+Monterrey,Monterrey,425,UANL,2022,349,48,18,13.754,5.158
+Monterrey,Monterrey,425,UANL,2023,344,70,25,20.349,7.267
+Monterrey,Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2021,302,119,45,39.404,14.901
+Monterrey,Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2022,349,104,39,29.799,11.175
+Monterrey,Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2023,346,62,24,17.919,6.936
+Monterrey,Monterrey,446,Pesquería,2021,344,52,8,15.116,2.326
+Monterrey,Monterrey,446,Pesquería,2022,346,94,34,27.168,9.827
+Monterrey,Monterrey,446,Pesquería,2023,340,40,9,11.765,2.647
+Monterrey,Monterrey,479,Misión San Juan,2023,291,155,67,53.265,23.024
+Mérida,Mérida,236,SDS01,2019,318,0,0,0.0,0.0
+Ocuituco,Ocuituco,133,Palacio Municipal,2020,347,205,85,59.078,24.496
+Ocuituco,Ocuituco,133,Palacio Municipal,2021,291,159,61,54.639,20.962
+Piedras Negras,Piedras Negras,306,Centro de Rehabilitación DIF,2020,311,0,0,0.0,0.0
+Puebla,Puebla,161,Agua Santa,2020,280,94,37,33.571,13.214
+Puebla,Puebla,161,Agua Santa,2022,358,82,27,22.905,7.542
+Puebla,Puebla,161,Agua Santa,2023,328,25,1,7.622,0.305
+Puebla,Puebla,162,Las Ninfas,2019,352,72,18,20.455,5.114
+Puebla,Puebla,162,Las Ninfas,2020,318,70,13,22.013,4.088
+Puebla,Puebla,162,Las Ninfas,2021,341,144,58,42.229,17.009
+Puebla,Puebla,162,Las Ninfas,2022,317,123,39,38.801,12.303
+Puebla,Puebla,162,Las Ninfas,2023,332,128,23,38.554,6.928
+Puebla,Puebla,163,Benemérito Instituto Normal del Estado,2020,297,176,106,59.259,35.69
+Puebla,Puebla,163,Benemérito Instituto Normal del Estado,2021,339,149,59,43.953,17.404
+Puebla,Puebla,163,Benemérito Instituto Normal del Estado,2022,315,75,13,23.81,4.127
+Puebla,Puebla,163,Benemérito Instituto Normal del Estado,2023,343,117,15,34.111,4.373
+Puebla,Puebla,165,Velódromo,2020,287,129,56,44.948,19.512
+Puebla,Puebla,165,Velódromo,2021,288,102,41,35.417,14.236
+Puebla,Puebla,165,Velódromo,2022,334,174,68,52.096,20.359
+Puebla,Puebla,165,Velódromo,2023,327,167,49,51.07,14.985
+Puebla,Puebla,406,Universidad Tecnológica de Puebla,2019,328,63,26,19.207,7.927
+Puebla,Puebla,406,Universidad Tecnológica de Puebla,2021,336,62,22,18.452,6.548
+Puebla,Puebla,406,Universidad Tecnológica de Puebla,2022,343,71,13,20.7,3.79
+Puebla,Puebla,406,Universidad Tecnológica de Puebla,2023,331,153,45,46.224,13.595
+Purísima del Rincón,Purísima del Rincón,423,Purísima del Rincón,2022,290,7,0,2.414,0.0
+Purísima del Rincón,Purísima del Rincón,423,Purísima del Rincón,2023,331,6,0,1.813,0.0
+Querétaro,Zona Metropolitana de Querétaro,169,Félix Osores,2019,334,138,39,41.317,11.677
+Querétaro,Zona Metropolitana de Querétaro,169,Félix Osores,2020,338,27,0,7.988,0.0
+Querétaro,Zona Metropolitana de Querétaro,169,Félix Osores,2021,325,91,24,28.0,7.385
+Querétaro,Zona Metropolitana de Querétaro,169,Félix Osores,2022,362,66,9,18.232,2.486
+Querétaro,Zona Metropolitana de Querétaro,169,Félix Osores,2023,362,109,32,30.11,8.84
+Querétaro,Zona Metropolitana de Querétaro,408,Carrillo Puerto,2021,354,107,12,30.226,3.39
+Querétaro,Zona Metropolitana de Querétaro,408,Carrillo Puerto,2022,355,111,20,31.268,5.634
+Querétaro,Zona Metropolitana de Querétaro,408,Carrillo Puerto,2023,355,172,62,48.451,17.465
+Querétaro,Zona Metropolitana de Querétaro,450,Corregidora,2021,328,31,2,9.451,0.61
+Querétaro,Zona Metropolitana de Querétaro,450,Corregidora,2022,362,85,11,23.481,3.039
+Querétaro,Zona Metropolitana de Querétaro,450,Corregidora,2023,358,148,32,41.341,8.939
+Querétaro,Zona Metropolitana de Querétaro,454,Josefa Vergara,2022,360,109,22,30.278,6.111
+Querétaro,Zona Metropolitana de Querétaro,454,Josefa Vergara,2023,359,97,29,27.019,8.078
+Querétaro,Zona Metropolitana de Querétaro,460,Epigmenio González,2022,360,122,33,33.889,9.167
+Querétaro,Zona Metropolitana de Querétaro,460,Epigmenio González,2023,363,132,19,36.364,5.234
+Salamanca,Salamanca,77,Cruz roja,2019,342,77,18,22.515,5.263
+Salamanca,Salamanca,77,Cruz roja,2020,363,177,38,48.76,10.468
+Salamanca,Salamanca,77,Cruz roja,2021,342,97,23,28.363,6.725
+Salamanca,Salamanca,77,Cruz roja,2022,335,74,17,22.09,5.075
+Salamanca,Salamanca,77,Cruz roja,2023,350,51,5,14.571,1.429
+Salamanca,Salamanca,78,DIF,2019,330,135,31,40.909,9.394
+Salamanca,Salamanca,78,DIF,2020,352,50,3,14.205,0.852
+Salamanca,Salamanca,78,DIF,2021,337,58,7,17.211,2.077
+Salamanca,Salamanca,78,DIF,2022,304,56,3,18.421,0.987
+Salamanca,Salamanca,78,DIF,2023,336,54,2,16.071,0.595
+Salamanca,Salamanca,79,Nativitas,2019,333,32,2,9.61,0.601
+Salamanca,Salamanca,79,Nativitas,2020,328,132,24,40.244,7.317
+Salamanca,Salamanca,79,Nativitas,2021,353,49,5,13.881,1.416
+Salamanca,Salamanca,79,Nativitas,2022,347,91,16,26.225,4.611
+Salamanca,Salamanca,79,Nativitas,2023,346,54,1,15.607,0.289
+Saltillo,Saltillo,304,Finanzas,2019,331,102,9,30.816,2.719
+Saltillo,Saltillo,304,Finanzas,2020,301,61,5,20.266,1.661
+Saltillo,Saltillo,304,Finanzas,2021,349,83,6,23.782,1.719
+San Andrés Tuxtla,San Andrés Tuxtla,477,Poder Judicial del Estado,2023,327,15,0,4.587,0.0
+San Juan del Rio,San Juan del Rio,410,San Juan del Río,2019,318,97,24,30.503,7.547
+San Juan del Rio,San Juan del Rio,410,San Juan del Río,2021,354,14,1,3.955,0.282
+San Juan del Rio,San Juan del Rio,410,San Juan del Río,2022,358,7,0,1.955,0.0
+San Juan del Rio,San Juan del Rio,410,San Juan del Río,2023,356,44,0,12.36,0.0
+San Luis Potosí,San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2019,352,17,0,4.83,0.0
+San Luis Potosí,San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2020,356,2,0,0.562,0.0
+San Luis Potosí,San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2021,360,21,6,5.833,1.667
+San Luis Potosí,San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2022,330,71,7,21.515,2.121
+San Luis Potosí,San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2023,317,73,9,23.028,2.839
+San Luis Potosí,San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2019,314,0,0,0.0,0.0
+San Luis Potosí,San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2020,362,5,0,1.381,0.0
+San Luis Río Colorado,San Luis Río Colorado,190,San Luis Río Colorado,2019,358,110,13,30.726,3.631
+San Luis Río Colorado,San Luis Río Colorado,190,San Luis Río Colorado,2022,340,56,5,16.471,1.471
+Silao,Silao,80,Hospital General,2020,315,170,74,53.968,23.492
+Silao,Silao,80,Hospital General,2021,363,78,7,21.488,1.928
+Silao,Silao,80,Hospital General,2022,340,95,19,27.941,5.588
+Silao,Silao,80,Hospital General,2023,309,104,25,33.657,8.091
+Tepeapulco,Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2019,294,107,44,36.395,14.966
+Tepeapulco,Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2020,330,10,0,3.03,0.0
+Tepeapulco,Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2021,300,0,0,0.0,0.0
+Tepeapulco,Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2022,328,0,0,0.0,0.0
+Tepeapulco,Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2023,347,2,0,0.576,0.0
+Tepeji,Tepeji,87,Primaria Melchor Ocampo,2019,325,121,66,37.231,20.308
+Tepeji,Tepeji,87,Primaria Melchor Ocampo,2020,299,47,12,15.719,4.013
+Tepeji,Tepeji,87,Primaria Melchor Ocampo,2021,275,65,13,23.636,4.727
+Tepeji,Tepeji,87,Primaria Melchor Ocampo,2022,337,181,54,53.709,16.024
+Tepeji,Tepeji,87,Primaria Melchor Ocampo,2023,330,201,99,60.909,30.0
+Tepic,Tepic,136,Tecnológico de Tepic,2019,297,20,0,6.734,0.0
+Tepic,Tepic,136,Tecnológico de Tepic,2022,310,28,5,9.032,1.613
+Tijuana,Tijuana,46,Laboratorio,2019,357,1,0,0.28,0.0
+Tijuana,Tijuana,47,La Mesa,2019,341,11,1,3.226,0.293
+Tijuana,Tijuana,47,La Mesa,2021,282,1,0,0.355,0.0
+Tizayuca,Tizayuca,96,Biblioteca,2019,352,65,15,18.466,4.261
+Tizayuca,Tizayuca,96,Biblioteca,2020,330,82,21,24.848,6.364
+Tizayuca,Tizayuca,96,Biblioteca,2021,348,135,61,38.793,17.529
+Tizayuca,Tizayuca,96,Biblioteca,2022,349,89,24,25.501,6.877
+Tizayuca,Tizayuca,96,Biblioteca,2023,301,60,6,19.934,1.993
+Toluca,Toluca,123,Ceboruco,2019,353,206,87,58.357,24.646
+Toluca,Toluca,123,Ceboruco,2020,355,182,53,51.268,14.93
+Toluca,Toluca,123,Ceboruco,2021,359,187,72,52.089,20.056
+Toluca,Toluca,123,Ceboruco,2022,335,178,61,53.134,18.209
+Toluca,Toluca,123,Ceboruco,2023,330,165,42,50.0,12.727
+Toluca,Toluca,124,Toluca Centro,2019,351,199,90,56.695,25.641
+Toluca,Toluca,124,Toluca Centro,2020,355,177,37,49.859,10.423
+Toluca,Toluca,124,Toluca Centro,2021,350,162,58,46.286,16.571
+Toluca,Toluca,124,Toluca Centro,2022,301,182,74,60.465,24.585
+Toluca,Toluca,124,Toluca Centro,2023,350,192,51,54.857,14.571
+Toluca,Toluca,125,Metepec,2019,335,247,143,73.731,42.687
+Toluca,Toluca,125,Metepec,2020,329,160,52,48.632,15.805
+Toluca,Toluca,125,Metepec,2021,350,160,65,45.714,18.571
+Toluca,Toluca,125,Metepec,2022,350,177,79,50.571,22.571
+Toluca,Toluca,125,Metepec,2023,343,224,104,65.306,30.321
+Toluca,Toluca,126,Oxtotitlán,2019,335,192,80,57.313,23.881
+Toluca,Toluca,126,Oxtotitlán,2020,350,148,17,42.286,4.857
+Toluca,Toluca,126,Oxtotitlán,2021,339,162,47,47.788,13.864
+Toluca,Toluca,126,Oxtotitlán,2022,323,185,54,57.276,16.718
+Toluca,Toluca,126,Oxtotitlán,2023,356,239,105,67.135,29.494
+Toluca,Toluca,128,San Mateo Atenco,2019,359,188,86,52.368,23.955
+Toluca,Toluca,128,San Mateo Atenco,2020,345,199,68,57.681,19.71
+Toluca,Toluca,128,San Mateo Atenco,2021,351,148,68,42.165,19.373
+Toluca,Toluca,128,San Mateo Atenco,2022,345,162,36,46.957,10.435
+Toluca,Toluca,128,San Mateo Atenco,2023,341,163,38,47.801,11.144
+Toluca,Toluca,456,Almoloya de Juárez,2020,283,129,22,45.583,7.774
+Toluca,Toluca,456,Almoloya de Juárez,2021,292,171,59,58.562,20.205
+Toluca,Toluca,456,Almoloya de Juárez,2022,345,207,61,60.0,17.681
+Toluca,Toluca,456,Almoloya de Juárez,2023,339,202,63,59.587,18.584
+Toluca,Toluca,457,Xonacatlán,2021,347,217,83,62.536,23.919
+Toluca,Toluca,457,Xonacatlán,2022,312,171,58,54.808,18.59
+Toluca,Toluca,458,Calimaya,2022,331,204,86,61.631,25.982
+Toluca,Toluca,458,Calimaya,2023,313,205,101,65.495,32.268
+Tulancingo,Tulancingo,292,Tulancingo,2019,359,81,20,22.563,5.571
+Tulancingo,Tulancingo,292,Tulancingo,2020,293,66,24,22.526,8.191
+Tulancingo,Tulancingo,292,Tulancingo,2021,337,21,2,6.231,0.593
+Tulancingo,Tulancingo,292,Tulancingo,2022,316,45,4,14.241,1.266
+Tulancingo,Tulancingo,292,Tulancingo,2023,313,87,22,27.796,7.029
+Tuxpan,Tuxpan,478,Clínica Hospital ISSSTE,2023,323,6,0,1.858,0.0
+Valle de México,Valle de México,242,Ajusco Medio,2019,286,205,120,71.678,41.958
+Valle de México,Valle de México,242,Ajusco Medio,2023,287,239,181,83.275,63.066
+Valle de México,Valle de México,243,Atizapán,2020,299,126,36,42.14,12.04
+Valle de México,Valle de México,243,Atizapán,2021,315,114,33,36.19,10.476
+Valle de México,Valle de México,243,Atizapán,2022,306,167,80,54.575,26.144
+Valle de México,Valle de México,244,Camarones,2020,298,191,122,64.094,40.94
+Valle de México,Valle de México,244,Camarones,2021,332,144,30,43.373,9.036
+Valle de México,Valle de México,245,Centro de Ciencias de la Atmósfera,2019,297,223,143,75.084,48.148
+Valle de México,Valle de México,245,Centro de Ciencias de la Atmósfera,2020,312,241,174,77.244,55.769
+Valle de México,Valle de México,245,Centro de Ciencias de la Atmósfera,2021,323,247,175,76.471,54.18
+Valle de México,Valle de México,245,Centro de Ciencias de la Atmósfera,2022,348,273,205,78.448,58.908
+Valle de México,Valle de México,245,Centro de Ciencias de la Atmósfera,2023,339,260,187,76.696,55.162
+Valle de México,Valle de México,246,Chalco,2023,300,152,34,50.667,11.333
+Valle de México,Valle de México,248,Cuajimalpa,2019,282,167,87,59.22,30.851
+Valle de México,Valle de México,248,Cuajimalpa,2022,337,208,133,61.721,39.466
+Valle de México,Valle de México,248,Cuajimalpa,2023,342,255,165,74.561,48.246
+Valle de México,Valle de México,249,Cuautitlán,2019,288,176,79,61.111,27.431
+Valle de México,Valle de México,249,Cuautitlán,2021,304,167,76,54.934,25.0
+Valle de México,Valle de México,249,Cuautitlán,2022,314,182,83,57.962,26.433
+Valle de México,Valle de México,249,Cuautitlán,2023,301,166,74,55.15,24.585
+Valle de México,Valle de México,250,FES Acatlán,2019,294,193,107,65.646,36.395
+Valle de México,Valle de México,250,FES Acatlán,2020,311,174,81,55.949,26.045
+Valle de México,Valle de México,250,FES Acatlán,2021,325,189,113,58.154,34.769
+Valle de México,Valle de México,250,FES Acatlán,2022,313,152,61,48.562,19.489
+Valle de México,Valle de México,250,FES Acatlán,2023,334,213,116,63.772,34.731
+Valle de México,Valle de México,252,Iztacalco,2019,291,197,108,67.698,37.113
+Valle de México,Valle de México,252,Iztacalco,2023,308,212,137,68.831,44.481
+Valle de México,Valle de México,253,La Presa,2019,289,115,73,39.792,25.26
+Valle de México,Valle de México,253,La Presa,2021,339,152,68,44.838,20.059
+Valle de México,Valle de México,253,La Presa,2022,321,147,55,45.794,17.134
+Valle de México,Valle de México,253,La Presa,2023,344,147,70,42.733,20.349
+Valle de México,Valle de México,254,Los Laureles,2019,290,142,60,48.966,20.69
+Valle de México,Valle de México,254,Los Laureles,2022,314,160,61,50.955,19.427
+Valle de México,Valle de México,254,Los Laureles,2023,293,170,85,58.02,29.01
+Valle de México,Valle de México,256,Merced,2019,290,184,109,63.448,37.586
+Valle de México,Valle de México,256,Merced,2020,299,189,115,63.211,38.462
+Valle de México,Valle de México,256,Merced,2021,341,192,121,56.305,35.484
+Valle de México,Valle de México,256,Merced,2022,322,178,107,55.28,33.23
+Valle de México,Valle de México,256,Merced,2023,308,173,90,56.169,29.221
+Valle de México,Valle de México,258,Nezahualcóyotl,2020,309,210,107,67.961,34.628
+Valle de México,Valle de México,258,Nezahualcóyotl,2021,282,186,109,65.957,38.652
+Valle de México,Valle de México,258,Nezahualcóyotl,2022,322,228,140,70.807,43.478
+Valle de México,Valle de México,258,Nezahualcóyotl,2023,309,221,130,71.521,42.071
+Valle de México,Valle de México,259,Pedregal,2019,275,221,153,80.364,55.636
+Valle de México,Valle de México,259,Pedregal,2020,305,233,172,76.393,56.393
+Valle de México,Valle de México,259,Pedregal,2021,320,211,142,65.938,44.375
+Valle de México,Valle de México,260,San Agustín,2020,279,122,29,43.728,10.394
+Valle de México,Valle de México,260,San Agustín,2021,275,51,6,18.545,2.182
+Valle de México,Valle de México,260,San Agustín,2022,335,149,69,44.478,20.597
+Valle de México,Valle de México,262,Santa Fe,2020,284,210,149,73.944,52.465
+Valle de México,Valle de México,263,Miguel Hidalgo,2019,293,166,95,56.655,32.423
+Valle de México,Valle de México,263,Miguel Hidalgo,2020,285,194,134,68.07,47.018
+Valle de México,Valle de México,263,Miguel Hidalgo,2021,329,210,146,63.83,44.377
+Valle de México,Valle de México,263,Miguel Hidalgo,2022,330,216,138,65.455,41.818
+Valle de México,Valle de México,263,Miguel Hidalgo,2023,319,233,149,73.041,46.708
+Valle de México,Valle de México,265,Tlahuac,2019,280,209,126,74.643,45.0
+Valle de México,Valle de México,265,Tlahuac,2020,304,223,153,73.355,50.329
+Valle de México,Valle de México,265,Tlahuac,2022,293,195,109,66.553,37.201
+Valle de México,Valle de México,266,Tlalnepantla,2019,284,141,54,49.648,19.014
+Valle de México,Valle de México,266,Tlalnepantla,2020,304,146,51,48.026,16.776
+Valle de México,Valle de México,266,Tlalnepantla,2021,332,176,69,53.012,20.783
+Valle de México,Valle de México,266,Tlalnepantla,2022,306,158,81,51.634,26.471
+Valle de México,Valle de México,266,Tlalnepantla,2023,283,174,86,61.484,30.389
+Valle de México,Valle de México,268,UAM Iztapalapa,2020,301,209,148,69.435,49.169
+Valle de México,Valle de México,268,UAM Iztapalapa,2021,277,183,111,66.065,40.072
+Valle de México,Valle de México,268,UAM Iztapalapa,2022,308,214,132,69.481,42.857
+Valle de México,Valle de México,269,UAM Xochimilco,2019,274,191,103,69.708,37.591
+Valle de México,Valle de México,269,UAM Xochimilco,2020,306,232,166,75.817,54.248
+Valle de México,Valle de México,269,UAM Xochimilco,2021,311,215,124,69.132,39.871
+Valle de México,Valle de México,269,UAM Xochimilco,2022,308,236,170,76.623,55.195
+Valle de México,Valle de México,269,UAM Xochimilco,2023,292,244,187,83.562,64.041
+Valle de México,Valle de México,270,Villa de las Flores,2019,275,149,37,54.182,13.455
+Valle de México,Valle de México,270,Villa de las Flores,2020,298,174,82,58.389,27.517
+Valle de México,Valle de México,270,Villa de las Flores,2022,323,205,85,63.467,26.316
+Valle de México,Valle de México,270,Villa de las Flores,2023,308,238,115,77.273,37.338
+Valle de México,Valle de México,271,Xalostoc,2019,288,108,38,37.5,13.194
+Valle de México,Valle de México,300,Benito Juárez,2020,303,189,101,62.376,33.333
+Valle de México,Valle de México,300,Benito Juárez,2021,329,218,145,66.261,44.073
+Valle de México,Valle de México,300,Benito Juárez,2022,314,223,152,71.019,48.408
+Valle de México,Valle de México,300,Benito Juárez,2023,335,236,129,70.448,38.507
+Valle de México,Valle de México,302,Gustavo A. Madero,2019,291,220,132,75.601,45.361
+Valle de México,Valle de México,302,Gustavo A. Madero,2021,321,217,134,67.601,41.745
+Valle de México,Valle de México,302,Gustavo A. Madero,2022,336,213,113,63.393,33.631
+Valle de México,Valle de México,431,FES Aragón,2020,298,214,118,71.812,39.597
+Valle de México,Valle de México,431,FES Aragón,2022,333,227,130,68.168,39.039
+Valle de México,Valle de México,431,FES Aragón,2023,316,122,40,38.608,12.658
+Valle de México,Valle de México,432,Santiago Acahualtepec,2020,289,201,128,69.55,44.291
+Valle de México,Valle de México,432,Santiago Acahualtepec,2021,312,148,38,47.436,12.179
+Valle de México,Valle de México,432,Santiago Acahualtepec,2022,290,193,114,66.552,39.31
+Villahermosa,Centro,192,Instituto Tecnológico de Villahermosa,2019,326,19,0,5.828,0.0
+Xalapa,Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2019,345,0,0,0.0,0.0
+Xalapa,Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2020,343,10,0,2.915,0.0
+Xalapa,Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2021,333,25,2,7.508,0.601
+Zacatepec,Zacatepec,135,Tecnológico de Zacatepec,2019,337,244,109,72.404,32.344
+Zacatepec,Zacatepec,135,Tecnológico de Zacatepec,2020,349,222,81,63.61,23.209
+Zacatepec,Zacatepec,135,Tecnológico de Zacatepec,2021,359,232,78,64.624,21.727

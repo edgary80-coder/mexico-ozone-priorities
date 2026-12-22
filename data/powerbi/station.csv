@@ -1,0 +1,182 @@
+﻿station_id,code,station,network,city_id,municipality,state,latitude,longitude,altitude_m,coord_warning,sufficient_years,valid_days
+356,ABA,Presidencia Municipal,Abasolo,1,Abasolo,Guanajuato,20.450916666667,-101.52868611111,,,0,0
+31,CBT,CBTIS,Aguascalientes,2,Aguascalientes,Aguascalientes,21.873311111111,-102.32080277778,1850.0,,0,208
+33,CEN,Centro,Aguascalientes,2,Aguascalientes,Aguascalientes,21.883780555556,-102.295825,1883.0,,0,296
+303,IED,Instituto Educativo,Aguascalientes,2,Aguascalientes,Aguascalientes,21.903277777778,-102.27611111111,1865.0,,0,649
+32,SMA,Secretaría de Medio Ambiente,Aguascalientes,2,Aguascalientes,Aguascalientes,21.84525,-102.29125,1877.0,,1,898
+438,CSA,Centro de Salud,Apizaco,3,Apizaco,Tlaxcala,19.409853333333,-98.150011111111,,,2,712
+82,ATI,Centro de Salud,Atitalaquia,4,Atitalaquia,Hidalgo,20.06,-99.221944444444,,,5,1663
+83,ATO,Primaria Revolución,Atotonilco,5,Atotonilco de Tula,Hidalgo,20.006666666667,-99.218888888889,,,5,1599
+491,CM1,Junta Estatal de Caminos,Baja California Sur,6,La Paz,Baja California Sur,24.153176388889,-110.30813583333,25.0,,0,0
+221,CAL,Calpulalpan,Calpulalpan,7,Calpulalpan,Tlaxcala,19.588275,-98.570272222222,,,0,0
+68,POL,Policía,Celaya,8,Celaya,Guanajuato,20.5175,-100.81555555556,1760.0,,4,1480
+70,SJ,San Juanico,Celaya,8,Celaya,Guanajuato,20.5375,-100.83972222222,1760.0,,4,1419
+69,TEC,Tecnológico,Celaya,8,Celaya,Guanajuato,20.545277777778,-100.80694444444,1760.0,,4,1491
+55,CIMAV,CIMAV,CHIH2,9,Chihuahua,Chihuahua,28.716083333333,-106.13330555556,,,0,0
+54,CEN,Centro,CHIH1,9,Chihuahua,Chihuahua,28.652222222222,-106.08555555556,1450.0,,4,1501
+53,SUR,SUR,CHIH1,9,Chihuahua,Chihuahua,28.632775,-106.03886694444,1400.0,,2,1312
+112,ADV,Advance - Keytronic,Municipio de Juárez,10,Juárez,Chihuahua,31.689722222222,-106.45972222222,1175.0,,2,675
+111,CLB,Canales Lira,Municipio de Juárez,10,Juárez,Chihuahua,31.735788888889,-106.45761111111,,,2,657
+482,UACJ,Clínica de Nutrición,Municipio de Juárez,10,Juárez,Chihuahua,31.655,-106.46638888889,1147.0,,0,0
+428,IIT,Instituto de Ingeniería y Tecnología,Ciudad Juárez 2,10,Juárez,Chihuahua,31.743333333333,-106.43166666667,1127.0,,5,1642
+448,PTN,Planta de Tratamiento de Aguas Residuales Norte,Municipio de Juárez,10,Juárez,Chihuahua,31.708663888889,-106.37323611111,,,2,669
+476,CTZ-05,Bomberos y Protección Civil Municipal,Coatzacoalcos,11,Coatzacoalcos,Veracruz de Ignacio de la Llave,18.140805555556,-94.427416666667,100.0,,1,348
+57,TEC,Tecnologico,Colima,12,Villa de Álvarez,Colima,19.262127777778,-103.72403333333,504.0,,0,0
+132,PMNC,Palacio Municipal Cuautla,Cuautla,13,Cuautla,Morelos,18.812986944444,-98.955305833333,1330.0,,0,371
+134,PGO,Cuernavaca 01,Cuernavaca,14,Cuernavaca,Morelos,18.921817777778,-99.234896666667,1480.0,,3,1578
+59,IPN,IPN,Durango,15,Durango,Durango,24.051555555556,-104.61136111111,,,1,576
+58,ITD,ITD,Durango,15,Durango,Durango,24.034472222222,-104.64502777778,,,0,141
+60,SRN,SRNyMA,Durango,15,Durango,Durango,24.026777777778,-104.692975,,,1,302
+504,SPABC20,Ensenada,Ensenada,16,Ensenada,Baja California,32.603177777778,-115.39135,30.0,"Coordinates fall next to Mexicali, not in Ensenada",0,0
+101,ATM,Atemajac,Guadalajara,17,Zapopan,Jalisco,20.719673888889,-103.35543472222,1563.0,,1,883
+102,CEN,Centro,Guadalajara,17,Guadalajara,Jalisco,20.673764722222,-103.33333611111,1582.0,,4,1452
+492,COU,Country,Guadalajara,17,Guadalajara,Jalisco,20.698071111111,-103.35811861111,1640.0,,0,0
+104,PIN,Las Pintas,Guadalajara,17,El Salto,Jalisco,20.576823888889,-103.32652861111,1670.0,,4,1458
+103,AGU,Las Águilas,Guadalajara,17,Zapopan,Jalisco,20.631268055556,-103.41643083333,1633.0,,3,1264
+105,LDO,Loma Dorada,Guadalajara,17,Tonalá,Jalisco,20.629294722222,-103.25694444444,1645.0,,2,1245
+106,MIR,Miravalle,Guadalajara,17,Guadalajara,Jalisco,20.614444444444,-103.34333333333,1622.0,,1,1097
+107,OBL,Oblatos,Guadalajara,17,Guadalajara,Jalisco,20.700538611111,-103.29661666667,1698.0,,1,861
+494,SAN,Santa Anita,Guadalajara,17,San Pedro Tlaquepaque,Jalisco,20.551970277778,-103.44725583333,1595.0,,0,0
+108,SFE,Santa Fe,Guadalajara,17,Tlajomulco de Zúñiga,Jalisco,20.529149444444,-103.37717944444,1541.0,,0,812
+493,SMT,Santa Margarita,Guadalajara,17,Zapopan,Jalisco,20.723836111111,-103.43176777778,1650.0,,0,0
+109,TLA,Tlaquepaque,Guadalajara,17,San Pedro Tlaquepaque,Jalisco,20.640966666667,-103.31259194444,1622.0,,2,1307
+110,VAL,Vallarta,Guadalajara,17,Guadalajara,Jalisco,20.680193055556,-103.39855138889,1640.0,,3,1382
+359,UG-B,Universidad Gto Sede Belen,Guanajuato,18,Guanajuato,Guanajuato,21.017583333333,-101.25736111111,,,0,0
+65,CAM,Campestre,Gómez Palacio,19,Gómez Palacio,Durango,25.551222222222,-103.50252777778,,,0,50
+430,ESP,Parque La Esperanza,Gómez Palacio,19,Gómez Palacio,Durango,25.571916666667,-103.49780555556,,,1,492
+186,USO,Universidad de Sonora,Hermosillo,20,Hermosillo,Sonora,29.081388888889,-110.97055555556,,,1,348
+85,HUI,Hospital,Huichapan,21,Huichapan,Hidalgo,20.375111111111,-99.654444444444,,,5,1600
+72,BOM,Bomberos,Irapuato,22,Irapuato,Guanajuato,21.118055555556,-101.60216666667,1724.0,"Coordinates fall in León, not in Irapuato",5,1634
+71,SEC,Sec. Oficial,Irapuato,22,Irapuato,Guanajuato,20.674836111111,-101.35582777778,1724.0,,4,1485
+73,TEO,Teódula,Irapuato,22,Irapuato,Guanajuato,20.658055555556,-101.34888888889,1724.0,,4,1623
+67,SAG,SAGARPA,Lerdo,23,Lerdo,Durango,25.539138888889,-103.52336111111,,,1,438
+342,LE,Tecnológico Lerdo,Lerdo,23,Lerdo,Durango,25.550194444444,-103.53480555556,,,0,0
+74,CC,CICEG - Bomberos,León,24,León,Guanajuato,21.103055555556,-101.63611111111,1804.0,,5,1604
+75,FM,Facultad de Medicina,León,24,León,Guanajuato,21.133333333333,-101.68,1804.0,,4,1482
+76,T21,T21,León,24,León,Guanajuato,21.108611111111,-101.68861111111,1804.0,,3,1374
+181,ELM1,DIF Municipal,Los Mochis (Ahome),25,Ahome,Sinaloa,25.783333333333,-108.99013888889,,,0,0
+179,EMZT1,Junta Municipal de Agua Potable,Mazatlán,26,Mazatlán,Sinaloa,23.249861111111,-106.38522222222,,,0,0
+41,SPABC19,CESPM,Mexicali,27,Mexicali,Baja California,32.603638888889,-115.48594444444,5.0,,0,0
+39,SPABC14,COBACH,Mexicali,27,Mexicali,Baja California,32.639722222222,-115.50638888889,3.0,,0,232
+437,PMN,Centro Cívico,Municipio de Mexicali,27,Mexicali,Baja California,32.640027777778,-115.47463888889,,,2,1162
+499,CM,Comandancia Anáhuac,Municipio de Mexicali,27,Mexicali,Baja California,32.6098,-115.47827194444,9.0,,0,0
+371,SPABC12,UABC,Mexicali,27,Mexicali,Baja California,32.631111111111,-115.44513888889,,,0,269
+234,MIN-01,Instituto Tecnológico de Minatitlán,Minatitlán,28,Minatitlán,Veracruz de Ignacio de la Llave,18.005675,-94.555336111111,22.0,,0,527
+495,MRE,Mineral de la Reforma,Mineral de la Reforma,29,Mineral de la Reforma,Hidalgo,20.057373436111,-98.718409488889,2377.0,,0,0
+487,PAN,Primaria Amado Nervo,Mixquiahuala de Juárez,30,Mixquiahuala de Juárez,Hidalgo,20.230746944444,-99.214248888889,2600.0,,0,68
+305,JUR,Jurisdicción Sanitaria,Monclova,31,Monclova,Coahuila de Zaragoza,26.903277777778,-101.448,,,2,1019
+146,NE2,Apodaca,Monterrey,32,Apodaca,Nuevo León,25.777222222222,-100.18833333333,432.0,,3,1010
+424,SE3,Cadereyta,Monterrey,32,Cadereyta Jiménez,Nuevo León,25.600883333333,-99.995311111111,336.0,,4,1653
+144,N,Escobedo,Monterrey,32,General Escobedo,Nuevo León,25.799088888889,-100.327075,528.0,,3,932
+145,NO2,García,Monterrey,32,García,Nuevo León,25.800411111111,-100.58487777778,716.0,,3,1160
+143,SE,ITNL,Monterrey,32,Guadalupe,Nuevo León,25.665455555556,-100.24345833333,492.0,,5,1658
+147,SE2,Juárez,Monterrey,32,Juárez,Nuevo León,25.646111111111,-100.09555555556,387.0,,2,901
+479,NO3,Misión San Juan,Monterrey,32,García,Nuevo León,25.784941666667,-100.46339166667,608.0,,1,317
+141,CE,Obispado,Monterrey,32,Monterrey,Nuevo León,25.675975,-100.33838055556,560.0,,4,1499
+446,NE3,Pesquería,Monterrey,32,Pesquería,Nuevo León,25.790555555556,-100.07852777778,,,3,1145
+426,SUR,Preparatoria ITESM Eugenio Garza Lagüera,Monterrey,32,Monterrey,Nuevo León,25.617905555556,-100.27512222222,617.0,,3,1042
+140,NO,San Bernabé,Monterrey,32,Monterrey,Nuevo León,25.762966666667,-100.36950277778,571.0,,3,960
+142,NE,San Nicolás,Monterrey,32,San Nicolás de los Garza,Nuevo León,25.744991666667,-100.25309444444,476.0,,3,1092
+148,SO2,San Pedro,Monterrey,32,San Pedro Garza García,Nuevo León,25.665277777778,-100.41277777778,636.0,,5,1763
+139,SO,Santa Catarina,Monterrey,32,Santa Catarina,Nuevo León,25.675722222222,-100.45836111111,694.0,,3,1458
+425,N2,UANL,Monterrey,32,San Nicolás de los Garza,Nuevo León,25.73,-100.30972222222,517.0,,3,1074
+131,LAB,Laboratorio de Salud,Morelia,33,Morelia,Michoacán de Ocampo,19.691977777778,-101.15547222222,1942.0,,0,0
+388,ECH,Palacio Municipal,Morelia,33,Morelia,Michoacán de Ocampo,19.701388888889,-101.195,,,0,232
+129,ECU,Universidad Michoacana de San Nicolás Hidalgo,Morelia,33,Morelia,Michoacán de Ocampo,19.690461111111,-101.20478888889,,,0,0
+236,CEN,SDS01,Mérida,34,Mérida,Yucatán,20.973272222222,-89.624811111111,8.0,,1,1132
+187,TEC,Instituto Tecnológico de Nogales,Nogales,35,Nogales,Sonora,31.293111111111,-110.95230555556,,,0,488
+297,CHO,Casa Hogar,Oaxaca,36,Oaxaca de Juárez,Oaxaca,17.094666666667,-96.752166666667,,,0,0
+160,CED,Centro de Educación Artística,Oaxaca,36,Oaxaca de Juárez,Oaxaca,16.699340277778,-96.866455,,Coordinates fall 40 km south of the city of Oaxaca,0,0
+133,PMNO,Palacio Municipal,Ocuituco,37,Ocuituco,Morelos,18.8775,-98.775555555556,2220.0,,2,1230
+95,ITP,Instituto Tecnológico de Pachuca,Pachuca,38,Pachuca de Soto,Hidalgo,20.085277777778,-98.774166666667,2380.0,,0,0
+501,PIZ,Primaria Ignacio Zaragoza,Pachuca,38,Pachuca de Soto,Hidalgo,20.118055555556,-98.740555555556,2393.0,,0,0
+306,DIF,Centro de Rehabilitación DIF,Piedras Negras,39,Piedras Negras,Coahuila de Zaragoza,28.707666666667,-100.5265,,,1,937
+291,PR-03,USBI UV Poza Rica,Poza Rica,40,Poza Rica de Hidalgo,Veracruz de Ignacio de la Llave,20.533483333333,-97.461080555556,,,0,305
+161,STA,Agua Santa,Puebla,41,Puebla,Puebla,18.987583333333,-98.250388888889,2115.0,,3,1434
+484,ATL,Atlixco,Puebla,41,Atlixco,Puebla,18.920673,-98.420996,1834.0,,0,105
+163,BINE,Benemérito Instituto Normal del Estado,Puebla,41,Puebla,Puebla,19.062722222222,-98.224527777778,,,4,1514
+162,NIN,Las Ninfas,Puebla,41,Puebla,Puebla,19.041388888889,-98.214222222222,2144.0,,5,1660
+485,SMT,San Martín Texmelucan,Puebla,41,San Martín Texmelucan,Puebla,19.3076,-98.416398,2265.0,,0,109
+483,TEH,Tehuacán,Puebla,41,Tehuacán,Puebla,18.469919833333,-97.39328,1600.0,,0,143
+406,UTP,Universidad Tecnológica de Puebla,Puebla,41,Puebla,Puebla,19.056666666667,-98.151722222222,,,4,1579
+165,VEL,Velódromo,Puebla,41,Coronango,Puebla,19.115858055556,-98.277487222222,,,4,1492
+423,PUR,Purísima del Rincón,Purísima del Rincón,42,Purísima del Rincón,Guanajuato,21.040238888889,-101.87628333333,,,2,1140
+408,CAP,Carrillo Puerto,Zona Metropolitana de Querétaro,43,Querétaro,Querétaro,20.610597222222,-100.43759722222,,,3,1213
+450,COR,Corregidora,Zona Metropolitana de Querétaro,43,Corregidora,Querétaro,20.552563888889,-100.44580555556,1813.0,,3,1373
+460,EPG,Epigmenio González,Zona Metropolitana de Querétaro,43,Querétaro,Querétaro,20.627538888889,-100.40862222222,1840.0,,2,904
+169,FEO,Félix Osores,Zona Metropolitana de Querétaro,43,Querétaro,Querétaro,20.636819444444,-100.46388333333,1861.0,,5,1721
+454,JOV,Josefa Vergara,Zona Metropolitana de Querétaro,43,Querétaro,Querétaro,20.565863888889,-100.38918611111,1500.0,,2,885
+486,SMU,Servicios Municipales,Ramos Arizpe,44,Ramos Arizpe,Coahuila de Zaragoza,25.539218,-100.94768383333,1412.0,,0,0
+77,CR,Cruz roja,Salamanca,45,Salamanca,Guanajuato,20.578611111111,-101.19888888889,1721.0,,5,1732
+78,DIF,DIF,Salamanca,45,Salamanca,Guanajuato,20.558055555556,-101.20472222222,1721.0,,5,1659
+79,NAT,Nativitas,Salamanca,45,Salamanca,Guanajuato,20.565,-101.18805555556,1721.0,,5,1707
+304,FIN,Finanzas,Saltillo,46,Saltillo,Coahuila de Zaragoza,25.421472222222,-100.99686111111,,,3,1185
+477,SAT-06,Poder Judicial del Estado,San Andrés Tuxtla,47,San Andrés Tuxtla,Veracruz de Ignacio de la Llave,18.452536111111,-95.223147222222,360.0,,1,367
+410,SJR,San Juan del Río,San Juan del Rio,48,San Juan del Río,Querétaro,20.389961111111,-99.991727777778,,,4,1532
+174,BIB,Biblioteca,San Luis Potosí Estatal,49,San Luis Potosí,San Luis Potosí,22.174222222222,-100.99308333333,,,0,952
+172,DIF,DIF,San Luis Potosí Estatal,49,San Luis Potosí,San Luis Potosí,22.13175,-100.97691666667,,,0,0
+427,PRIM,Escuela Primaria 1° de mayo,San Luis Potosí Estatal,49,San Luis Potosí,San Luis Potosí,22.159444444444,-100.95333333333,1861.0,,2,944
+171,IPAC,Industriales Potosinos Asociados,San Luis Potosí Estatal,49,San Luis Potosí,San Luis Potosí,22.15125,-100.99611111111,,,5,1715
+190,SLR,San Luis Río Colorado,San Luis Río Colorado,50,San Luis Río Colorado,Sonora,32.466388888889,-114.76861111111,44.0,,2,999
+358,SLP,Presidencia Municipal,San Luis de la Paz,51,San Luis de la Paz,Guanajuato,21.295861111111,-100.52330555556,,,0,0
+352,PRE-SMA,Presidencia Municipal,San Miguel de Allende,52,San Miguel de Allende,Guanajuato,20.914755555556,-100.74380555556,,,0,0
+80,HG,Hospital General,Silao,53,Silao de la Victoria,Guanajuato,20.947777777778,-101.42583333333,1780.0,,4,1559
+503,SPABC23,Tecate,Tecate,54,Tecate,Baja California,32.567055555556,-116.62643055556,3.0,,0,0
+84,TEP,Estación de Bomberos de Cd. Sahagún,Tepeapulco,55,Tepeapulco,Hidalgo,19.771694444444,-98.577694444444,,,5,1599
+87,TPJ,Primaria Melchor Ocampo,Tepeji,56,Tepeji del Río de Ocampo,Hidalgo,19.904972222222,-99.341583333333,,,5,1566
+136,TEC,Tecnológico de Tepic,Tepic,57,Tepic,Nayarit,21.478177777778,-104.86774166667,,,2,1255
+480,UAN,Universidad,Tepic,57,Tepic,Nayarit,21.491694444444,-104.89491666667,936.0,,0,416
+47,SPABC03,La Mesa,Tijuana,58,Tijuana,Baja California,32.4975,-116.97694444444,72.0,,2,623
+46,SPABC21,Laboratorio,Tijuana,58,Tijuana,Baja California,32.529461111111,-116.92128055556,120.0,,1,357
+96,TIZ,Biblioteca,Tizayuca,59,Tizayuca,Hidalgo,19.840583333333,-98.981333333333,,,5,1680
+220,PGO,Palacio de Gobierno,Tlaxcala,60,Tlaxcala,Tlaxcala,19.317583333333,-98.237305555556,,,0,32
+456,AJ,Almoloya de Juárez,Toluca,61,Almoloya de Juárez,México,19.370438888889,-99.75275,,,4,1259
+458,CA,Calimaya,Toluca,61,Calimaya,México,19.192694444444,-99.586158333333,,,2,699
+123,CB,Ceboruco,Toluca,61,Toluca,México,19.260305555556,-99.645722222222,2687.0,,5,1732
+125,MT,Metepec,Toluca,61,Metepec,México,19.270194444444,-99.595194444444,2620.0,,5,1707
+126,OX,Oxtotitlán,Toluca,61,Toluca,México,19.283444444444,-99.683488888889,2711.0,,5,1703
+128,SM,San Mateo Atenco,Toluca,61,San Mateo Atenco,México,19.280416666667,-99.541666666667,2588.0,,5,1741
+124,CE,Toluca Centro,Toluca,61,Toluca,México,19.278083333333,-99.656416666667,2731.0,,5,1707
+457,XO,Xonacatlán,Toluca,61,Xonacatlán,México,19.399422222222,-99.530555555556,,,2,1161
+56,CNP,CONALEP,Torreón,62,Torreón,Coahuila de Zaragoza,25.522694444444,-103.39580555556,,,0,0
+502,PVC,Primaria Venustiano Carranza,Tula,63,Tula de Allende,Hidalgo,20.054955675,-99.340165277778,2020.0,,0,0
+442,UTTT,Universidad Tecnológica de Tula Tepeji,Tula,63,Tula de Allende,Hidalgo,20.008503055556,-99.343765833333,,,0,162
+292,TLN,Tulancingo,Tulancingo,64,Tulancingo de Bravo,Hidalgo,20.08525,-98.366638888889,,,5,1618
+478,TUX-07,Clínica Hospital ISSSTE,Tuxpan,65,Tuxpan,Veracruz de Ignacio de la Llave,20.952466666667,-97.416905555556,10.0,,1,381
+50,PMN,Palacio Municipal,Tuxtla Gutiérrez,66,Tuxtla Gutiérrez,Chiapas,16.753166666667,-93.114944444444,,,0,0
+240,ACO,Acolman,Valle de México,67,Acolman,México,19.635555555556,-98.911944444444,2198.0,,0,986
+242,AJM,Ajusco Medio,Valle de México,67,Tlalpan,Ciudad de México,19.272222222222,-99.207777777778,2619.0,,2,847
+243,ATI,Atizapán,Valle de México,67,Atizapán de Zaragoza,México,19.577222222222,-99.254166666667,2341.0,,3,1336
+300,BJU,Benito Juárez,Valle de México,67,Benito Juárez,Ciudad de México,19.371666666667,-99.159166666667,2250.0,,4,1526
+244,CAM,Camarones,Valle de México,67,Azcapotzalco,Ciudad de México,19.468611111111,-99.17,2233.0,,2,1305
+245,CCA,Centro de Ciencias de la Atmósfera,Valle de México,67,Coyoacán,Ciudad de México,19.326388888889,-99.176111111111,2294.0,,5,1619
+246,CHO,Chalco,Valle de México,67,Chalco,México,19.267222222222,-98.886111111111,2253.0,,1,916
+248,CUA,Cuajimalpa,Valle de México,67,Cuajimalpa de Morelos,Ciudad de México,19.365555555556,-99.291944444444,2704.0,,3,1366
+249,CUT,Cuautitlán,Valle de México,67,Tepotzotlán,México,19.646666666667,-99.210277777778,2263.0,,4,1471
+250,FAC,FES Acatlán,Valle de México,67,Naucalpan de Juárez,México,19.4825,-99.243611111111,2299.0,,5,1577
+431,FAR,FES Aragón,Valle de México,67,Nezahualcóyotl,México,19.473691944444,-99.046175833333,2230.0,,3,1439
+302,GAM,Gustavo A. Madero,Valle de México,67,Gustavo A. Madero,Ciudad de México,19.482777777778,-99.094722222222,2227.0,,3,1445
+251,HGM,Hospital General de México,Valle de México,67,Cuauhtémoc,Ciudad de México,19.411666666667,-99.152222222222,,,0,607
+252,IZT,Iztacalco,Valle de México,67,Iztacalco,Ciudad de México,19.384444444444,-99.117777777778,2238.0,,2,1227
+253,LPR,La Presa,Valle de México,67,Tlalnepantla de Baz,México,19.535,-99.117777777778,2302.0,,4,1490
+254,LLA,Los Laureles,Valle de México,67,Ecatepec de Morelos,México,19.578888888889,-99.039722222222,,,3,1249
+256,MER,Merced,Valle de México,67,Venustiano Carranza,Ciudad de México,19.424722222222,-99.119722222222,2245.0,,5,1560
+263,MGH,Miguel Hidalgo,Valle de México,67,Miguel Hidalgo,Ciudad de México,19.404,-99.202722222222,2366.0,,5,1556
+258,NEZ,Nezahualcóyotl,Valle de México,67,Nezahualcóyotl,México,19.393888888889,-99.028333333333,2235.0,,4,1478
+259,PED,Pedregal,Valle de México,67,Álvaro Obregón,Ciudad de México,19.325277777778,-99.204166666667,2326.0,,3,1438
+260,SAG,San Agustín,Valle de México,67,Ecatepec de Morelos,México,19.533055555556,-99.030555555556,2241.0,,3,1351
+262,SFE,Santa Fe,Valle de México,67,Cuajimalpa de Morelos,Ciudad de México,19.3575,-99.263055555556,2599.0,,1,1076
+432,SAC,Santiago Acahualtepec,Valle de México,67,Iztapalapa,Ciudad de México,19.34561,-99.009380833333,2293.0,,3,1384
+265,TAH,Tlahuac,Valle de México,67,Tláhuac,Ciudad de México,19.246666666667,-99.010833333333,2297.0,,3,1335
+266,TLA,Tlalnepantla,Valle de México,67,Tlalnepantla de Baz,México,19.529166666667,-99.204722222222,2311.0,,5,1509
+267,TLI,Tultitlán,Valle de México,67,Tultitlán,México,19.602777777778,-99.177222222222,2313.0,,0,801
+268,UIZ,UAM Iztapalapa,Valle de México,67,Iztapalapa,Ciudad de México,19.360833333333,-99.073888888889,2221.0,,3,1391
+269,UAX,UAM Xochimilco,Valle de México,67,Coyoacán,Ciudad de México,19.304444444444,-99.103888888889,2246.0,,5,1491
+270,VIF,Villa de las Flores,Valle de México,67,Coacalco de Berriozábal,México,19.6575,-99.096666666667,2242.0,,4,1456
+271,XAL,Xalostoc,Valle de México,67,Ecatepec de Morelos,México,19.526111111111,-99.0825,2160.0,,1,573
+447,VER-04,Cruz Roja Mexicana,Veracruz,68,Veracruz,Veracruz de Ignacio de la Llave,19.177338888889,-96.134352777778,,,0,337
+192,ITVH,Instituto Tecnológico de Villahermosa,Centro,69,Centro,Tabasco,18.022722222222,-92.905080555556,,,1,357
+235,XAL-02,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,Xalapa,70,Xalapa,Veracruz de Ignacio de la Llave,19.536283333333,-96.931030555556,1430.0,,3,1274
+481,RIV,Rioverde,ZM de Rioverde - Cd Fernández,71,Rioverde,San Luis Potosí,21.932255555556,-99.993041666667,980.0,,0,125
+490,CDA2,Atmosférico 1,Zacatecas,72,Guadalupe,Zacatecas,22.774285833333,-102.57026638889,2325.0,,0,0
+135,TEC,Tecnológico de Zacatepec,Zacatepec,73,Zacatepec,Morelos,18.654444444444,-99.183333333333,910.0,,3,1501

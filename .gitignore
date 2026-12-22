@@ -1,0 +1,24 @@
+# Raw data: about 26,000 files (576 MB), rebuilt with sinaica_download.py
+data/raw/
+
+# Large intermediate files and logs, rebuilt by the scripts
+data/daily_*.csv
+data/download_log*.csv
+
+# Power BI local settings and cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Helper script, not part of the project
+gen_pbip.py
+
+# Operating system and editor files
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/

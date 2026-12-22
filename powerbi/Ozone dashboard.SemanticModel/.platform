@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Ozone dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b1203748-e72b-4653-a8a2-5580f6974be7"
+  }
+}

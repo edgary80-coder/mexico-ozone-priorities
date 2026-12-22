@@ -1,0 +1,182 @@
+﻿station_id,station,network,city
+356,Presidencia Municipal,Abasolo,Abasolo
+31,CBTIS,Aguascalientes,Aguascalientes
+33,Centro,Aguascalientes,Aguascalientes
+303,Instituto Educativo,Aguascalientes,Aguascalientes
+32,Secretaría de Medio Ambiente,Aguascalientes,Aguascalientes
+438,Centro de Salud,Apizaco,Apizaco
+82,Centro de Salud,Atitalaquia,Atitalaquia
+83,Primaria Revolución,Atotonilco,Atotonilco
+491,Junta Estatal de Caminos,Baja California Sur,Baja California Sur
+221,Calpulalpan,Calpulalpan,Calpulalpan
+68,Policía,Celaya,Celaya
+70,San Juanico,Celaya,Celaya
+69,Tecnológico,Celaya,Celaya
+192,Instituto Tecnológico de Villahermosa,Centro,Villahermosa
+54,Centro,CHIH1,Chihuahua
+53,SUR,CHIH1,Chihuahua
+55,CIMAV,CHIH2,Chihuahua
+428,Instituto de Ingeniería y Tecnología,Ciudad Juárez 2,Ciudad Juárez
+476,Bomberos y Protección Civil Municipal,Coatzacoalcos,Coatzacoalcos
+57,Tecnologico,Colima,Colima
+132,Palacio Municipal Cuautla,Cuautla,Cuautla
+134,Cuernavaca 01,Cuernavaca,Cuernavaca
+59,IPN,Durango,Durango
+58,ITD,Durango,Durango
+60,SRNyMA,Durango,Durango
+504,Ensenada,Ensenada,Ensenada
+65,Campestre,Gómez Palacio,Gómez Palacio
+430,Parque La Esperanza,Gómez Palacio,Gómez Palacio
+101,Atemajac,Guadalajara,Guadalajara
+102,Centro,Guadalajara,Guadalajara
+492,Country,Guadalajara,Guadalajara
+103,Las Águilas,Guadalajara,Guadalajara
+104,Las Pintas,Guadalajara,Guadalajara
+105,Loma Dorada,Guadalajara,Guadalajara
+106,Miravalle,Guadalajara,Guadalajara
+107,Oblatos,Guadalajara,Guadalajara
+494,Santa Anita,Guadalajara,Guadalajara
+108,Santa Fe,Guadalajara,Guadalajara
+493,Santa Margarita,Guadalajara,Guadalajara
+109,Tlaquepaque,Guadalajara,Guadalajara
+110,Vallarta,Guadalajara,Guadalajara
+359,Universidad Gto Sede Belen,Guanajuato,Guanajuato
+186,Universidad de Sonora,Hermosillo,Hermosillo
+85,Hospital,Huichapan,Huichapan
+72,Bomberos,Irapuato,Irapuato
+71,Sec. Oficial,Irapuato,Irapuato
+73,Teódula,Irapuato,Irapuato
+74,CICEG - Bomberos,León,León
+75,Facultad de Medicina,León,León
+76,T21,León,León
+67,SAGARPA,Lerdo,Lerdo
+342,Tecnológico Lerdo,Lerdo,Lerdo
+181,DIF Municipal,Los Mochis (Ahome),Los Mochis (Ahome)
+179,Junta Municipal de Agua Potable,Mazatlán,Mazatlán
+236,SDS01,Mérida,Mérida
+41,CESPM,Mexicali,Mexicali
+39,COBACH,Mexicali,Mexicali
+371,UABC,Mexicali,Mexicali
+234,Instituto Tecnológico de Minatitlán,Minatitlán,Minatitlán
+495,Mineral de la Reforma,Mineral de la Reforma,Mineral de la Reforma
+487,Primaria Amado Nervo,Mixquiahuala de Juárez,Mixquiahuala de Juárez
+305,Jurisdicción Sanitaria,Monclova,Monclova
+146,Apodaca,Monterrey,Monterrey
+424,Cadereyta,Monterrey,Monterrey
+144,Escobedo,Monterrey,Monterrey
+145,García,Monterrey,Monterrey
+143,ITNL,Monterrey,Monterrey
+147,Juárez,Monterrey,Monterrey
+479,Misión San Juan,Monterrey,Monterrey
+141,Obispado,Monterrey,Monterrey
+446,Pesquería,Monterrey,Monterrey
+426,Preparatoria ITESM Eugenio Garza Lagüera,Monterrey,Monterrey
+140,San Bernabé,Monterrey,Monterrey
+142,San Nicolás,Monterrey,Monterrey
+148,San Pedro,Monterrey,Monterrey
+139,Santa Catarina,Monterrey,Monterrey
+425,UANL,Monterrey,Monterrey
+131,Laboratorio de Salud,Morelia,Morelia
+388,Palacio Municipal,Morelia,Morelia
+129,Universidad Michoacana de San Nicolás Hidalgo,Morelia,Morelia
+112,Advance - Keytronic,Municipio de Juárez,Ciudad Juárez
+111,Canales Lira,Municipio de Juárez,Ciudad Juárez
+482,Clínica de Nutrición,Municipio de Juárez,Ciudad Juárez
+448,Planta de Tratamiento de Aguas Residuales Norte,Municipio de Juárez,Ciudad Juárez
+437,Centro Cívico,Municipio de Mexicali,Mexicali
+499,Comandancia Anáhuac,Municipio de Mexicali,Mexicali
+187,Instituto Tecnológico de Nogales,Nogales,Nogales
+297,Casa Hogar,Oaxaca,Oaxaca
+160,Centro de Educación Artística,Oaxaca,Oaxaca
+133,Palacio Municipal,Ocuituco,Ocuituco
+95,Instituto Tecnológico de Pachuca,Pachuca,Pachuca
+501,Primaria Ignacio Zaragoza,Pachuca,Pachuca
+306,Centro de Rehabilitación DIF,Piedras Negras,Piedras Negras
+291,USBI UV Poza Rica,Poza Rica,Poza Rica
+161,Agua Santa,Puebla,Puebla
+484,Atlixco,Puebla,Puebla
+163,Benemérito Instituto Normal del Estado,Puebla,Puebla
+162,Las Ninfas,Puebla,Puebla
+485,San Martín Texmelucan,Puebla,Puebla
+483,Tehuacán,Puebla,Puebla
+406,Universidad Tecnológica de Puebla,Puebla,Puebla
+165,Velódromo,Puebla,Puebla
+423,Purísima del Rincón,Purísima del Rincón,Purísima del Rincón
+486,Servicios Municipales,Ramos Arizpe,Ramos Arizpe
+77,Cruz roja,Salamanca,Salamanca
+78,DIF,Salamanca,Salamanca
+79,Nativitas,Salamanca,Salamanca
+304,Finanzas,Saltillo,Saltillo
+477,Poder Judicial del Estado,San Andrés Tuxtla,San Andrés Tuxtla
+410,San Juan del Río,San Juan del Rio,San Juan del Rio
+358,Presidencia Municipal,San Luis de la Paz,San Luis de la Paz
+174,Biblioteca,San Luis Potosí Estatal,San Luis Potosí
+172,DIF,San Luis Potosí Estatal,San Luis Potosí
+427,Escuela Primaria 1° de mayo,San Luis Potosí Estatal,San Luis Potosí
+171,Industriales Potosinos Asociados,San Luis Potosí Estatal,San Luis Potosí
+190,San Luis Río Colorado,San Luis Río Colorado,San Luis Río Colorado
+352,Presidencia Municipal,San Miguel de Allende,San Miguel de Allende
+80,Hospital General,Silao,Silao
+503,Tecate,Tecate,Tecate
+84,Estación de Bomberos de Cd. Sahagún,Tepeapulco,Tepeapulco
+87,Primaria Melchor Ocampo,Tepeji,Tepeji
+136,Tecnológico de Tepic,Tepic,Tepic
+480,Universidad,Tepic,Tepic
+47,La Mesa,Tijuana,Tijuana
+46,Laboratorio,Tijuana,Tijuana
+96,Biblioteca,Tizayuca,Tizayuca
+220,Palacio de Gobierno,Tlaxcala,Tlaxcala
+456,Almoloya de Juárez,Toluca,Toluca
+458,Calimaya,Toluca,Toluca
+123,Ceboruco,Toluca,Toluca
+125,Metepec,Toluca,Toluca
+126,Oxtotitlán,Toluca,Toluca
+128,San Mateo Atenco,Toluca,Toluca
+124,Toluca Centro,Toluca,Toluca
+457,Xonacatlán,Toluca,Toluca
+56,CONALEP,Torreón,Torreón
+502,Primaria Venustiano Carranza,Tula,Tula
+442,Universidad Tecnológica de Tula Tepeji,Tula,Tula
+292,Tulancingo,Tulancingo,Tulancingo
+478,Clínica Hospital ISSSTE,Tuxpan,Tuxpan
+50,Palacio Municipal,Tuxtla Gutiérrez,Tuxtla Gutiérrez
+240,Acolman,Valle de México,Valle de México
+242,Ajusco Medio,Valle de México,Valle de México
+243,Atizapán,Valle de México,Valle de México
+300,Benito Juárez,Valle de México,Valle de México
+244,Camarones,Valle de México,Valle de México
+245,Centro de Ciencias de la Atmósfera,Valle de México,Valle de México
+246,Chalco,Valle de México,Valle de México
+248,Cuajimalpa,Valle de México,Valle de México
+249,Cuautitlán,Valle de México,Valle de México
+250,FES Acatlán,Valle de México,Valle de México
+431,FES Aragón,Valle de México,Valle de México
+302,Gustavo A. Madero,Valle de México,Valle de México
+251,Hospital General de México,Valle de México,Valle de México
+252,Iztacalco,Valle de México,Valle de México
+253,La Presa,Valle de México,Valle de México
+254,Los Laureles,Valle de México,Valle de México
+256,Merced,Valle de México,Valle de México
+263,Miguel Hidalgo,Valle de México,Valle de México
+258,Nezahualcóyotl,Valle de México,Valle de México
+259,Pedregal,Valle de México,Valle de México
+260,San Agustín,Valle de México,Valle de México
+262,Santa Fe,Valle de México,Valle de México
+432,Santiago Acahualtepec,Valle de México,Valle de México
+265,Tlahuac,Valle de México,Valle de México
+266,Tlalnepantla,Valle de México,Valle de México
+267,Tultitlán,Valle de México,Valle de México
+268,UAM Iztapalapa,Valle de México,Valle de México
+269,UAM Xochimilco,Valle de México,Valle de México
+270,Villa de las Flores,Valle de México,Valle de México
+271,Xalostoc,Valle de México,Valle de México
+447,Cruz Roja Mexicana,Veracruz,Veracruz
+235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,Xalapa,Xalapa
+490,Atmosférico 1,Zacatecas,Zacatecas
+135,Tecnológico de Zacatepec,Zacatepec,Zacatepec
+481,Rioverde,ZM de Rioverde - Cd Fernández,ZM de Rioverde - Cd Fernández
+408,Carrillo Puerto,Zona Metropolitana de Querétaro,Querétaro
+450,Corregidora,Zona Metropolitana de Querétaro,Querétaro
+460,Epigmenio González,Zona Metropolitana de Querétaro,Querétaro
+169,Félix Osores,Zona Metropolitana de Querétaro,Querétaro
+454,Josefa Vergara,Zona Metropolitana de Querétaro,Querétaro

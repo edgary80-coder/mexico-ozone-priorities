@@ -1,0 +1,89 @@
+table city_year
+	lineageTag: 9bf9a817-ab57-4270-b6e1-ad02772b6b25
+
+	column city_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 9be42320-407b-4bca-9725-4cd9d870b153
+		summarizeBy: none
+		sourceColumn: city_id
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b436df0-b515-4498-bcd5-b177102fbf19
+		summarizeBy: none
+		sourceColumn: year
+
+	column stations
+		dataType: int64
+		formatString: 0
+		lineageTag: e93562a7-2763-4b92-be38-e91d42348371
+		summarizeBy: sum
+		sourceColumn: stations
+
+	column stations_with_data
+		dataType: int64
+		formatString: 0
+		lineageTag: e6a6f44f-477b-45d4-861f-f53d89b7317d
+		summarizeBy: sum
+		sourceColumn: stations_with_data
+
+	column sufficient_stations
+		dataType: int64
+		formatString: 0
+		lineageTag: a3d44e8a-68a5-4c4a-a637-4b3073365c60
+		summarizeBy: sum
+		sourceColumn: sufficient_stations
+
+	column is_sufficient
+		dataType: int64
+		formatString: 0
+		lineageTag: e70edc6a-f9a4-40fd-82bf-dd384e479438
+		summarizeBy: sum
+		sourceColumn: is_sufficient
+
+	column equivalent_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e53f9dd-1790-4bd2-9376-3952585805e9
+		summarizeBy: sum
+		sourceColumn: equivalent_days
+
+	column pct_over
+		dataType: double
+		lineageTag: a1e64e32-3e17-41e5-853f-9498b2c07fd9
+		summarizeBy: none
+		sourceColumn: pct_over
+
+	column pct_over_2022
+		dataType: double
+		lineageTag: 7d7ca99a-9903-4c3a-878d-288186d2cdd6
+		summarizeBy: none
+		sourceColumn: pct_over_2022
+
+	column days_over_2022
+		dataType: int64
+		formatString: 0
+		lineageTag: 67cb74fc-2e52-44d6-b378-8d518a1f70a8
+		summarizeBy: sum
+		sourceColumn: days_over_2022
+
+	column days_any_station
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b45cf27-5613-4475-8b3d-03060093b4ef
+		summarizeBy: sum
+		sourceColumn: days_any_station
+
+	partition city_year = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "city_year.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.TransformColumns(Headers, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"city_id", Int64.Type}, {"year", Int64.Type}, {"stations", Int64.Type}, {"stations_with_data", Int64.Type}, {"sufficient_stations", Int64.Type}, {"is_sufficient", Int64.Type}, {"equivalent_days", Int64.Type}, {"pct_over", type number}, {"pct_over_2022", type number}, {"days_over_2022", Int64.Type}, {"days_any_station", Int64.Type}}, "en-US")
+				in
+				    Typed
+

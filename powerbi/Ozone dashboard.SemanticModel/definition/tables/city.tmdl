@@ -1,0 +1,256 @@
+table city
+	lineageTag: 8601ce25-8828-4939-9561-4186c57b14be
+
+	measure Cities = DISTINCTCOUNT ( city[city_id] )
+		formatString: 0
+		lineageTag: 3506cdb1-1757-48cb-bedc-e5c140cadfa0
+
+	measure 'Cities with 5 complete years' = CALCULATE ( [Cities], KEEPFILTERS ( city[in_ranking] = 1 ) ) + 0
+		formatString: 0
+		lineageTag: b010ffca-9930-4650-8911-95a0b8225ae7
+
+	measure 'Cities with no sufficient year' = CALCULATE ( [Cities], KEEPFILTERS ( city[action] = "Invest in monitoring" ) ) + 0
+		formatString: 0
+		lineageTag: b98cab1c-72b6-45de-a64f-8add810676a3
+
+	measure 'Total population' = SUM ( city[population] )
+		lineageTag: 528186be-1d7a-45fa-952d-34a2880763f9
+
+		formatStringDefinition = IF ( SELECTEDMEASURE () >= 1000000, "0\,000\,000", IF ( SELECTEDMEASURE () >= 1000, "0\,000", "0" ) )
+
+	measure 'People without complete monitoring' = CALCULATE ( [Total population], KEEPFILTERS ( city[action] <> "Reduce ozone" ) )
+		lineageTag: 5f77eacf-4f7d-488e-bd60-640db61b01a0
+
+		formatStringDefinition = IF ( SELECTEDMEASURE () >= 1000000, "0\,000\,000", IF ( SELECTEDMEASURE () >= 1000, "0\,000", "0" ) )
+
+	measure 'People without complete monitoring (millions)' = [People without complete monitoring] + 0
+		formatString: 0,,.0"M"
+		lineageTag: 9f9c7043-53f1-471f-91b7-185b6b0fb7af
+
+	measure 'Days over the limit' = AVERAGE ( city_year[equivalent_days] )
+		formatString: 0
+		lineageTag: cbf994c6-1c8e-4102-905d-d52b20f2fbc2
+
+	measure 'Days over the limit per resident' =
+			DIVIDE (
+			    SUMX ( city_year, city_year[equivalent_days] * RELATED ( city[population] ) ),
+			    SUMX (
+			        FILTER ( city_year, NOT ISBLANK ( city_year[equivalent_days] ) ),
+			        RELATED ( city[population] )
+			    )
+			)
+		formatString: 0
+		lineageTag: 5570fd0d-c905-428a-a6bc-9e95164b7f53
+
+	measure 'Days over the limit (city average)' = CALCULATE ( [Days over the limit], KEEPFILTERS ( city[in_ranking] = 1 ) )
+		formatString: 0
+		lineageTag: 84c2644d-21fb-409b-a17a-dd721f54bf61
+
+	measure 'Days over the limit (typical resident)' = CALCULATE ( [Days over the limit per resident], KEEPFILTERS ( city[in_ranking] = 1 ) )
+		formatString: 0
+		lineageTag: 5f91d610-bf08-4517-b979-6607ed7da6d5
+
+	measure 'Days over the limit, typical resident, 2023' = COALESCE ( CALCULATE ( [Days over the limit (typical resident)], city_year[year] = 2023 ), "No data" )
+		formatString: 0
+		lineageTag: 93a5c441-ad65-4963-a69f-d8e6230e348e
+
+	measure 'Days over the 2022 limit' = AVERAGE ( city_year[days_over_2022] )
+		formatString: 0
+		lineageTag: fc8b74df-a535-4db2-88f9-0e6587eddc88
+
+	measure 'Days per year over the limit, 2019-2023' = AVERAGE ( city[avg_days] )
+		formatString: 0
+		lineageTag: 2c76bc41-b1e2-459a-8c1e-032698e48606
+
+	measure 'Change 2019-2023 (days)' =
+			VAR d19 = CALCULATE ( [Days over the limit], city_year[year] = 2019, KEEPFILTERS ( city[in_ranking] = 1 ) )
+			VAR d23 = CALCULATE ( [Days over the limit], city_year[year] = 2023, KEEPFILTERS ( city[in_ranking] = 1 ) )
+			RETURN IF ( NOT ISBLANK ( d19 ) && NOT ISBLANK ( d23 ), d23 - d19 )
+		formatString: +0;-0;0
+		lineageTag: 005ab94b-5158-46a3-b4b0-810aae0920d7
+
+	measure 'Exposure (million person-days)' = DIVIDE ( SUMX ( city, city[avg_days] * city[population] ), 1000000 )
+		formatString: #,0.0
+		lineageTag: 71367b35-ecb6-4f71-8ef9-68a34da9a821
+
+	measure 'City-years with sufficient data' = SUM ( city_year[is_sufficient] )
+		formatString: 0
+		lineageTag: f16e901a-d9cf-4c18-99c5-e857894c0793
+
+	measure '% of years with sufficient data' = DIVIDE ( [City-years with sufficient data], COUNTROWS ( city_year ) )
+		formatString: 0%
+		lineageTag: 60b95c7f-42bd-4be0-8f9f-4cf7b4e27625
+
+	measure 'Stations with sufficient data' = SUM ( city_year[sufficient_stations] )
+		formatString: 0
+		lineageTag: 15683b98-3b40-49c5-8668-17d10db1120e
+
+	measure 'Trend color' =
+			SWITCH ( SELECTEDVALUE ( city[trend] ),
+			    "Worsened", "#C0392B",
+			    "Improved", "#2E8B57",
+			    "#9E9E9E" )
+		lineageTag: c467ee19-ee85-4c9b-95ff-bff8c31376fa
+
+	column city_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 99e040e1-8728-4fad-92c2-9ade35501814
+		summarizeBy: none
+		sourceColumn: city_id
+
+	column city
+		dataType: string
+		lineageTag: a13bcf86-67fa-49ed-9a9e-095bbaf49748
+		summarizeBy: none
+		sourceColumn: city
+
+	column state
+		dataType: string
+		lineageTag: bef7b3ae-f894-488a-bbd5-1d426f533685
+		summarizeBy: none
+		sourceColumn: state
+
+	column region
+		dataType: string
+		lineageTag: 22878542-8f5f-4f6b-9aad-60c675af9f8d
+		summarizeBy: none
+		sourceColumn: region
+
+	column population
+		dataType: int64
+		formatString: #,0
+		lineageTag: 326e8233-c321-486c-99e7-ddc61b5af68b
+		summarizeBy: sum
+		sourceColumn: population
+
+	column latitude
+		dataType: double
+		lineageTag: 5b263f19-7c23-4a5d-b98b-148bdfda1559
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		lineageTag: 97d4ffb3-96aa-4794-b52f-751421afba80
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column stations
+		dataType: int64
+		formatString: 0
+		lineageTag: f1d73d3e-9ecf-4081-bfdf-c9c499eb7117
+		summarizeBy: sum
+		sourceColumn: stations
+
+	column sufficient_years
+		dataType: int64
+		formatString: 0
+		lineageTag: 2280f455-66ec-41de-aa5d-b7bc1ff87fc8
+		summarizeBy: sum
+		sourceColumn: sufficient_years
+
+	column valid_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d6c8374-9fac-489f-9e0d-1cd0d444f155
+		summarizeBy: sum
+		sourceColumn: valid_days
+
+	column coverage
+		dataType: string
+		lineageTag: 7a0ad6cf-7752-4962-aa9d-733dd707b2c6
+		summarizeBy: none
+		sourceColumn: coverage
+		sortByColumn: coverage_order
+
+	column in_ranking
+		dataType: int64
+		formatString: 0
+		lineageTag: aa775aad-50ff-49fa-b5b7-4a95f2335cbe
+		summarizeBy: none
+		sourceColumn: in_ranking
+
+	column rank
+		dataType: int64
+		formatString: 0
+		lineageTag: a653a33e-8135-4ce3-93a7-7ea08abe7618
+		summarizeBy: none
+		sourceColumn: rank
+
+	column avg_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 2936117f-d365-4129-bd3b-1a4b7976cb80
+		summarizeBy: sum
+		sourceColumn: avg_days
+
+	column avg_pct_over
+		dataType: double
+		lineageTag: d7a59215-f2e3-4105-831e-3d64e0370be4
+		summarizeBy: none
+		sourceColumn: avg_pct_over
+
+	column days_2019
+		dataType: int64
+		formatString: 0
+		lineageTag: 8e6f1f0c-a448-4ed0-b927-c7574e4912d9
+		summarizeBy: sum
+		sourceColumn: days_2019
+
+	column days_2023
+		dataType: int64
+		formatString: 0
+		lineageTag: e90c2623-2124-4879-bb0e-3678ccd8e9b4
+		summarizeBy: sum
+		sourceColumn: days_2023
+
+	column change_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 54efcf0a-4177-44fe-afcc-36aba7c18d92
+		summarizeBy: sum
+		sourceColumn: change_days
+
+	column trend
+		dataType: string
+		lineageTag: b8434956-4256-43a4-bb84-c00e6d7ee129
+		summarizeBy: none
+		sourceColumn: trend
+
+	column action
+		dataType: string
+		lineageTag: 825bdc9b-aeb1-4519-a0a1-18afcfb2a84c
+		summarizeBy: none
+		sourceColumn: action
+		sortByColumn: action_order
+
+	column coverage_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 90fc1a0e-890e-43d0-a9a5-01795c7b9b52
+		summarizeBy: none
+		sourceColumn: coverage_order
+
+	column action_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 556f3c2d-0391-40d8-881c-732edc513b23
+		summarizeBy: none
+		sourceColumn: action_order
+
+	partition city = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "city.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.TransformColumns(Headers, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"city_id", Int64.Type}, {"city", type text}, {"state", type text}, {"region", type text}, {"population", Int64.Type}, {"latitude", type number}, {"longitude", type number}, {"stations", Int64.Type}, {"sufficient_years", Int64.Type}, {"valid_days", Int64.Type}, {"coverage", type text}, {"in_ranking", Int64.Type}, {"rank", Int64.Type}, {"avg_days", Int64.Type}, {"avg_pct_over", type number}, {"days_2019", Int64.Type}, {"days_2023", Int64.Type}, {"change_days", Int64.Type}, {"trend", type text}, {"action", type text}, {"coverage_order", Int64.Type}, {"action_order", Int64.Type}}, "en-US")
+				in
+				    Typed
+

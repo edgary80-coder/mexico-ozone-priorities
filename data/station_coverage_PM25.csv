@@ -1,0 +1,1087 @@
+﻿network,station_id,station,year,valid_days,valid_quarters,pct_days,sufficient
+Abasolo,356,Presidencia Municipal,2019,294,3,80.5,True
+Abasolo,356,Presidencia Municipal,2020,311,3,85.0,True
+Abasolo,356,Presidencia Municipal,2021,317,4,86.8,True
+Abasolo,356,Presidencia Municipal,2022,328,4,89.9,True
+Abasolo,356,Presidencia Municipal,2023,345,4,94.5,True
+Abasolo,356,Presidencia Municipal,2024,0,0,0.0,False
+Aguascalientes,31,CBTIS,2019,0,0,0.0,False
+Aguascalientes,31,CBTIS,2020,0,0,0.0,False
+Aguascalientes,31,CBTIS,2021,0,0,0.0,False
+Aguascalientes,31,CBTIS,2022,263,2,72.1,False
+Aguascalientes,31,CBTIS,2023,0,0,0.0,False
+Aguascalientes,31,CBTIS,2024,0,0,0.0,False
+Aguascalientes,33,Centro,2019,202,2,55.3,False
+Aguascalientes,33,Centro,2020,249,2,68.0,False
+Aguascalientes,33,Centro,2021,0,0,0.0,False
+Aguascalientes,33,Centro,2022,0,0,0.0,False
+Aguascalientes,33,Centro,2023,0,0,0.0,False
+Aguascalientes,33,Centro,2024,0,0,0.0,False
+Aguascalientes,303,Instituto Educativo,2019,167,1,45.8,False
+Aguascalientes,303,Instituto Educativo,2020,134,1,36.6,False
+Aguascalientes,303,Instituto Educativo,2021,0,0,0.0,False
+Aguascalientes,303,Instituto Educativo,2022,197,1,54.0,False
+Aguascalientes,303,Instituto Educativo,2023,141,2,38.6,False
+Aguascalientes,303,Instituto Educativo,2024,0,0,0.0,False
+Aguascalientes,32,Secretaría de Medio Ambiente,2019,142,0,38.9,False
+Aguascalientes,32,Secretaría de Medio Ambiente,2020,61,0,16.7,False
+Aguascalientes,32,Secretaría de Medio Ambiente,2021,0,0,0.0,False
+Aguascalientes,32,Secretaría de Medio Ambiente,2022,0,0,0.0,False
+Aguascalientes,32,Secretaría de Medio Ambiente,2023,131,1,35.9,False
+Aguascalientes,32,Secretaría de Medio Ambiente,2024,0,0,0.0,False
+Apizaco,438,Centro de Salud,2019,0,0,0.0,False
+Apizaco,438,Centro de Salud,2020,0,0,0.0,False
+Apizaco,438,Centro de Salud,2021,178,2,48.8,False
+Apizaco,438,Centro de Salud,2022,281,3,77.0,True
+Apizaco,438,Centro de Salud,2023,260,2,71.2,False
+Apizaco,438,Centro de Salud,2024,0,0,0.0,False
+Atitalaquia,82,Centro de Salud,2019,0,0,0.0,False
+Atitalaquia,82,Centro de Salud,2020,104,1,28.4,False
+Atitalaquia,82,Centro de Salud,2021,329,4,90.1,True
+Atitalaquia,82,Centro de Salud,2022,335,4,91.8,True
+Atitalaquia,82,Centro de Salud,2023,319,4,87.4,True
+Atitalaquia,82,Centro de Salud,2024,0,0,0.0,False
+Atotonilco,83,Primaria Revolución,2019,0,0,0.0,False
+Atotonilco,83,Primaria Revolución,2020,87,1,23.8,False
+Atotonilco,83,Primaria Revolución,2021,182,1,49.9,False
+Atotonilco,83,Primaria Revolución,2022,301,3,82.5,True
+Atotonilco,83,Primaria Revolución,2023,318,4,87.1,True
+Atotonilco,83,Primaria Revolución,2024,0,0,0.0,False
+Baja California Sur,491,Junta Estatal de Caminos,2019,0,0,0.0,False
+Baja California Sur,491,Junta Estatal de Caminos,2020,0,0,0.0,False
+Baja California Sur,491,Junta Estatal de Caminos,2021,0,0,0.0,False
+Baja California Sur,491,Junta Estatal de Caminos,2022,0,0,0.0,False
+Baja California Sur,491,Junta Estatal de Caminos,2023,0,0,0.0,False
+Baja California Sur,491,Junta Estatal de Caminos,2024,0,0,0.0,False
+Calpulalpan,221,Calpulalpan,2019,0,0,0.0,False
+Calpulalpan,221,Calpulalpan,2020,0,0,0.0,False
+Calpulalpan,221,Calpulalpan,2021,0,0,0.0,False
+Calpulalpan,221,Calpulalpan,2022,0,0,0.0,False
+Calpulalpan,221,Calpulalpan,2023,0,0,0.0,False
+Calpulalpan,221,Calpulalpan,2024,0,0,0.0,False
+Celaya,68,Policía,2019,355,4,97.3,True
+Celaya,68,Policía,2020,294,2,80.3,False
+Celaya,68,Policía,2021,362,4,99.2,True
+Celaya,68,Policía,2022,362,4,99.2,True
+Celaya,68,Policía,2023,337,4,92.3,True
+Celaya,68,Policía,2024,0,0,0.0,False
+Celaya,70,San Juanico,2019,278,2,76.2,False
+Celaya,70,San Juanico,2020,366,4,100.0,True
+Celaya,70,San Juanico,2021,357,4,97.8,True
+Celaya,70,San Juanico,2022,352,4,96.4,True
+Celaya,70,San Juanico,2023,321,3,87.9,True
+Celaya,70,San Juanico,2024,0,0,0.0,False
+Celaya,69,Tecnológico,2019,0,0,0.0,False
+Celaya,69,Tecnológico,2020,0,0,0.0,False
+Celaya,69,Tecnológico,2021,0,0,0.0,False
+Celaya,69,Tecnológico,2022,0,0,0.0,False
+Celaya,69,Tecnológico,2023,0,0,0.0,False
+Celaya,69,Tecnológico,2024,0,0,0.0,False
+Centro,192,Instituto Tecnológico de Villahermosa,2019,0,0,0.0,False
+Centro,192,Instituto Tecnológico de Villahermosa,2020,0,0,0.0,False
+Centro,192,Instituto Tecnológico de Villahermosa,2021,0,0,0.0,False
+Centro,192,Instituto Tecnológico de Villahermosa,2022,0,0,0.0,False
+Centro,192,Instituto Tecnológico de Villahermosa,2023,0,0,0.0,False
+Centro,192,Instituto Tecnológico de Villahermosa,2024,0,0,0.0,False
+CHIH1,54,Centro,2019,0,0,0.0,False
+CHIH1,54,Centro,2020,0,0,0.0,False
+CHIH1,54,Centro,2021,0,0,0.0,False
+CHIH1,54,Centro,2022,0,0,0.0,False
+CHIH1,54,Centro,2023,0,0,0.0,False
+CHIH1,54,Centro,2024,0,0,0.0,False
+CHIH1,53,SUR,2019,161,1,44.1,False
+CHIH1,53,SUR,2020,286,2,78.1,False
+CHIH1,53,SUR,2021,310,3,84.9,True
+CHIH1,53,SUR,2022,179,1,49.0,False
+CHIH1,53,SUR,2023,288,2,78.9,False
+CHIH1,53,SUR,2024,0,0,0.0,False
+CHIH2,55,CIMAV,2019,0,0,0.0,False
+CHIH2,55,CIMAV,2020,0,0,0.0,False
+CHIH2,55,CIMAV,2021,0,0,0.0,False
+CHIH2,55,CIMAV,2022,0,0,0.0,False
+CHIH2,55,CIMAV,2023,0,0,0.0,False
+CHIH2,55,CIMAV,2024,0,0,0.0,False
+Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2019,266,2,72.9,False
+Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2020,0,0,0.0,False
+Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2021,355,4,97.3,True
+Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2022,364,4,99.7,True
+Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2023,301,3,82.5,True
+Ciudad Juárez 2,428,Instituto de Ingeniería y Tecnología,2024,0,0,0.0,False
+Coatzacoalcos,476,Bomberos y Protección Civil Municipal,2019,0,0,0.0,False
+Coatzacoalcos,476,Bomberos y Protección Civil Municipal,2020,0,0,0.0,False
+Coatzacoalcos,476,Bomberos y Protección Civil Municipal,2021,0,0,0.0,False
+Coatzacoalcos,476,Bomberos y Protección Civil Municipal,2022,60,0,16.4,False
+Coatzacoalcos,476,Bomberos y Protección Civil Municipal,2023,122,1,33.4,False
+Coatzacoalcos,476,Bomberos y Protección Civil Municipal,2024,0,0,0.0,False
+Colima,57,Tecnologico,2019,0,0,0.0,False
+Colima,57,Tecnologico,2020,0,0,0.0,False
+Colima,57,Tecnologico,2021,0,0,0.0,False
+Colima,57,Tecnologico,2022,0,0,0.0,False
+Colima,57,Tecnologico,2023,0,0,0.0,False
+Colima,57,Tecnologico,2024,0,0,0.0,False
+Cuautla,132,Palacio Municipal Cuautla,2019,0,0,0.0,False
+Cuautla,132,Palacio Municipal Cuautla,2020,0,0,0.0,False
+Cuautla,132,Palacio Municipal Cuautla,2021,0,0,0.0,False
+Cuautla,132,Palacio Municipal Cuautla,2022,236,2,64.7,False
+Cuautla,132,Palacio Municipal Cuautla,2023,140,1,38.4,False
+Cuautla,132,Palacio Municipal Cuautla,2024,0,0,0.0,False
+Cuernavaca,134,Cuernavaca 01,2019,346,4,94.8,True
+Cuernavaca,134,Cuernavaca 01,2020,342,4,93.4,True
+Cuernavaca,134,Cuernavaca 01,2021,333,4,91.2,True
+Cuernavaca,134,Cuernavaca 01,2022,321,3,87.9,True
+Cuernavaca,134,Cuernavaca 01,2023,315,3,86.3,True
+Cuernavaca,134,Cuernavaca 01,2024,0,0,0.0,False
+Durango,59,IPN,2019,0,0,0.0,False
+Durango,59,IPN,2020,322,4,88.0,True
+Durango,59,IPN,2021,289,4,79.2,True
+Durango,59,IPN,2022,0,0,0.0,False
+Durango,59,IPN,2023,0,0,0.0,False
+Durango,59,IPN,2024,0,0,0.0,False
+Durango,58,ITD,2019,0,0,0.0,False
+Durango,58,ITD,2020,0,0,0.0,False
+Durango,58,ITD,2021,359,4,98.4,True
+Durango,58,ITD,2022,0,0,0.0,False
+Durango,58,ITD,2023,0,0,0.0,False
+Durango,58,ITD,2024,0,0,0.0,False
+Durango,60,SRNyMA,2019,0,0,0.0,False
+Durango,60,SRNyMA,2020,289,3,79.0,True
+Durango,60,SRNyMA,2021,255,2,69.9,False
+Durango,60,SRNyMA,2022,0,0,0.0,False
+Durango,60,SRNyMA,2023,0,0,0.0,False
+Durango,60,SRNyMA,2024,0,0,0.0,False
+Ensenada,504,Ensenada,2019,0,0,0.0,False
+Ensenada,504,Ensenada,2020,0,0,0.0,False
+Ensenada,504,Ensenada,2021,0,0,0.0,False
+Ensenada,504,Ensenada,2022,0,0,0.0,False
+Ensenada,504,Ensenada,2023,0,0,0.0,False
+Ensenada,504,Ensenada,2024,0,0,0.0,False
+Gómez Palacio,65,Campestre,2019,0,0,0.0,False
+Gómez Palacio,65,Campestre,2020,0,0,0.0,False
+Gómez Palacio,65,Campestre,2021,166,0,45.5,False
+Gómez Palacio,65,Campestre,2022,0,0,0.0,False
+Gómez Palacio,65,Campestre,2023,0,0,0.0,False
+Gómez Palacio,65,Campestre,2024,0,0,0.0,False
+Gómez Palacio,430,Parque La Esperanza,2019,0,0,0.0,False
+Gómez Palacio,430,Parque La Esperanza,2020,0,0,0.0,False
+Gómez Palacio,430,Parque La Esperanza,2021,131,1,35.9,False
+Gómez Palacio,430,Parque La Esperanza,2022,0,0,0.0,False
+Gómez Palacio,430,Parque La Esperanza,2023,0,0,0.0,False
+Gómez Palacio,430,Parque La Esperanza,2024,0,0,0.0,False
+Guadalajara,101,Atemajac,2019,0,0,0.0,False
+Guadalajara,101,Atemajac,2020,0,0,0.0,False
+Guadalajara,101,Atemajac,2021,0,0,0.0,False
+Guadalajara,101,Atemajac,2022,0,0,0.0,False
+Guadalajara,101,Atemajac,2023,0,0,0.0,False
+Guadalajara,101,Atemajac,2024,100,1,27.3,False
+Guadalajara,102,Centro,2019,100,1,27.4,False
+Guadalajara,102,Centro,2020,250,2,68.3,False
+Guadalajara,102,Centro,2021,233,2,63.8,False
+Guadalajara,102,Centro,2022,104,0,28.5,False
+Guadalajara,102,Centro,2023,281,2,77.0,False
+Guadalajara,102,Centro,2024,316,3,86.3,True
+Guadalajara,492,Country,2019,0,0,0.0,False
+Guadalajara,492,Country,2020,0,0,0.0,False
+Guadalajara,492,Country,2021,0,0,0.0,False
+Guadalajara,492,Country,2022,0,0,0.0,False
+Guadalajara,492,Country,2023,0,0,0.0,False
+Guadalajara,492,Country,2024,89,1,24.3,False
+Guadalajara,103,Las Águilas,2019,0,0,0.0,False
+Guadalajara,103,Las Águilas,2020,0,0,0.0,False
+Guadalajara,103,Las Águilas,2021,29,0,7.9,False
+Guadalajara,103,Las Águilas,2022,52,0,14.2,False
+Guadalajara,103,Las Águilas,2023,311,4,85.2,True
+Guadalajara,103,Las Águilas,2024,326,4,89.1,True
+Guadalajara,104,Las Pintas,2019,62,0,17.0,False
+Guadalajara,104,Las Pintas,2020,89,0,24.3,False
+Guadalajara,104,Las Pintas,2021,262,2,71.8,False
+Guadalajara,104,Las Pintas,2022,225,2,61.6,False
+Guadalajara,104,Las Pintas,2023,254,2,69.6,False
+Guadalajara,104,Las Pintas,2024,306,3,83.6,True
+Guadalajara,105,Loma Dorada,2019,0,0,0.0,False
+Guadalajara,105,Loma Dorada,2020,0,0,0.0,False
+Guadalajara,105,Loma Dorada,2021,0,0,0.0,False
+Guadalajara,105,Loma Dorada,2022,0,0,0.0,False
+Guadalajara,105,Loma Dorada,2023,217,1,59.5,False
+Guadalajara,105,Loma Dorada,2024,294,3,80.3,True
+Guadalajara,106,Miravalle,2019,74,0,20.3,False
+Guadalajara,106,Miravalle,2020,172,2,47.0,False
+Guadalajara,106,Miravalle,2021,98,1,26.8,False
+Guadalajara,106,Miravalle,2022,303,4,83.0,True
+Guadalajara,106,Miravalle,2023,325,4,89.0,True
+Guadalajara,106,Miravalle,2024,278,3,76.0,True
+Guadalajara,107,Oblatos,2019,0,0,0.0,False
+Guadalajara,107,Oblatos,2020,0,0,0.0,False
+Guadalajara,107,Oblatos,2021,0,0,0.0,False
+Guadalajara,107,Oblatos,2022,0,0,0.0,False
+Guadalajara,107,Oblatos,2023,0,0,0.0,False
+Guadalajara,107,Oblatos,2024,98,1,26.8,False
+Guadalajara,494,Santa Anita,2019,0,0,0.0,False
+Guadalajara,494,Santa Anita,2020,0,0,0.0,False
+Guadalajara,494,Santa Anita,2021,0,0,0.0,False
+Guadalajara,494,Santa Anita,2022,0,0,0.0,False
+Guadalajara,494,Santa Anita,2023,0,0,0.0,False
+Guadalajara,494,Santa Anita,2024,98,1,26.8,False
+Guadalajara,108,Santa Fe,2019,257,2,70.4,False
+Guadalajara,108,Santa Fe,2020,75,1,20.5,False
+Guadalajara,108,Santa Fe,2021,243,1,66.6,False
+Guadalajara,108,Santa Fe,2022,115,1,31.5,False
+Guadalajara,108,Santa Fe,2023,122,0,33.4,False
+Guadalajara,108,Santa Fe,2024,173,2,47.3,False
+Guadalajara,493,Santa Margarita,2019,0,0,0.0,False
+Guadalajara,493,Santa Margarita,2020,0,0,0.0,False
+Guadalajara,493,Santa Margarita,2021,0,0,0.0,False
+Guadalajara,493,Santa Margarita,2022,0,0,0.0,False
+Guadalajara,493,Santa Margarita,2023,0,0,0.0,False
+Guadalajara,493,Santa Margarita,2024,98,1,26.8,False
+Guadalajara,109,Tlaquepaque,2019,0,0,0.0,False
+Guadalajara,109,Tlaquepaque,2020,319,3,87.2,True
+Guadalajara,109,Tlaquepaque,2021,25,0,6.8,False
+Guadalajara,109,Tlaquepaque,2022,12,0,3.3,False
+Guadalajara,109,Tlaquepaque,2023,341,4,93.4,True
+Guadalajara,109,Tlaquepaque,2024,138,0,37.7,False
+Guadalajara,110,Vallarta,2019,0,0,0.0,False
+Guadalajara,110,Vallarta,2020,12,0,3.3,False
+Guadalajara,110,Vallarta,2021,10,0,2.7,False
+Guadalajara,110,Vallarta,2022,81,0,22.2,False
+Guadalajara,110,Vallarta,2023,206,1,56.4,False
+Guadalajara,110,Vallarta,2024,209,2,57.1,False
+Guanajuato,359,Universidad Gto Sede Belen,2019,331,4,90.7,True
+Guanajuato,359,Universidad Gto Sede Belen,2020,349,4,95.4,True
+Guanajuato,359,Universidad Gto Sede Belen,2021,356,4,97.5,True
+Guanajuato,359,Universidad Gto Sede Belen,2022,298,2,81.6,False
+Guanajuato,359,Universidad Gto Sede Belen,2023,330,4,90.4,True
+Guanajuato,359,Universidad Gto Sede Belen,2024,0,0,0.0,False
+Hermosillo,186,Universidad de Sonora,2019,0,0,0.0,False
+Hermosillo,186,Universidad de Sonora,2020,0,0,0.0,False
+Hermosillo,186,Universidad de Sonora,2021,0,0,0.0,False
+Hermosillo,186,Universidad de Sonora,2022,0,0,0.0,False
+Hermosillo,186,Universidad de Sonora,2023,67,0,18.4,False
+Hermosillo,186,Universidad de Sonora,2024,0,0,0.0,False
+Huichapan,85,Hospital,2019,162,2,44.4,False
+Huichapan,85,Hospital,2020,93,0,25.4,False
+Huichapan,85,Hospital,2021,265,2,72.6,False
+Huichapan,85,Hospital,2022,102,1,27.9,False
+Huichapan,85,Hospital,2023,197,1,54.0,False
+Huichapan,85,Hospital,2024,0,0,0.0,False
+Irapuato,72,Bomberos,2019,321,4,87.9,True
+Irapuato,72,Bomberos,2020,349,4,95.4,True
+Irapuato,72,Bomberos,2021,347,4,95.1,True
+Irapuato,72,Bomberos,2022,343,4,94.0,True
+Irapuato,72,Bomberos,2023,319,4,87.4,True
+Irapuato,72,Bomberos,2024,0,0,0.0,False
+Irapuato,71,Sec. Oficial,2019,0,0,0.0,False
+Irapuato,71,Sec. Oficial,2020,0,0,0.0,False
+Irapuato,71,Sec. Oficial,2021,0,0,0.0,False
+Irapuato,71,Sec. Oficial,2022,0,0,0.0,False
+Irapuato,71,Sec. Oficial,2023,0,0,0.0,False
+Irapuato,71,Sec. Oficial,2024,0,0,0.0,False
+Irapuato,73,Teódula,2019,352,4,96.4,True
+Irapuato,73,Teódula,2020,353,4,96.4,True
+Irapuato,73,Teódula,2021,355,4,97.3,True
+Irapuato,73,Teódula,2022,334,4,91.5,True
+Irapuato,73,Teódula,2023,205,2,56.2,False
+Irapuato,73,Teódula,2024,0,0,0.0,False
+León,74,CICEG - Bomberos,2019,246,2,67.4,False
+León,74,CICEG - Bomberos,2020,335,3,91.5,True
+León,74,CICEG - Bomberos,2021,339,4,92.9,True
+León,74,CICEG - Bomberos,2022,346,4,94.8,True
+León,74,CICEG - Bomberos,2023,316,4,86.6,True
+León,74,CICEG - Bomberos,2024,0,0,0.0,False
+León,75,Facultad de Medicina,2019,336,4,92.1,True
+León,75,Facultad de Medicina,2020,107,1,29.2,False
+León,75,Facultad de Medicina,2021,269,1,73.7,False
+León,75,Facultad de Medicina,2022,232,2,63.6,False
+León,75,Facultad de Medicina,2023,110,1,30.1,False
+León,75,Facultad de Medicina,2024,0,0,0.0,False
+León,76,T21,2019,0,0,0.0,False
+León,76,T21,2020,0,0,0.0,False
+León,76,T21,2021,0,0,0.0,False
+León,76,T21,2022,0,0,0.0,False
+León,76,T21,2023,121,1,33.2,False
+León,76,T21,2024,0,0,0.0,False
+Lerdo,67,SAGARPA,2019,0,0,0.0,False
+Lerdo,67,SAGARPA,2020,0,0,0.0,False
+Lerdo,67,SAGARPA,2021,138,1,37.8,False
+Lerdo,67,SAGARPA,2022,0,0,0.0,False
+Lerdo,67,SAGARPA,2023,0,0,0.0,False
+Lerdo,67,SAGARPA,2024,0,0,0.0,False
+Lerdo,342,Tecnológico Lerdo,2019,0,0,0.0,False
+Lerdo,342,Tecnológico Lerdo,2020,0,0,0.0,False
+Lerdo,342,Tecnológico Lerdo,2021,44,0,12.1,False
+Lerdo,342,Tecnológico Lerdo,2022,0,0,0.0,False
+Lerdo,342,Tecnológico Lerdo,2023,0,0,0.0,False
+Lerdo,342,Tecnológico Lerdo,2024,0,0,0.0,False
+Los Mochis (Ahome),181,DIF Municipal,2019,0,0,0.0,False
+Los Mochis (Ahome),181,DIF Municipal,2020,0,0,0.0,False
+Los Mochis (Ahome),181,DIF Municipal,2021,0,0,0.0,False
+Los Mochis (Ahome),181,DIF Municipal,2022,0,0,0.0,False
+Los Mochis (Ahome),181,DIF Municipal,2023,0,0,0.0,False
+Los Mochis (Ahome),181,DIF Municipal,2024,0,0,0.0,False
+Mazatlán,179,Junta Municipal de Agua Potable,2019,0,0,0.0,False
+Mazatlán,179,Junta Municipal de Agua Potable,2020,0,0,0.0,False
+Mazatlán,179,Junta Municipal de Agua Potable,2021,0,0,0.0,False
+Mazatlán,179,Junta Municipal de Agua Potable,2022,0,0,0.0,False
+Mazatlán,179,Junta Municipal de Agua Potable,2023,0,0,0.0,False
+Mazatlán,179,Junta Municipal de Agua Potable,2024,0,0,0.0,False
+Mérida,236,SDS01,2019,158,0,43.3,False
+Mérida,236,SDS01,2020,146,0,39.9,False
+Mérida,236,SDS01,2021,172,0,47.1,False
+Mérida,236,SDS01,2022,0,0,0.0,False
+Mérida,236,SDS01,2023,0,0,0.0,False
+Mérida,236,SDS01,2024,0,0,0.0,False
+Mexicali,41,CESPM,2019,0,0,0.0,False
+Mexicali,41,CESPM,2020,0,0,0.0,False
+Mexicali,41,CESPM,2021,0,0,0.0,False
+Mexicali,41,CESPM,2022,0,0,0.0,False
+Mexicali,41,CESPM,2023,0,0,0.0,False
+Mexicali,41,CESPM,2024,0,0,0.0,False
+Mexicali,39,COBACH,2019,349,4,95.6,True
+Mexicali,39,COBACH,2020,0,0,0.0,False
+Mexicali,39,COBACH,2021,214,2,58.6,False
+Mexicali,39,COBACH,2022,0,0,0.0,False
+Mexicali,39,COBACH,2023,342,4,93.7,True
+Mexicali,39,COBACH,2024,0,0,0.0,False
+Mexicali,371,UABC,2019,342,4,93.7,True
+Mexicali,371,UABC,2020,0,0,0.0,False
+Mexicali,371,UABC,2021,288,3,78.9,True
+Mexicali,371,UABC,2022,0,0,0.0,False
+Mexicali,371,UABC,2023,341,4,93.4,True
+Mexicali,371,UABC,2024,0,0,0.0,False
+Minatitlán,234,Instituto Tecnológico de Minatitlán,2019,270,3,74.0,True
+Minatitlán,234,Instituto Tecnológico de Minatitlán,2020,334,4,91.3,True
+Minatitlán,234,Instituto Tecnológico de Minatitlán,2021,307,4,84.1,True
+Minatitlán,234,Instituto Tecnológico de Minatitlán,2022,232,2,63.6,False
+Minatitlán,234,Instituto Tecnológico de Minatitlán,2023,238,2,65.2,False
+Minatitlán,234,Instituto Tecnológico de Minatitlán,2024,0,0,0.0,False
+Mineral de la Reforma,495,Mineral de la Reforma,2019,0,0,0.0,False
+Mineral de la Reforma,495,Mineral de la Reforma,2020,0,0,0.0,False
+Mineral de la Reforma,495,Mineral de la Reforma,2021,0,0,0.0,False
+Mineral de la Reforma,495,Mineral de la Reforma,2022,0,0,0.0,False
+Mineral de la Reforma,495,Mineral de la Reforma,2023,0,0,0.0,False
+Mineral de la Reforma,495,Mineral de la Reforma,2024,0,0,0.0,False
+Mixquiahuala de Juárez,487,Primaria Amado Nervo,2019,0,0,0.0,False
+Mixquiahuala de Juárez,487,Primaria Amado Nervo,2020,0,0,0.0,False
+Mixquiahuala de Juárez,487,Primaria Amado Nervo,2021,0,0,0.0,False
+Mixquiahuala de Juárez,487,Primaria Amado Nervo,2022,0,0,0.0,False
+Mixquiahuala de Juárez,487,Primaria Amado Nervo,2023,51,0,14.0,False
+Mixquiahuala de Juárez,487,Primaria Amado Nervo,2024,0,0,0.0,False
+Monclova,305,Jurisdicción Sanitaria,2019,240,1,65.8,False
+Monclova,305,Jurisdicción Sanitaria,2020,216,2,59.0,False
+Monclova,305,Jurisdicción Sanitaria,2021,199,2,54.5,False
+Monclova,305,Jurisdicción Sanitaria,2022,337,4,92.3,True
+Monclova,305,Jurisdicción Sanitaria,2023,0,0,0.0,False
+Monclova,305,Jurisdicción Sanitaria,2024,0,0,0.0,False
+Monterrey,146,Apodaca,2019,310,4,84.9,True
+Monterrey,146,Apodaca,2020,198,1,54.1,False
+Monterrey,146,Apodaca,2021,326,3,89.3,True
+Monterrey,146,Apodaca,2022,347,4,95.1,True
+Monterrey,146,Apodaca,2023,322,4,88.2,True
+Monterrey,146,Apodaca,2024,205,2,56.0,False
+Monterrey,424,Cadereyta,2019,273,3,74.8,True
+Monterrey,424,Cadereyta,2020,302,3,82.5,True
+Monterrey,424,Cadereyta,2021,308,3,84.4,True
+Monterrey,424,Cadereyta,2022,350,4,95.9,True
+Monterrey,424,Cadereyta,2023,342,4,93.7,True
+Monterrey,424,Cadereyta,2024,329,4,89.9,True
+Monterrey,144,Escobedo,2019,259,2,71.0,False
+Monterrey,144,Escobedo,2020,242,3,66.1,True
+Monterrey,144,Escobedo,2021,298,3,81.6,True
+Monterrey,144,Escobedo,2022,306,4,83.8,True
+Monterrey,144,Escobedo,2023,329,4,90.1,True
+Monterrey,144,Escobedo,2024,355,4,97.0,True
+Monterrey,145,García,2019,317,4,86.8,True
+Monterrey,145,García,2020,174,2,47.5,False
+Monterrey,145,García,2021,348,4,95.3,True
+Monterrey,145,García,2022,334,4,91.5,True
+Monterrey,145,García,2023,316,4,86.6,True
+Monterrey,145,García,2024,243,1,66.4,False
+Monterrey,143,ITNL,2019,316,3,86.6,True
+Monterrey,143,ITNL,2020,320,4,87.4,True
+Monterrey,143,ITNL,2021,334,4,91.5,True
+Monterrey,143,ITNL,2022,347,4,95.1,True
+Monterrey,143,ITNL,2023,282,2,77.3,False
+Monterrey,143,ITNL,2024,267,2,73.0,False
+Monterrey,147,Juárez,2019,252,2,69.0,False
+Monterrey,147,Juárez,2020,240,2,65.6,False
+Monterrey,147,Juárez,2021,310,3,84.9,True
+Monterrey,147,Juárez,2022,321,4,87.9,True
+Monterrey,147,Juárez,2023,348,4,95.3,True
+Monterrey,147,Juárez,2024,353,4,96.4,True
+Monterrey,479,Misión San Juan,2019,0,0,0.0,False
+Monterrey,479,Misión San Juan,2020,0,0,0.0,False
+Monterrey,479,Misión San Juan,2021,0,0,0.0,False
+Monterrey,479,Misión San Juan,2022,15,0,4.1,False
+Monterrey,479,Misión San Juan,2023,0,0,0.0,False
+Monterrey,479,Misión San Juan,2024,89,0,24.3,False
+Monterrey,141,Obispado,2019,274,2,75.1,False
+Monterrey,141,Obispado,2020,265,1,72.4,False
+Monterrey,141,Obispado,2021,329,4,90.1,True
+Monterrey,141,Obispado,2022,324,4,88.8,True
+Monterrey,141,Obispado,2023,311,3,85.2,True
+Monterrey,141,Obispado,2024,293,3,80.1,True
+Monterrey,446,Pesquería,2019,0,0,0.0,False
+Monterrey,446,Pesquería,2020,0,0,0.0,False
+Monterrey,446,Pesquería,2021,0,0,0.0,False
+Monterrey,446,Pesquería,2022,0,0,0.0,False
+Monterrey,446,Pesquería,2023,0,0,0.0,False
+Monterrey,446,Pesquería,2024,0,0,0.0,False
+Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2019,169,0,46.3,False
+Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2020,123,1,33.6,False
+Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2021,235,2,64.4,False
+Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2022,280,2,76.7,False
+Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2023,286,2,78.4,False
+Monterrey,426,Preparatoria ITESM Eugenio Garza Lagüera,2024,280,2,76.5,False
+Monterrey,140,San Bernabé,2019,256,1,70.1,False
+Monterrey,140,San Bernabé,2020,350,4,95.6,True
+Monterrey,140,San Bernabé,2021,310,4,84.9,True
+Monterrey,140,San Bernabé,2022,270,2,74.0,False
+Monterrey,140,San Bernabé,2023,149,1,40.8,False
+Monterrey,140,San Bernabé,2024,39,0,10.7,False
+Monterrey,142,San Nicolás,2019,321,4,87.9,True
+Monterrey,142,San Nicolás,2020,325,4,88.8,True
+Monterrey,142,San Nicolás,2021,359,4,98.4,True
+Monterrey,142,San Nicolás,2022,347,4,95.1,True
+Monterrey,142,San Nicolás,2023,332,4,91.0,True
+Monterrey,142,San Nicolás,2024,331,4,90.4,True
+Monterrey,148,San Pedro,2019,309,4,84.7,True
+Monterrey,148,San Pedro,2020,278,2,76.0,False
+Monterrey,148,San Pedro,2021,301,3,82.5,True
+Monterrey,148,San Pedro,2022,358,4,98.1,True
+Monterrey,148,San Pedro,2023,339,4,92.9,True
+Monterrey,148,San Pedro,2024,323,4,88.3,True
+Monterrey,139,Santa Catarina,2019,352,4,96.4,True
+Monterrey,139,Santa Catarina,2020,344,4,94.0,True
+Monterrey,139,Santa Catarina,2021,347,4,95.1,True
+Monterrey,139,Santa Catarina,2022,338,4,92.6,True
+Monterrey,139,Santa Catarina,2023,340,4,93.2,True
+Monterrey,139,Santa Catarina,2024,289,2,79.0,False
+Monterrey,425,UANL,2019,272,3,74.5,True
+Monterrey,425,UANL,2020,188,1,51.4,False
+Monterrey,425,UANL,2021,344,4,94.2,True
+Monterrey,425,UANL,2022,355,4,97.3,True
+Monterrey,425,UANL,2023,327,4,89.6,True
+Monterrey,425,UANL,2024,333,4,91.0,True
+Morelia,131,Laboratorio de Salud,2019,0,0,0.0,False
+Morelia,131,Laboratorio de Salud,2020,0,0,0.0,False
+Morelia,131,Laboratorio de Salud,2021,0,0,0.0,False
+Morelia,131,Laboratorio de Salud,2022,0,0,0.0,False
+Morelia,131,Laboratorio de Salud,2023,0,0,0.0,False
+Morelia,131,Laboratorio de Salud,2024,0,0,0.0,False
+Morelia,388,Palacio Municipal,2019,0,0,0.0,False
+Morelia,388,Palacio Municipal,2020,338,4,92.3,True
+Morelia,388,Palacio Municipal,2021,0,0,0.0,False
+Morelia,388,Palacio Municipal,2022,0,0,0.0,False
+Morelia,388,Palacio Municipal,2023,0,0,0.0,False
+Morelia,388,Palacio Municipal,2024,0,0,0.0,False
+Morelia,129,Universidad Michoacana de San Nicolás Hidalgo,2019,0,0,0.0,False
+Morelia,129,Universidad Michoacana de San Nicolás Hidalgo,2020,82,1,22.4,False
+Morelia,129,Universidad Michoacana de San Nicolás Hidalgo,2021,0,0,0.0,False
+Morelia,129,Universidad Michoacana de San Nicolás Hidalgo,2022,0,0,0.0,False
+Morelia,129,Universidad Michoacana de San Nicolás Hidalgo,2023,0,0,0.0,False
+Morelia,129,Universidad Michoacana de San Nicolás Hidalgo,2024,0,0,0.0,False
+Municipio de Juárez,112,Advance - Keytronic,2019,0,0,0.0,False
+Municipio de Juárez,112,Advance - Keytronic,2020,0,0,0.0,False
+Municipio de Juárez,112,Advance - Keytronic,2021,0,0,0.0,False
+Municipio de Juárez,112,Advance - Keytronic,2022,0,0,0.0,False
+Municipio de Juárez,112,Advance - Keytronic,2023,0,0,0.0,False
+Municipio de Juárez,112,Advance - Keytronic,2024,0,0,0.0,False
+Municipio de Juárez,111,Canales Lira,2019,0,0,0.0,False
+Municipio de Juárez,111,Canales Lira,2020,0,0,0.0,False
+Municipio de Juárez,111,Canales Lira,2021,0,0,0.0,False
+Municipio de Juárez,111,Canales Lira,2022,0,0,0.0,False
+Municipio de Juárez,111,Canales Lira,2023,0,0,0.0,False
+Municipio de Juárez,111,Canales Lira,2024,0,0,0.0,False
+Municipio de Juárez,482,Clínica de Nutrición,2019,0,0,0.0,False
+Municipio de Juárez,482,Clínica de Nutrición,2020,0,0,0.0,False
+Municipio de Juárez,482,Clínica de Nutrición,2021,0,0,0.0,False
+Municipio de Juárez,482,Clínica de Nutrición,2022,0,0,0.0,False
+Municipio de Juárez,482,Clínica de Nutrición,2023,0,0,0.0,False
+Municipio de Juárez,482,Clínica de Nutrición,2024,0,0,0.0,False
+Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2019,0,0,0.0,False
+Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2020,0,0,0.0,False
+Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2021,0,0,0.0,False
+Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2022,0,0,0.0,False
+Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2023,0,0,0.0,False
+Municipio de Juárez,448,Planta de Tratamiento de Aguas Residuales Norte,2024,0,0,0.0,False
+Municipio de Mexicali,437,Centro Cívico,2019,0,0,0.0,False
+Municipio de Mexicali,437,Centro Cívico,2020,319,4,87.2,True
+Municipio de Mexicali,437,Centro Cívico,2021,97,0,26.6,False
+Municipio de Mexicali,437,Centro Cívico,2022,310,3,84.9,True
+Municipio de Mexicali,437,Centro Cívico,2023,294,3,80.5,True
+Municipio de Mexicali,437,Centro Cívico,2024,0,0,0.0,False
+Municipio de Mexicali,499,Comandancia Anáhuac,2019,0,0,0.0,False
+Municipio de Mexicali,499,Comandancia Anáhuac,2020,0,0,0.0,False
+Municipio de Mexicali,499,Comandancia Anáhuac,2021,0,0,0.0,False
+Municipio de Mexicali,499,Comandancia Anáhuac,2022,0,0,0.0,False
+Municipio de Mexicali,499,Comandancia Anáhuac,2023,0,0,0.0,False
+Municipio de Mexicali,499,Comandancia Anáhuac,2024,0,0,0.0,False
+Nogales,187,Instituto Tecnológico de Nogales,2019,0,0,0.0,False
+Nogales,187,Instituto Tecnológico de Nogales,2020,0,0,0.0,False
+Nogales,187,Instituto Tecnológico de Nogales,2021,52,0,14.2,False
+Nogales,187,Instituto Tecnológico de Nogales,2022,344,4,94.2,True
+Nogales,187,Instituto Tecnológico de Nogales,2023,360,4,98.6,True
+Nogales,187,Instituto Tecnológico de Nogales,2024,0,0,0.0,False
+Oaxaca,297,Casa Hogar,2019,0,0,0.0,False
+Oaxaca,297,Casa Hogar,2020,0,0,0.0,False
+Oaxaca,297,Casa Hogar,2021,0,0,0.0,False
+Oaxaca,297,Casa Hogar,2022,0,0,0.0,False
+Oaxaca,297,Casa Hogar,2023,0,0,0.0,False
+Oaxaca,297,Casa Hogar,2024,0,0,0.0,False
+Oaxaca,160,Centro de Educación Artística,2019,0,0,0.0,False
+Oaxaca,160,Centro de Educación Artística,2020,0,0,0.0,False
+Oaxaca,160,Centro de Educación Artística,2021,0,0,0.0,False
+Oaxaca,160,Centro de Educación Artística,2022,0,0,0.0,False
+Oaxaca,160,Centro de Educación Artística,2023,0,0,0.0,False
+Oaxaca,160,Centro de Educación Artística,2024,0,0,0.0,False
+Ocuituco,133,Palacio Municipal,2019,309,3,84.7,True
+Ocuituco,133,Palacio Municipal,2020,343,4,93.7,True
+Ocuituco,133,Palacio Municipal,2021,353,4,96.7,True
+Ocuituco,133,Palacio Municipal,2022,280,1,76.7,False
+Ocuituco,133,Palacio Municipal,2023,97,0,26.6,False
+Ocuituco,133,Palacio Municipal,2024,0,0,0.0,False
+Pachuca,95,Instituto Tecnológico de Pachuca,2019,0,0,0.0,False
+Pachuca,95,Instituto Tecnológico de Pachuca,2020,0,0,0.0,False
+Pachuca,95,Instituto Tecnológico de Pachuca,2021,0,0,0.0,False
+Pachuca,95,Instituto Tecnológico de Pachuca,2022,0,0,0.0,False
+Pachuca,95,Instituto Tecnológico de Pachuca,2023,0,0,0.0,False
+Pachuca,95,Instituto Tecnológico de Pachuca,2024,0,0,0.0,False
+Pachuca,501,Primaria Ignacio Zaragoza,2019,0,0,0.0,False
+Pachuca,501,Primaria Ignacio Zaragoza,2020,0,0,0.0,False
+Pachuca,501,Primaria Ignacio Zaragoza,2021,0,0,0.0,False
+Pachuca,501,Primaria Ignacio Zaragoza,2022,0,0,0.0,False
+Pachuca,501,Primaria Ignacio Zaragoza,2023,0,0,0.0,False
+Pachuca,501,Primaria Ignacio Zaragoza,2024,0,0,0.0,False
+Piedras Negras,306,Centro de Rehabilitación DIF,2019,239,2,65.5,False
+Piedras Negras,306,Centro de Rehabilitación DIF,2020,0,0,0.0,False
+Piedras Negras,306,Centro de Rehabilitación DIF,2021,205,1,56.2,False
+Piedras Negras,306,Centro de Rehabilitación DIF,2022,117,1,32.1,False
+Piedras Negras,306,Centro de Rehabilitación DIF,2023,0,0,0.0,False
+Piedras Negras,306,Centro de Rehabilitación DIF,2024,0,0,0.0,False
+Poza Rica,291,USBI UV Poza Rica,2019,304,4,83.3,True
+Poza Rica,291,USBI UV Poza Rica,2020,243,2,66.4,False
+Poza Rica,291,USBI UV Poza Rica,2021,269,2,73.7,False
+Poza Rica,291,USBI UV Poza Rica,2022,320,3,87.7,True
+Poza Rica,291,USBI UV Poza Rica,2023,151,1,41.4,False
+Poza Rica,291,USBI UV Poza Rica,2024,0,0,0.0,False
+Puebla,161,Agua Santa,2019,201,0,55.1,False
+Puebla,161,Agua Santa,2020,227,1,62.0,False
+Puebla,161,Agua Santa,2021,195,1,53.4,False
+Puebla,161,Agua Santa,2022,260,3,71.2,True
+Puebla,161,Agua Santa,2023,224,2,61.4,False
+Puebla,161,Agua Santa,2024,0,0,0.0,False
+Puebla,484,Atlixco,2019,0,0,0.0,False
+Puebla,484,Atlixco,2020,0,0,0.0,False
+Puebla,484,Atlixco,2021,0,0,0.0,False
+Puebla,484,Atlixco,2022,0,0,0.0,False
+Puebla,484,Atlixco,2023,16,0,4.4,False
+Puebla,484,Atlixco,2024,0,0,0.0,False
+Puebla,163,Benemérito Instituto Normal del Estado,2019,171,0,46.8,False
+Puebla,163,Benemérito Instituto Normal del Estado,2020,0,0,0.0,False
+Puebla,163,Benemérito Instituto Normal del Estado,2021,199,2,54.5,False
+Puebla,163,Benemérito Instituto Normal del Estado,2022,133,0,36.4,False
+Puebla,163,Benemérito Instituto Normal del Estado,2023,157,0,43.0,False
+Puebla,163,Benemérito Instituto Normal del Estado,2024,0,0,0.0,False
+Puebla,162,Las Ninfas,2019,354,4,97.0,True
+Puebla,162,Las Ninfas,2020,262,3,71.6,True
+Puebla,162,Las Ninfas,2021,336,4,92.1,True
+Puebla,162,Las Ninfas,2022,314,3,86.0,True
+Puebla,162,Las Ninfas,2023,343,4,94.0,True
+Puebla,162,Las Ninfas,2024,0,0,0.0,False
+Puebla,485,San Martín Texmelucan,2019,0,0,0.0,False
+Puebla,485,San Martín Texmelucan,2020,0,0,0.0,False
+Puebla,485,San Martín Texmelucan,2021,0,0,0.0,False
+Puebla,485,San Martín Texmelucan,2022,0,0,0.0,False
+Puebla,485,San Martín Texmelucan,2023,100,0,27.4,False
+Puebla,485,San Martín Texmelucan,2024,0,0,0.0,False
+Puebla,483,Tehuacán,2019,0,0,0.0,False
+Puebla,483,Tehuacán,2020,0,0,0.0,False
+Puebla,483,Tehuacán,2021,0,0,0.0,False
+Puebla,483,Tehuacán,2022,0,0,0.0,False
+Puebla,483,Tehuacán,2023,142,1,38.9,False
+Puebla,483,Tehuacán,2024,0,0,0.0,False
+Puebla,406,Universidad Tecnológica de Puebla,2019,324,3,88.8,True
+Puebla,406,Universidad Tecnológica de Puebla,2020,231,2,63.1,False
+Puebla,406,Universidad Tecnológica de Puebla,2021,322,4,88.2,True
+Puebla,406,Universidad Tecnológica de Puebla,2022,313,4,85.8,True
+Puebla,406,Universidad Tecnológica de Puebla,2023,336,3,92.1,True
+Puebla,406,Universidad Tecnológica de Puebla,2024,0,0,0.0,False
+Puebla,165,Velódromo,2019,0,0,0.0,False
+Puebla,165,Velódromo,2020,0,0,0.0,False
+Puebla,165,Velódromo,2021,0,0,0.0,False
+Puebla,165,Velódromo,2022,114,1,31.2,False
+Puebla,165,Velódromo,2023,310,4,84.9,True
+Puebla,165,Velódromo,2024,0,0,0.0,False
+Purísima del Rincón,423,Purísima del Rincón,2019,0,0,0.0,False
+Purísima del Rincón,423,Purísima del Rincón,2020,0,0,0.0,False
+Purísima del Rincón,423,Purísima del Rincón,2021,0,0,0.0,False
+Purísima del Rincón,423,Purísima del Rincón,2022,0,0,0.0,False
+Purísima del Rincón,423,Purísima del Rincón,2023,0,0,0.0,False
+Purísima del Rincón,423,Purísima del Rincón,2024,0,0,0.0,False
+Ramos Arizpe,486,Servicios Municipales,2019,0,0,0.0,False
+Ramos Arizpe,486,Servicios Municipales,2020,0,0,0.0,False
+Ramos Arizpe,486,Servicios Municipales,2021,0,0,0.0,False
+Ramos Arizpe,486,Servicios Municipales,2022,0,0,0.0,False
+Ramos Arizpe,486,Servicios Municipales,2023,0,0,0.0,False
+Ramos Arizpe,486,Servicios Municipales,2024,0,0,0.0,False
+Salamanca,77,Cruz roja,2019,341,4,93.4,True
+Salamanca,77,Cruz roja,2020,362,4,98.9,True
+Salamanca,77,Cruz roja,2021,359,4,98.4,True
+Salamanca,77,Cruz roja,2022,354,4,97.0,True
+Salamanca,77,Cruz roja,2023,292,3,80.0,True
+Salamanca,77,Cruz roja,2024,0,0,0.0,False
+Salamanca,78,DIF,2019,358,4,98.1,True
+Salamanca,78,DIF,2020,351,4,95.9,True
+Salamanca,78,DIF,2021,346,4,94.8,True
+Salamanca,78,DIF,2022,208,2,57.0,False
+Salamanca,78,DIF,2023,292,3,80.0,True
+Salamanca,78,DIF,2024,0,0,0.0,False
+Salamanca,79,Nativitas,2019,0,0,0.0,False
+Salamanca,79,Nativitas,2020,0,0,0.0,False
+Salamanca,79,Nativitas,2021,0,0,0.0,False
+Salamanca,79,Nativitas,2022,0,0,0.0,False
+Salamanca,79,Nativitas,2023,0,0,0.0,False
+Salamanca,79,Nativitas,2024,0,0,0.0,False
+Saltillo,304,Finanzas,2019,331,4,90.7,True
+Saltillo,304,Finanzas,2020,0,0,0.0,False
+Saltillo,304,Finanzas,2021,338,4,92.6,True
+Saltillo,304,Finanzas,2022,188,2,51.5,False
+Saltillo,304,Finanzas,2023,0,0,0.0,False
+Saltillo,304,Finanzas,2024,0,0,0.0,False
+San Andrés Tuxtla,477,Poder Judicial del Estado,2019,0,0,0.0,False
+San Andrés Tuxtla,477,Poder Judicial del Estado,2020,0,0,0.0,False
+San Andrés Tuxtla,477,Poder Judicial del Estado,2021,0,0,0.0,False
+San Andrés Tuxtla,477,Poder Judicial del Estado,2022,34,0,9.3,False
+San Andrés Tuxtla,477,Poder Judicial del Estado,2023,326,3,89.3,True
+San Andrés Tuxtla,477,Poder Judicial del Estado,2024,0,0,0.0,False
+San Juan del Rio,410,San Juan del Río,2019,312,3,85.5,True
+San Juan del Rio,410,San Juan del Río,2020,151,1,41.3,False
+San Juan del Rio,410,San Juan del Río,2021,204,2,55.9,False
+San Juan del Rio,410,San Juan del Río,2022,359,4,98.4,True
+San Juan del Rio,410,San Juan del Río,2023,356,4,97.5,True
+San Juan del Rio,410,San Juan del Río,2024,363,4,99.2,True
+San Luis de la Paz,358,Presidencia Municipal,2019,293,2,80.3,False
+San Luis de la Paz,358,Presidencia Municipal,2020,340,4,92.9,True
+San Luis de la Paz,358,Presidencia Municipal,2021,314,3,86.0,True
+San Luis de la Paz,358,Presidencia Municipal,2022,320,4,87.7,True
+San Luis de la Paz,358,Presidencia Municipal,2023,325,4,89.0,True
+San Luis de la Paz,358,Presidencia Municipal,2024,0,0,0.0,False
+San Luis Potosí Estatal,174,Biblioteca,2019,0,0,0.0,False
+San Luis Potosí Estatal,174,Biblioteca,2020,0,0,0.0,False
+San Luis Potosí Estatal,174,Biblioteca,2021,0,0,0.0,False
+San Luis Potosí Estatal,174,Biblioteca,2022,0,0,0.0,False
+San Luis Potosí Estatal,174,Biblioteca,2023,0,0,0.0,False
+San Luis Potosí Estatal,174,Biblioteca,2024,0,0,0.0,False
+San Luis Potosí Estatal,172,DIF,2019,107,1,29.3,False
+San Luis Potosí Estatal,172,DIF,2020,93,1,25.4,False
+San Luis Potosí Estatal,172,DIF,2021,0,0,0.0,False
+San Luis Potosí Estatal,172,DIF,2022,0,0,0.0,False
+San Luis Potosí Estatal,172,DIF,2023,0,0,0.0,False
+San Luis Potosí Estatal,172,DIF,2024,0,0,0.0,False
+San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2019,0,0,0.0,False
+San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2020,0,0,0.0,False
+San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2021,0,0,0.0,False
+San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2022,0,0,0.0,False
+San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2023,0,0,0.0,False
+San Luis Potosí Estatal,427,Escuela Primaria 1° de mayo,2024,0,0,0.0,False
+San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2019,0,0,0.0,False
+San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2020,208,2,56.8,False
+San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2021,358,4,98.1,True
+San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2022,315,3,86.3,True
+San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2023,315,3,86.3,True
+San Luis Potosí Estatal,171,Industriales Potosinos Asociados,2024,0,0,0.0,False
+San Luis Río Colorado,190,San Luis Río Colorado,2019,0,0,0.0,False
+San Luis Río Colorado,190,San Luis Río Colorado,2020,0,0,0.0,False
+San Luis Río Colorado,190,San Luis Río Colorado,2021,0,0,0.0,False
+San Luis Río Colorado,190,San Luis Río Colorado,2022,0,0,0.0,False
+San Luis Río Colorado,190,San Luis Río Colorado,2023,0,0,0.0,False
+San Luis Río Colorado,190,San Luis Río Colorado,2024,0,0,0.0,False
+San Miguel de Allende,352,Presidencia Municipal,2019,0,0,0.0,False
+San Miguel de Allende,352,Presidencia Municipal,2020,351,4,95.9,True
+San Miguel de Allende,352,Presidencia Municipal,2021,315,4,86.3,True
+San Miguel de Allende,352,Presidencia Municipal,2022,353,4,96.7,True
+San Miguel de Allende,352,Presidencia Municipal,2023,0,0,0.0,False
+San Miguel de Allende,352,Presidencia Municipal,2024,0,0,0.0,False
+Silao,80,Hospital General,2019,128,1,35.1,False
+Silao,80,Hospital General,2020,78,0,21.3,False
+Silao,80,Hospital General,2021,0,0,0.0,False
+Silao,80,Hospital General,2022,0,0,0.0,False
+Silao,80,Hospital General,2023,135,1,37.0,False
+Silao,80,Hospital General,2024,0,0,0.0,False
+Tecate,503,Tecate,2019,0,0,0.0,False
+Tecate,503,Tecate,2020,0,0,0.0,False
+Tecate,503,Tecate,2021,0,0,0.0,False
+Tecate,503,Tecate,2022,0,0,0.0,False
+Tecate,503,Tecate,2023,67,0,18.4,False
+Tecate,503,Tecate,2024,0,0,0.0,False
+Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2019,0,0,0.0,False
+Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2020,116,1,31.7,False
+Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2021,292,3,80.0,True
+Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2022,119,0,32.6,False
+Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2023,238,2,65.2,False
+Tepeapulco,84,Estación de Bomberos de Cd. Sahagún,2024,0,0,0.0,False
+Tepeji,87,Primaria Melchor Ocampo,2019,0,0,0.0,False
+Tepeji,87,Primaria Melchor Ocampo,2020,88,1,24.0,False
+Tepeji,87,Primaria Melchor Ocampo,2021,289,3,79.2,True
+Tepeji,87,Primaria Melchor Ocampo,2022,249,2,68.2,False
+Tepeji,87,Primaria Melchor Ocampo,2023,345,4,94.5,True
+Tepeji,87,Primaria Melchor Ocampo,2024,0,0,0.0,False
+Tepic,136,Tecnológico de Tepic,2019,340,4,93.2,True
+Tepic,136,Tecnológico de Tepic,2020,309,3,84.4,True
+Tepic,136,Tecnológico de Tepic,2021,83,1,22.7,False
+Tepic,136,Tecnológico de Tepic,2022,149,1,40.8,False
+Tepic,136,Tecnológico de Tepic,2023,25,0,6.8,False
+Tepic,136,Tecnológico de Tepic,2024,0,0,0.0,False
+Tepic,480,Universidad,2019,0,0,0.0,False
+Tepic,480,Universidad,2020,0,0,0.0,False
+Tepic,480,Universidad,2021,75,0,20.5,False
+Tepic,480,Universidad,2022,0,0,0.0,False
+Tepic,480,Universidad,2023,220,1,60.3,False
+Tepic,480,Universidad,2024,0,0,0.0,False
+Tijuana,47,La Mesa,2019,322,4,88.2,True
+Tijuana,47,La Mesa,2020,0,0,0.0,False
+Tijuana,47,La Mesa,2021,0,0,0.0,False
+Tijuana,47,La Mesa,2022,298,3,81.6,True
+Tijuana,47,La Mesa,2023,357,4,97.8,True
+Tijuana,47,La Mesa,2024,0,0,0.0,False
+Tijuana,46,Laboratorio,2019,336,4,92.1,True
+Tijuana,46,Laboratorio,2020,0,0,0.0,False
+Tijuana,46,Laboratorio,2021,0,0,0.0,False
+Tijuana,46,Laboratorio,2022,278,2,76.2,False
+Tijuana,46,Laboratorio,2023,327,3,89.6,True
+Tijuana,46,Laboratorio,2024,0,0,0.0,False
+Tizayuca,96,Biblioteca,2019,0,0,0.0,False
+Tizayuca,96,Biblioteca,2020,146,1,39.9,False
+Tizayuca,96,Biblioteca,2021,293,3,80.3,True
+Tizayuca,96,Biblioteca,2022,336,4,92.1,True
+Tizayuca,96,Biblioteca,2023,209,1,57.3,False
+Tizayuca,96,Biblioteca,2024,0,0,0.0,False
+Tlaxcala,220,Palacio de Gobierno,2019,0,0,0.0,False
+Tlaxcala,220,Palacio de Gobierno,2020,0,0,0.0,False
+Tlaxcala,220,Palacio de Gobierno,2021,128,0,35.1,False
+Tlaxcala,220,Palacio de Gobierno,2022,164,2,44.9,False
+Tlaxcala,220,Palacio de Gobierno,2023,225,0,61.6,False
+Tlaxcala,220,Palacio de Gobierno,2024,0,0,0.0,False
+Toluca,456,Almoloya de Juárez,2019,0,0,0.0,False
+Toluca,456,Almoloya de Juárez,2020,360,4,98.4,True
+Toluca,456,Almoloya de Juárez,2021,336,3,92.1,True
+Toluca,456,Almoloya de Juárez,2022,341,4,93.4,True
+Toluca,456,Almoloya de Juárez,2023,333,3,91.2,True
+Toluca,456,Almoloya de Juárez,2024,205,2,56.0,False
+Toluca,458,Calimaya,2019,0,0,0.0,False
+Toluca,458,Calimaya,2020,0,0,0.0,False
+Toluca,458,Calimaya,2021,61,0,16.7,False
+Toluca,458,Calimaya,2022,342,4,93.7,True
+Toluca,458,Calimaya,2023,341,4,93.4,True
+Toluca,458,Calimaya,2024,300,3,82.0,True
+Toluca,123,Ceboruco,2019,228,2,62.5,False
+Toluca,123,Ceboruco,2020,363,4,99.2,True
+Toluca,123,Ceboruco,2021,359,4,98.4,True
+Toluca,123,Ceboruco,2022,353,4,96.7,True
+Toluca,123,Ceboruco,2023,363,4,99.5,True
+Toluca,123,Ceboruco,2024,344,4,94.0,True
+Toluca,125,Metepec,2019,354,4,97.0,True
+Toluca,125,Metepec,2020,364,4,99.5,True
+Toluca,125,Metepec,2021,361,4,98.9,True
+Toluca,125,Metepec,2022,352,4,96.4,True
+Toluca,125,Metepec,2023,334,3,91.5,True
+Toluca,125,Metepec,2024,359,4,98.1,True
+Toluca,126,Oxtotitlán,2019,348,4,95.3,True
+Toluca,126,Oxtotitlán,2020,366,4,100.0,True
+Toluca,126,Oxtotitlán,2021,352,4,96.4,True
+Toluca,126,Oxtotitlán,2022,352,4,96.4,True
+Toluca,126,Oxtotitlán,2023,305,3,83.6,True
+Toluca,126,Oxtotitlán,2024,188,2,51.4,False
+Toluca,128,San Mateo Atenco,2019,228,2,62.5,False
+Toluca,128,San Mateo Atenco,2020,355,4,97.0,True
+Toluca,128,San Mateo Atenco,2021,340,4,93.2,True
+Toluca,128,San Mateo Atenco,2022,340,4,93.2,True
+Toluca,128,San Mateo Atenco,2023,361,4,98.9,True
+Toluca,128,San Mateo Atenco,2024,312,3,85.2,True
+Toluca,124,Toluca Centro,2019,365,4,100.0,True
+Toluca,124,Toluca Centro,2020,345,4,94.3,True
+Toluca,124,Toluca Centro,2021,354,4,97.0,True
+Toluca,124,Toluca Centro,2022,303,3,83.0,True
+Toluca,124,Toluca Centro,2023,360,4,98.6,True
+Toluca,124,Toluca Centro,2024,332,4,90.7,True
+Toluca,457,Xonacatlán,2019,0,0,0.0,False
+Toluca,457,Xonacatlán,2020,301,3,82.2,True
+Toluca,457,Xonacatlán,2021,330,3,90.4,True
+Toluca,457,Xonacatlán,2022,336,4,92.1,True
+Toluca,457,Xonacatlán,2023,272,3,74.5,True
+Toluca,457,Xonacatlán,2024,244,2,66.7,False
+Torreón,56,CONALEP,2019,0,0,0.0,False
+Torreón,56,CONALEP,2020,0,0,0.0,False
+Torreón,56,CONALEP,2021,0,0,0.0,False
+Torreón,56,CONALEP,2022,0,0,0.0,False
+Torreón,56,CONALEP,2023,0,0,0.0,False
+Torreón,56,CONALEP,2024,0,0,0.0,False
+Tula,502,Primaria Venustiano Carranza,2019,0,0,0.0,False
+Tula,502,Primaria Venustiano Carranza,2020,0,0,0.0,False
+Tula,502,Primaria Venustiano Carranza,2021,0,0,0.0,False
+Tula,502,Primaria Venustiano Carranza,2022,0,0,0.0,False
+Tula,502,Primaria Venustiano Carranza,2023,0,0,0.0,False
+Tula,502,Primaria Venustiano Carranza,2024,0,0,0.0,False
+Tula,442,Universidad Tecnológica de Tula Tepeji,2019,0,0,0.0,False
+Tula,442,Universidad Tecnológica de Tula Tepeji,2020,0,0,0.0,False
+Tula,442,Universidad Tecnológica de Tula Tepeji,2021,0,0,0.0,False
+Tula,442,Universidad Tecnológica de Tula Tepeji,2022,0,0,0.0,False
+Tula,442,Universidad Tecnológica de Tula Tepeji,2023,175,2,47.9,False
+Tula,442,Universidad Tecnológica de Tula Tepeji,2024,0,0,0.0,False
+Tulancingo,292,Tulancingo,2019,360,4,98.6,True
+Tulancingo,292,Tulancingo,2020,332,4,90.7,True
+Tulancingo,292,Tulancingo,2021,342,4,93.7,True
+Tulancingo,292,Tulancingo,2022,353,4,96.7,True
+Tulancingo,292,Tulancingo,2023,362,4,99.2,True
+Tulancingo,292,Tulancingo,2024,0,0,0.0,False
+Tuxpan,478,Clínica Hospital ISSSTE,2019,0,0,0.0,False
+Tuxpan,478,Clínica Hospital ISSSTE,2020,0,0,0.0,False
+Tuxpan,478,Clínica Hospital ISSSTE,2021,0,0,0.0,False
+Tuxpan,478,Clínica Hospital ISSSTE,2022,60,0,16.4,False
+Tuxpan,478,Clínica Hospital ISSSTE,2023,149,2,40.8,False
+Tuxpan,478,Clínica Hospital ISSSTE,2024,0,0,0.0,False
+Tuxtla Gutiérrez,50,Palacio Municipal,2019,0,0,0.0,False
+Tuxtla Gutiérrez,50,Palacio Municipal,2020,0,0,0.0,False
+Tuxtla Gutiérrez,50,Palacio Municipal,2021,0,0,0.0,False
+Tuxtla Gutiérrez,50,Palacio Municipal,2022,0,0,0.0,False
+Tuxtla Gutiérrez,50,Palacio Municipal,2023,0,0,0.0,False
+Tuxtla Gutiérrez,50,Palacio Municipal,2024,0,0,0.0,False
+Valle de México,240,Acolman,2019,0,0,0.0,False
+Valle de México,240,Acolman,2020,0,0,0.0,False
+Valle de México,240,Acolman,2021,0,0,0.0,False
+Valle de México,240,Acolman,2022,0,0,0.0,False
+Valle de México,240,Acolman,2023,0,0,0.0,False
+Valle de México,240,Acolman,2024,0,0,0.0,False
+Valle de México,242,Ajusco Medio,2019,341,4,93.4,True
+Valle de México,242,Ajusco Medio,2020,72,0,19.7,False
+Valle de México,242,Ajusco Medio,2021,0,0,0.0,False
+Valle de México,242,Ajusco Medio,2022,0,0,0.0,False
+Valle de México,242,Ajusco Medio,2023,252,3,69.0,True
+Valle de México,242,Ajusco Medio,2024,0,0,0.0,False
+Valle de México,243,Atizapán,2019,0,0,0.0,False
+Valle de México,243,Atizapán,2020,0,0,0.0,False
+Valle de México,243,Atizapán,2021,0,0,0.0,False
+Valle de México,243,Atizapán,2022,0,0,0.0,False
+Valle de México,243,Atizapán,2023,0,0,0.0,False
+Valle de México,243,Atizapán,2024,0,0,0.0,False
+Valle de México,300,Benito Juárez,2019,154,1,42.2,False
+Valle de México,300,Benito Juárez,2020,321,4,87.7,True
+Valle de México,300,Benito Juárez,2021,349,4,95.6,True
+Valle de México,300,Benito Juárez,2022,355,4,97.3,True
+Valle de México,300,Benito Juárez,2023,316,4,86.6,True
+Valle de México,300,Benito Juárez,2024,278,3,76.0,True
+Valle de México,244,Camarones,2019,180,1,49.3,False
+Valle de México,244,Camarones,2020,275,1,75.1,False
+Valle de México,244,Camarones,2021,291,4,79.7,True
+Valle de México,244,Camarones,2022,160,0,43.8,False
+Valle de México,244,Camarones,2023,277,3,75.9,True
+Valle de México,244,Camarones,2024,296,2,80.9,False
+Valle de México,245,Centro de Ciencias de la Atmósfera,2019,326,3,89.3,True
+Valle de México,245,Centro de Ciencias de la Atmósfera,2020,313,3,85.5,True
+Valle de México,245,Centro de Ciencias de la Atmósfera,2021,330,4,90.4,True
+Valle de México,245,Centro de Ciencias de la Atmósfera,2022,348,4,95.3,True
+Valle de México,245,Centro de Ciencias de la Atmósfera,2023,330,3,90.4,True
+Valle de México,245,Centro de Ciencias de la Atmósfera,2024,323,3,88.3,True
+Valle de México,246,Chalco,2019,0,0,0.0,False
+Valle de México,246,Chalco,2020,0,0,0.0,False
+Valle de México,246,Chalco,2021,0,0,0.0,False
+Valle de México,246,Chalco,2022,0,0,0.0,False
+Valle de México,246,Chalco,2023,0,0,0.0,False
+Valle de México,246,Chalco,2024,0,0,0.0,False
+Valle de México,248,Cuajimalpa,2019,0,0,0.0,False
+Valle de México,248,Cuajimalpa,2020,0,0,0.0,False
+Valle de México,248,Cuajimalpa,2021,0,0,0.0,False
+Valle de México,248,Cuajimalpa,2022,0,0,0.0,False
+Valle de México,248,Cuajimalpa,2023,0,0,0.0,False
+Valle de México,248,Cuajimalpa,2024,0,0,0.0,False
+Valle de México,249,Cuautitlán,2019,0,0,0.0,False
+Valle de México,249,Cuautitlán,2020,0,0,0.0,False
+Valle de México,249,Cuautitlán,2021,0,0,0.0,False
+Valle de México,249,Cuautitlán,2022,0,0,0.0,False
+Valle de México,249,Cuautitlán,2023,0,0,0.0,False
+Valle de México,249,Cuautitlán,2024,0,0,0.0,False
+Valle de México,250,FES Acatlán,2019,0,0,0.0,False
+Valle de México,250,FES Acatlán,2020,0,0,0.0,False
+Valle de México,250,FES Acatlán,2021,0,0,0.0,False
+Valle de México,250,FES Acatlán,2022,0,0,0.0,False
+Valle de México,250,FES Acatlán,2023,0,0,0.0,False
+Valle de México,250,FES Acatlán,2024,0,0,0.0,False
+Valle de México,431,FES Aragón,2019,276,3,75.6,True
+Valle de México,431,FES Aragón,2020,354,4,96.7,True
+Valle de México,431,FES Aragón,2021,330,4,90.4,True
+Valle de México,431,FES Aragón,2022,288,3,78.9,True
+Valle de México,431,FES Aragón,2023,296,3,81.1,True
+Valle de México,431,FES Aragón,2024,287,3,78.4,True
+Valle de México,302,Gustavo A. Madero,2019,315,3,86.3,True
+Valle de México,302,Gustavo A. Madero,2020,202,1,55.2,False
+Valle de México,302,Gustavo A. Madero,2021,103,1,28.2,False
+Valle de México,302,Gustavo A. Madero,2022,87,1,23.8,False
+Valle de México,302,Gustavo A. Madero,2023,164,1,44.9,False
+Valle de México,302,Gustavo A. Madero,2024,179,1,48.9,False
+Valle de México,251,Hospital General de México,2019,299,2,81.9,False
+Valle de México,251,Hospital General de México,2020,34,0,9.3,False
+Valle de México,251,Hospital General de México,2021,0,0,0.0,False
+Valle de México,251,Hospital General de México,2022,0,0,0.0,False
+Valle de México,251,Hospital General de México,2023,81,1,22.2,False
+Valle de México,251,Hospital General de México,2024,196,1,53.6,False
+Valle de México,252,Iztacalco,2019,0,0,0.0,False
+Valle de México,252,Iztacalco,2020,0,0,0.0,False
+Valle de México,252,Iztacalco,2021,0,0,0.0,False
+Valle de México,252,Iztacalco,2022,0,0,0.0,False
+Valle de México,252,Iztacalco,2023,0,0,0.0,False
+Valle de México,252,Iztacalco,2024,0,0,0.0,False
+Valle de México,253,La Presa,2019,0,0,0.0,False
+Valle de México,253,La Presa,2020,0,0,0.0,False
+Valle de México,253,La Presa,2021,0,0,0.0,False
+Valle de México,253,La Presa,2022,0,0,0.0,False
+Valle de México,253,La Presa,2023,0,0,0.0,False
+Valle de México,253,La Presa,2024,0,0,0.0,False
+Valle de México,254,Los Laureles,2019,0,0,0.0,False
+Valle de México,254,Los Laureles,2020,0,0,0.0,False
+Valle de México,254,Los Laureles,2021,0,0,0.0,False
+Valle de México,254,Los Laureles,2022,0,0,0.0,False
+Valle de México,254,Los Laureles,2023,0,0,0.0,False
+Valle de México,254,Los Laureles,2024,0,0,0.0,False
+Valle de México,256,Merced,2019,328,4,89.9,True
+Valle de México,256,Merced,2020,288,2,78.7,False
+Valle de México,256,Merced,2021,358,4,98.1,True
+Valle de México,256,Merced,2022,316,4,86.6,True
+Valle de México,256,Merced,2023,299,4,81.9,True
+Valle de México,256,Merced,2024,305,3,83.3,True
+Valle de México,263,Miguel Hidalgo,2019,136,1,37.3,False
+Valle de México,263,Miguel Hidalgo,2020,0,0,0.0,False
+Valle de México,263,Miguel Hidalgo,2021,0,0,0.0,False
+Valle de México,263,Miguel Hidalgo,2022,0,0,0.0,False
+Valle de México,263,Miguel Hidalgo,2023,0,0,0.0,False
+Valle de México,263,Miguel Hidalgo,2024,0,0,0.0,False
+Valle de México,258,Nezahualcóyotl,2019,308,3,84.4,True
+Valle de México,258,Nezahualcóyotl,2020,276,2,75.4,False
+Valle de México,258,Nezahualcóyotl,2021,239,2,65.5,False
+Valle de México,258,Nezahualcóyotl,2022,314,3,86.0,True
+Valle de México,258,Nezahualcóyotl,2023,312,3,85.5,True
+Valle de México,258,Nezahualcóyotl,2024,137,1,37.4,False
+Valle de México,259,Pedregal,2019,316,3,86.6,True
+Valle de México,259,Pedregal,2020,341,4,93.2,True
+Valle de México,259,Pedregal,2021,330,4,90.4,True
+Valle de México,259,Pedregal,2022,256,2,70.1,False
+Valle de México,259,Pedregal,2023,225,2,61.6,False
+Valle de México,259,Pedregal,2024,313,4,85.5,True
+Valle de México,260,San Agustín,2019,119,1,32.6,False
+Valle de México,260,San Agustín,2020,301,2,82.2,False
+Valle de México,260,San Agustín,2021,263,3,72.1,True
+Valle de México,260,San Agustín,2022,292,3,80.0,True
+Valle de México,260,San Agustín,2023,98,1,26.8,False
+Valle de México,260,San Agustín,2024,249,1,68.0,False
+Valle de México,262,Santa Fe,2019,294,2,80.5,False
+Valle de México,262,Santa Fe,2020,353,4,96.4,True
+Valle de México,262,Santa Fe,2021,275,2,75.3,False
+Valle de México,262,Santa Fe,2022,264,3,72.3,True
+Valle de México,262,Santa Fe,2023,0,0,0.0,False
+Valle de México,262,Santa Fe,2024,0,0,0.0,False
+Valle de México,432,Santiago Acahualtepec,2019,266,2,72.9,False
+Valle de México,432,Santiago Acahualtepec,2020,321,3,87.7,True
+Valle de México,432,Santiago Acahualtepec,2021,266,2,72.9,False
+Valle de México,432,Santiago Acahualtepec,2022,243,2,66.6,False
+Valle de México,432,Santiago Acahualtepec,2023,303,3,83.0,True
+Valle de México,432,Santiago Acahualtepec,2024,315,3,86.1,True
+Valle de México,265,Tlahuac,2019,0,0,0.0,False
+Valle de México,265,Tlahuac,2020,0,0,0.0,False
+Valle de México,265,Tlahuac,2021,0,0,0.0,False
+Valle de México,265,Tlahuac,2022,0,0,0.0,False
+Valle de México,265,Tlahuac,2023,0,0,0.0,False
+Valle de México,265,Tlahuac,2024,0,0,0.0,False
+Valle de México,266,Tlalnepantla,2019,286,3,78.4,True
+Valle de México,266,Tlalnepantla,2020,285,2,77.9,False
+Valle de México,266,Tlalnepantla,2021,319,4,87.4,True
+Valle de México,266,Tlalnepantla,2022,311,3,85.2,True
+Valle de México,266,Tlalnepantla,2023,277,2,75.9,False
+Valle de México,266,Tlalnepantla,2024,203,1,55.5,False
+Valle de México,267,Tultitlán,2019,0,0,0.0,False
+Valle de México,267,Tultitlán,2020,0,0,0.0,False
+Valle de México,267,Tultitlán,2021,0,0,0.0,False
+Valle de México,267,Tultitlán,2022,0,0,0.0,False
+Valle de México,267,Tultitlán,2023,0,0,0.0,False
+Valle de México,267,Tultitlán,2024,0,0,0.0,False
+Valle de México,268,UAM Iztapalapa,2019,256,2,70.1,False
+Valle de México,268,UAM Iztapalapa,2020,325,3,88.8,True
+Valle de México,268,UAM Iztapalapa,2021,261,1,71.5,False
+Valle de México,268,UAM Iztapalapa,2022,313,4,85.8,True
+Valle de México,268,UAM Iztapalapa,2023,304,3,83.3,True
+Valle de México,268,UAM Iztapalapa,2024,214,2,58.5,False
+Valle de México,269,UAM Xochimilco,2019,235,1,64.4,False
+Valle de México,269,UAM Xochimilco,2020,352,4,96.2,True
+Valle de México,269,UAM Xochimilco,2021,333,4,91.2,True
+Valle de México,269,UAM Xochimilco,2022,339,4,92.9,True
+Valle de México,269,UAM Xochimilco,2023,277,2,75.9,False
+Valle de México,269,UAM Xochimilco,2024,142,1,38.8,False
+Valle de México,270,Villa de las Flores,2019,0,0,0.0,False
+Valle de México,270,Villa de las Flores,2020,0,0,0.0,False
+Valle de México,270,Villa de las Flores,2021,0,0,0.0,False
+Valle de México,270,Villa de las Flores,2022,0,0,0.0,False
+Valle de México,270,Villa de las Flores,2023,0,0,0.0,False
+Valle de México,270,Villa de las Flores,2024,0,0,0.0,False
+Valle de México,271,Xalostoc,2019,306,3,83.8,True
+Valle de México,271,Xalostoc,2020,40,0,10.9,False
+Valle de México,271,Xalostoc,2021,0,0,0.0,False
+Valle de México,271,Xalostoc,2022,0,0,0.0,False
+Valle de México,271,Xalostoc,2023,0,0,0.0,False
+Valle de México,271,Xalostoc,2024,0,0,0.0,False
+Veracruz,447,Cruz Roja Mexicana,2019,0,0,0.0,False
+Veracruz,447,Cruz Roja Mexicana,2020,23,0,6.3,False
+Veracruz,447,Cruz Roja Mexicana,2021,336,4,92.1,True
+Veracruz,447,Cruz Roja Mexicana,2022,358,4,98.1,True
+Veracruz,447,Cruz Roja Mexicana,2023,302,2,82.7,False
+Veracruz,447,Cruz Roja Mexicana,2024,0,0,0.0,False
+Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2019,359,4,98.4,True
+Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2020,354,4,96.7,True
+Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2021,74,1,20.3,False
+Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2022,303,3,83.0,True
+Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2023,60,0,16.4,False
+Xalapa,235,Secretaría de Trabajo y Previsión Social y de Productividad del Estado,2024,0,0,0.0,False
+Zacatecas,490,Atmosférico 1,2019,0,0,0.0,False
+Zacatecas,490,Atmosférico 1,2020,0,0,0.0,False
+Zacatecas,490,Atmosférico 1,2021,0,0,0.0,False
+Zacatecas,490,Atmosférico 1,2022,0,0,0.0,False
+Zacatecas,490,Atmosférico 1,2023,0,0,0.0,False
+Zacatecas,490,Atmosférico 1,2024,0,0,0.0,False
+Zacatepec,135,Tecnológico de Zacatepec,2019,238,2,65.2,False
+Zacatepec,135,Tecnológico de Zacatepec,2020,352,4,96.2,True
+Zacatepec,135,Tecnológico de Zacatepec,2021,319,4,87.4,True
+Zacatepec,135,Tecnológico de Zacatepec,2022,285,2,78.1,False
+Zacatepec,135,Tecnológico de Zacatepec,2023,0,0,0.0,False
+Zacatepec,135,Tecnológico de Zacatepec,2024,0,0,0.0,False
+ZM de Rioverde - Cd Fernández,481,Rioverde,2019,0,0,0.0,False
+ZM de Rioverde - Cd Fernández,481,Rioverde,2020,0,0,0.0,False
+ZM de Rioverde - Cd Fernández,481,Rioverde,2021,0,0,0.0,False
+ZM de Rioverde - Cd Fernández,481,Rioverde,2022,0,0,0.0,False
+ZM de Rioverde - Cd Fernández,481,Rioverde,2023,0,0,0.0,False
+ZM de Rioverde - Cd Fernández,481,Rioverde,2024,0,0,0.0,False
+Zona Metropolitana de Querétaro,408,Carrillo Puerto,2019,0,0,0.0,False
+Zona Metropolitana de Querétaro,408,Carrillo Puerto,2020,0,0,0.0,False
+Zona Metropolitana de Querétaro,408,Carrillo Puerto,2021,0,0,0.0,False
+Zona Metropolitana de Querétaro,408,Carrillo Puerto,2022,0,0,0.0,False
+Zona Metropolitana de Querétaro,408,Carrillo Puerto,2023,0,0,0.0,False
+Zona Metropolitana de Querétaro,408,Carrillo Puerto,2024,0,0,0.0,False
+Zona Metropolitana de Querétaro,450,Corregidora,2019,213,1,58.4,False
+Zona Metropolitana de Querétaro,450,Corregidora,2020,84,1,23.0,False
+Zona Metropolitana de Querétaro,450,Corregidora,2021,244,2,66.8,False
+Zona Metropolitana de Querétaro,450,Corregidora,2022,354,4,97.0,True
+Zona Metropolitana de Querétaro,450,Corregidora,2023,344,4,94.2,True
+Zona Metropolitana de Querétaro,450,Corregidora,2024,356,4,97.3,True
+Zona Metropolitana de Querétaro,460,Epigmenio González,2019,0,0,0.0,False
+Zona Metropolitana de Querétaro,460,Epigmenio González,2020,0,0,0.0,False
+Zona Metropolitana de Querétaro,460,Epigmenio González,2021,184,2,50.4,False
+Zona Metropolitana de Querétaro,460,Epigmenio González,2022,360,4,98.6,True
+Zona Metropolitana de Querétaro,460,Epigmenio González,2023,362,4,99.2,True
+Zona Metropolitana de Querétaro,460,Epigmenio González,2024,359,4,98.1,True
+Zona Metropolitana de Querétaro,169,Félix Osores,2019,354,4,97.0,True
+Zona Metropolitana de Querétaro,169,Félix Osores,2020,246,2,67.2,False
+Zona Metropolitana de Querétaro,169,Félix Osores,2021,318,3,87.1,True
+Zona Metropolitana de Querétaro,169,Félix Osores,2022,308,3,84.4,True
+Zona Metropolitana de Querétaro,169,Félix Osores,2023,0,0,0.0,False
+Zona Metropolitana de Querétaro,169,Félix Osores,2024,279,3,76.2,True
+Zona Metropolitana de Querétaro,454,Josefa Vergara,2019,0,0,0.0,False
+Zona Metropolitana de Querétaro,454,Josefa Vergara,2020,0,0,0.0,False
+Zona Metropolitana de Querétaro,454,Josefa Vergara,2021,184,2,50.4,False
+Zona Metropolitana de Querétaro,454,Josefa Vergara,2022,289,3,79.2,True
+Zona Metropolitana de Querétaro,454,Josefa Vergara,2023,0,0,0.0,False
+Zona Metropolitana de Querétaro,454,Josefa Vergara,2024,0,0,0.0,False
