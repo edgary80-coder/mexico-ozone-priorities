@@ -8,7 +8,8 @@ Steps:
    daily_O3.csv and station_coverage_O3.csv.
 3. Runs sql/02_views.sql: creates the summary views.
 4. Checks that v_ranking matches ranking_O3.csv.
-5. Exports three CSV files for Power BI to data/powerbi/ (city, city_year, station).
+5. Runs sql/04_station_alerts.sql: creates the sensor alert rules and v_station_alerts.
+6. Exports three CSV files for Power BI to data/powerbi/ (city, city_year, station).
 
 Before running: run exceedance_days.py so the CSV files are up to date. stations_geo.csv
 and municipalities_2020.csv come from enrich_catalog.py (it only needs to run once).
@@ -52,10 +53,13 @@ EXPORTS = {
                m.name AS municipality, m.state, s.latitude, s.longitude, s.altitude_m,
                s.coord_warning,
                SUM(CASE WHEN sc.year BETWEEN 2019 AND 2023 THEN sc.is_sufficient END) AS sufficient_years,
-               SUM(CASE WHEN sc.year BETWEEN 2019 AND 2023 THEN sc.valid_days END) AS valid_days
+               SUM(CASE WHEN sc.year BETWEEN 2019 AND 2023 THEN sc.valid_days END) AS valid_days,
+               a.priority AS alert_priority, a.priority_order AS alert_order,
+               a.rules_triggered, a.alert_rules, a.alert_reason
         FROM station s
         LEFT JOIN municipality m ON m.mun_code = s.mun_code
         LEFT JOIN station_coverage sc ON sc.station_id = s.station_id AND sc.pollutant = 'O3'
+        LEFT JOIN v_station_alerts a ON a.station_id = s.station_id
         GROUP BY s.station_id
         ORDER BY s.city_id, s.name""",
 }
@@ -178,6 +182,12 @@ def main():
         print("\nTrend 2019 to 2023:")
         print(pd.read_sql("SELECT city, days_2019, days_2023, change_days, trend "
                           "FROM v_trend ORDER BY rank", con).to_string(index=False))
+        run_sql(con, "04_station_alerts.sql")
+        print("\nStations to check before trusting their data:")
+        print(pd.read_sql("SELECT priority, station, city, jump, drift, frozen, neighbors "
+                          "FROM v_station_alerts WHERE rules_triggered > 0 "
+                          "ORDER BY priority_order, rules_triggered DESC, city", con)
+              .to_string(index=False))
         print()
         export_powerbi(con)
     print(f"\nDatabase ready: {DATABASE}")

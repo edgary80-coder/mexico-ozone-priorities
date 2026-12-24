@@ -2,7 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
   "pageOrder": [
     "where_to_act",
-    "trend_and_coverage"
+    "trend_and_coverage",
+    "stations_to_check"
   ],
-  "activePageName": "where_to_act"
+  "activePageName": "stations_to_check"
 }

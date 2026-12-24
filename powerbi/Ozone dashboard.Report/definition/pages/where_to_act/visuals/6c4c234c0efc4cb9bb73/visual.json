@@ -5,7 +5,7 @@
     "x": 660,
     "y": 186,
     "z": 9000,
-    "height": 488,
+    "height": 470,
     "width": 600
   },
   "visual": {
@@ -154,7 +154,18 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Days per year over the limit, 2019-2023 average (red: worsened, green: improved)'"
+                  "Value": "'Days per year over the limit, 2019-2023 (red: worsened, green: improved, amber: suspect data)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A37'"
+                    }
+                  }
                 }
               }
             }

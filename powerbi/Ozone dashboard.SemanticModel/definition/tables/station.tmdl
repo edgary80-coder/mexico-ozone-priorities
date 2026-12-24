@@ -85,6 +85,40 @@ table station
 		summarizeBy: sum
 		sourceColumn: valid_days
 
+	column alert_priority
+		dataType: string
+		lineageTag: 1027f75d-4c2d-4e24-8965-9f17a99a0163
+		summarizeBy: none
+		sourceColumn: alert_priority
+		sortByColumn: alert_order
+
+	column alert_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3f6d6f9e-e2e5-4ff3-9455-3659f79c5f58
+		summarizeBy: none
+		sourceColumn: alert_order
+
+	column rules_triggered
+		dataType: int64
+		formatString: 0
+		lineageTag: 2904dddd-3b9d-43d1-8ba0-f67e2def5346
+		summarizeBy: sum
+		sourceColumn: rules_triggered
+
+	column alert_rules
+		dataType: string
+		lineageTag: bae1efed-a5c2-4314-ae25-93c1398656d4
+		summarizeBy: none
+		sourceColumn: alert_rules
+
+	column alert_reason
+		dataType: string
+		lineageTag: ccdf0f87-3e5d-4343-a085-cb80e7297681
+		summarizeBy: none
+		sourceColumn: alert_reason
+
 	partition station = m
 		mode: import
 		source =
@@ -92,7 +126,7 @@ table station
 				    Source = Csv.Document(File.Contents(DataFolder & "station.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
 				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
 				    Blanks = Table.TransformColumns(Headers, {}, each if _ = "" then null else _),
-				    Typed = Table.TransformColumnTypes(Blanks, {{"station_id", Int64.Type}, {"code", type text}, {"station", type text}, {"network", type text}, {"city_id", Int64.Type}, {"municipality", type text}, {"state", type text}, {"latitude", type number}, {"longitude", type number}, {"altitude_m", type number}, {"coord_warning", type text}, {"sufficient_years", Int64.Type}, {"valid_days", Int64.Type}}, "en-US")
+				    Typed = Table.TransformColumnTypes(Blanks, {{"station_id", Int64.Type}, {"code", type text}, {"station", type text}, {"network", type text}, {"city_id", Int64.Type}, {"municipality", type text}, {"state", type text}, {"latitude", type number}, {"longitude", type number}, {"altitude_m", type number}, {"coord_warning", type text}, {"sufficient_years", Int64.Type}, {"valid_days", Int64.Type}, {"alert_priority", type text}, {"alert_order", Int64.Type}, {"rules_triggered", Int64.Type}, {"alert_rules", type text}, {"alert_reason", type text}}, "en-US")
 				in
 				    Typed
 

@@ -14,7 +14,7 @@ Power BI cannot connect to SQLite without a separate ODBC driver, so `build_data
 |---|---|---|
 | `city.csv` | city (73) | Map, ranking, suggested action, population |
 | `city_year.csv` | city and year, 2019-2023 (365) | Trend and coverage by year |
-| `station.csv` | station (181) | Station details |
+| `station.csv` | station (181) | Station details and sensor alerts (`alert_priority`, `alert_rules`, `alert_reason`, from `v_station_alerts`) |
 
 The `DataFolder` parameter holds the path of that folder, with the trailing backslash. To change it: **Transform data → Edit parameters**. The project does not store data, so click **Refresh** the first time you open it.
 
@@ -55,7 +55,7 @@ city[city_id]  1 ──── *  station[city_id]
 
 Both relationships are **one to many**, with **single** filter direction, from city to the others.
 
-**Category order.** `city.csv` includes the columns `action_order` and `coverage_order`. `action` is sorted by `action_order`, and `coverage` by `coverage_order`. Do not replace them with DAX calculated columns: if the order column is computed from `action`, Power BI reports a circular dependency.
+**Category order.** `city.csv` includes the columns `action_order` and `coverage_order`. `action` is sorted by `action_order`, `coverage` by `coverage_order`, and `station[alert_priority]` by `alert_order`. Do not replace them with DAX calculated columns: if the order column is computed from `action`, Power BI reports a circular dependency.
 
 ---
 
@@ -126,11 +126,35 @@ DIVIDE ( [City-years with sufficient data], COUNTROWS ( city_year ) )
 
 Stations with sufficient data = SUM ( city_year[sufficient_stations] )
 
+-- 1 when every evaluated station of the city has a high-priority alert, so its trend
+-- rests only on suspect data. Today only Tepeapulco meets it.
+Suspect data =
+VAR evaluated = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] <> "Not evaluated" ) )
+VAR high = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] = "High" ) )
+RETURN IF ( NOT ISBLANK ( high ) && high = evaluated, 1, 0 )
+
 Trend color =
-SWITCH ( SELECTEDVALUE ( city[trend] ),
-    "Worsened", "#C0392B",
-    "Improved", "#2E8B57",
-    "#9E9E9E" )
+IF ( [Suspect data] = 1, "#E0A100",
+    SWITCH ( SELECTEDVALUE ( city[trend] ),
+        "Worsened", "#C0392B",
+        "Improved", "#2E8B57",
+        "#9E9E9E" ) )
+
+Stations evaluated =
+CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] <> "Not evaluated" ) ) + 0
+
+Stations with an alert =
+CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[rules_triggered] > 0 ) ) + 0
+
+High-priority stations =
+CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] = "High" ) ) + 0
+
+Stations not evaluated =
+CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] = "Not evaluated" ) ) + 0
+
+-- Blank when no rule was triggered, so the table only lists stations with an alert.
+Rules triggered =
+CALCULATE ( SUM ( station[rules_triggered] ), KEEPFILTERS ( station[rules_triggered] > 0 ) )
 ```
 
 The population measure is called `Total population` because Power BI does not allow a measure and a column of the same table to share a name, and `city` already has a `population` column.
@@ -148,6 +172,10 @@ With no filters selected:
 | People without complete monitoring | 20,479,332 |
 | Days over the limit (city average), year 2023 | 105 |
 | Days over the limit, typical resident, 2023 | 174 |
+| Stations evaluated | 123 |
+| Stations with an alert | 10 |
+| High-priority stations | 3 |
+| Stations not evaluated | 58 |
 
 If one does not match, the cause is almost always a wrong relationship or a column loaded as text.
 
@@ -165,7 +193,7 @@ If one does not match, the cause is almost always a wrong relationship or a colu
 | Four cards | `Cities with 5 complete years`, `Cities with no sufficient year`, `People without complete monitoring (millions)` (format `0,,.0"M"`, display units: None), `Days over the limit, typical resident, 2023` |
 | City map (scatter chart) | X `longitude`, Y `latitude`, size `Total population`, color `action` |
 | Ranking (bar chart) | `city[city]` by `Days per year over the limit, 2019-2023`, colored with `Trend color` |
-| Footnote | Limits, sufficiency criterion and sources |
+| Footnote | Warning about Tepeapulco, limits, sufficiency criterion and sources |
 
 The map is a scatter chart with fixed axes: it works offline and does not depend on a map service.
 
@@ -179,4 +207,13 @@ The map is a scatter chart with fixed axes: it works offline and does not depend
 | Table "Where to invest in monitoring" | `city`, `coverage`, `People without complete monitoring` (shown as Population) |
 | Change bars | `city[city]` by `Change 2019-2023 (days)`, colored with `Trend color` |
 
-In the ranking and change charts, red means the city got worse between 2019 and 2023, green that it improved, and gray that it stayed stable (a change of less than 10 days).
+In the ranking and change charts, red means the city got worse between 2019 and 2023, green that it improved, gray that it stayed stable (a change of less than 10 days), and amber that its data is suspect.
+
+### Page 3: "Stations to check"
+
+| Visual | Fields |
+|---|---|
+| Slicer (horizontal tiles) | `city[region]` |
+| Four cards | `Stations evaluated`, `Stations with an alert`, `High-priority stations`, `Stations not evaluated` |
+| Table of alerts | `station[alert_priority]`, `station[station]`, `city[city]`, `station[alert_rules]`, `station[alert_reason]`, `Rules triggered` |
+| Text | Hourly review of the three high-priority stations, next step and definition of each rule |

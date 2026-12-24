@@ -24,3 +24,15 @@ WHERE pollutant = 'O3'
 GROUP BY city
 HAVING SUM(is_sufficient) = 0
 ORDER BY valid_days_5_years DESC;
+
+-- 4. Stations to check before trusting their data (rules in 04_station_alerts.sql)
+SELECT priority, station, city, jump, drift, frozen, neighbors, rules_evaluated
+FROM v_station_alerts
+WHERE rules_triggered > 0
+ORDER BY priority_order, rules_triggered DESC, city;
+
+-- 5. How many stations there are by priority
+SELECT priority, COUNT(*) AS stations
+FROM v_station_alerts
+GROUP BY priority, priority_order
+ORDER BY priority_order;

@@ -28,10 +28,12 @@ The Mexican standard [NOM-020-SSA1-2021](https://sidof.segob.gob.mx/notas/docFue
 | Cities with all 5 years complete | 19 of 73 | Only these enter the ranking |
 | Cities with 1 to 4 sufficient years | 26 | 12.8 million residents* |
 | Cities with no sufficient year | 28 | 7.6 million residents* |
-| Days over the limit in 2023, average of the 19 cities | 105 | Down from 120 in 2019 |
+| Days over the limit in 2023, average of the 19 cities | 105 | Down from 120 in 2019† |
 | Days over the limit in 2023, weighted by population | 174 | Up from 164 in 2019 |
 
 \* Population of the municipalities that have a station, not of the whole metropolitan area.
+
+† Without Tepeapulco, whose sensor is suspect, it falls from 120 to 110 (see finding 5).
 
 **Days over the limit** is the percentage of valid days on which a station exceeded any limit, averaged across the city's stations and scaled to a 365-day year.
 
@@ -65,7 +67,9 @@ The Mexican standard [NOM-020-SSA1-2021](https://sidof.segob.gob.mx/notas/docFue
 | 16 | Huichapan | 60 | 142 | 56 | −86 | 47,425 |
 | 17 | León | 54 | 49 | 12 | −37 | 1,721,215 |
 | 18 | San Luis Potosí | 39 | 9 | 84 | +75 | 911,908 |
-| 19 | Tepeapulco | 29 | 133 | 2 | −131 | 56,245 |
+| 19 | Tepeapulco ⚠️ | 29 | 133 | 2 | −131 | 56,245 |
+
+⚠️ Read with caution: Tepeapulco's only sensor probably lost sensitivity between 2020 and 2023, so its drop may not be real (see finding 5).
 
 </details>
 
@@ -74,7 +78,7 @@ The Mexican standard [NOM-020-SSA1-2021](https://sidof.segob.gob.mx/notas/docFue
 
 ### 2. More cities are improving, but the typical resident is worse off
 
-Between 2019 and 2023, 10 cities improved, 6 got worse and 3 stayed stable (a change of less than 10 days). However, three of those that got worse are large: Valle de México, Guadalajara and Puebla. That is why the simple average falls from 120 to 105 days while the population-weighted one rises from 164 to 174.
+Between 2019 and 2023, 10 cities improved (one of them, Tepeapulco, with suspect data), 6 got worse and 3 stayed stable (a change of less than 10 days). However, three of those that got worse are large: Valle de México, Guadalajara and Puebla. That is why the simple average falls from 120 to 105 days while the population-weighted one rises from 164 to 174.
 
 Because the number of stations changes from year to year, I repeated the comparison using only the stations with sufficient data in both 2019 and 2023:
 
@@ -99,7 +103,24 @@ Across the 19 cities, stations exceeded the limit on 60% of days from March to M
 - **18 cities do not have a single valid day of ozone** in the validated data from 2019 to 2023.
 - **Some cities with partial data have very high levels:** Zacatepec (232 to 264 days, 2019–2021), Ocuituco (199 to 216 days, 2020–2021) and Apizaco (162 to 207 days, 2022–2023).
 
+### 5. Ten stations need a check before trusting their data
+
+![Dashboard page 3: stations with an alert, the rules they triggered and the hourly review](images/page3.png)
+
+Four SQL rules look for abrupt jumps, slow drift, frozen values and stations that move against their neighbors. Of the 123 stations with sufficient data, 10 trigger at least one rule and 3 have high priority. The hourly data supports the suspicion in those three:
+
+| Station | What the hourly data shows | Most likely explanation |
+|---|---|---|
+| Centro, Chihuahua | Three stretches of 7 to 18 days in 2022 stuck at 0 to 0.001 ppm, day and night | Equipment or transmission failure |
+| García, Monterrey | From March 3 to October 27, 2021, it read less than half of what its neighbors did, with an abrupt start and end | Calibration or equipment error |
+| Tepeapulco | It went from reading about the same as nearby cities in 2019 to half in spring 2022, and almost caught up by late 2023 | Gradual loss of sensitivity; a real change is still possible |
+
+- **SINAICA marks all these records as valid.** Only each network's maintenance logs can confirm the cause.
+- **The priorities hold.** Without the suspect periods, the other 18 cities keep their rank and Monterrey goes from 110 to 111 days. Tepeapulco would leave the ranking, with only one sufficient year; I keep it with a warning.
+
 ## Recommendations
+
+Spend first on ozone control in Valle de México, Toluca and Guadalajara, and on monitoring in the large cities that still lack a complete record. The eight actions below are split into those two groups.
 
 ### Ozone control
 
@@ -113,11 +134,12 @@ Across the 19 cities, stations exceeded the limit on 60% of days from March to M
 5. **Complete the record of the seven largest cities with partial data:** Tijuana, Mexicali, Mérida, Aguascalientes, Chihuahua, Hermosillo and Saltillo. They add up to 60% of that group's population.
 6. **Give priority to Zacatepec, Ocuituco and Apizaco even though they are small**, because the little that was measured there is very high.
 7. **Have a second station with sufficient data in Tepeji and San Luis Potosí** to confirm the increase before committing to a larger expense.
+8. **Check the 10 flagged stations before using their trends**, starting with Centro (Chihuahua), García (Monterrey) and Tepeapulco. Ask each network for its maintenance and calibration logs.
 
 ## What to look into next
 
 - What explains Guadalajara's jump between 2021 and 2023: emissions, weather or changes in the equipment?
-- Is Tepeapulco's drop real, from 133 days in 2019 to almost zero since 2021? It has a single station; its calibration needs checking.
+- Is Tepeapulco's drop real, from 133 days in 2019 to almost zero since 2021? The hourly data points to the sensor, but only its calibration records can confirm it.
 - How much of the yearly change is due to temperature and solar radiation?
 - Do the priorities change when PM2.5 particles are added? The data is already downloaded, but its coverage is low before 2023.
 
@@ -148,6 +170,7 @@ A year counts for a city if at least one station qualifies. Only cities with all
 - **This does not assess legal compliance.** I apply the final limit to every year so they can be compared, although higher limits were in force before. The standard also looks at the highest value of the year at each site, not at the number of days.
 - **"No data" means no validated ozone in SINAICA.** The station may measure other pollutants or have data that was not validated.
 - **Seven cities in the ranking depend on a single station in all five years**, and San Luis Potosí since 2021, so a change in the equipment can look like a change in the air.
+- **A sensor alert is a suspicion, not a confirmed failure.** The thresholds are my own choice, and the neighbor rule only works in cities with three or more stations.
 - **The analysis describes, it does not explain causes.** It does not include weather, emissions or the cost of the measures.
 - **PM2.5 is still pending.**
 
@@ -172,7 +195,9 @@ A year counts for a city if at least one station qualifies. Only cities with all
 ├── sql/
 │   ├── 01_schema.sql          Tables and legal limits
 │   ├── 02_views.sql           Ranking, trend and coverage
-│   └── 03_queries.sql         Queries that answer the question
+│   ├── 03_queries.sql         Queries that answer the question
+│   ├── 04_station_alerts.sql  Sensor alert rules and priority by station
+│   └── 05_ranking_scenario.sql  Ranking without the suspect periods (optional)
 ├── data/
 │   ├── air_quality.db         SQLite database
 │   ├── powerbi/               CSVs read by the dashboard

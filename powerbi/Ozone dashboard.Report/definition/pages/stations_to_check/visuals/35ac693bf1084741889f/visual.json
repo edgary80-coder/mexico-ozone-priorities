@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "35ac693bf1084741889f",
+  "position": {
+    "x": 20,
+    "y": 650,
+    "z": 29000,
+    "height": 60,
+    "width": 1240
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Jump: a year 1.35 times the previous one, or the reverse. Drift: the same change over 4 years in one direction. Frozen: same daily maximums 5 or more days in a row. Neighbors: 35 points apart from the change of the other stations in its city. Not evaluated: no year with sufficient data. Source: SINAICA (INECC), 2019-2023.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#5F6B7A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

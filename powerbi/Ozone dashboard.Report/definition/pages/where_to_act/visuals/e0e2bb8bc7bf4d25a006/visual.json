@@ -3,9 +3,9 @@
   "name": "e0e2bb8bc7bf4d25a006",
   "position": {
     "x": 20,
-    "y": 680,
+    "y": 660,
     "z": 10000,
-    "height": 34,
+    "height": 56,
     "width": 1240
   },
   "visual": {
@@ -15,6 +15,25 @@
         {
           "properties": {
             "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Tepeapulco: read with caution. ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "Its only sensor probably lost sensitivity between 2020 and 2023, so its drop may not be real.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#1F2A37"
+                    }
+                  }
+                ]
+              },
               {
                 "textRuns": [
                   {

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "7d9d5dffe05d4984a6a4",
+  "position": {
+    "x": 20,
+    "y": 486,
+    "z": 28000,
+    "height": 150,
+    "width": 1240
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "What the hourly data shows for the three high-priority stations",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Centro, Chihuahua: ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "stuck at 0 to 0.001 ppm, day and night, in three stretches of 7 to 18 days in 2022. Most likely an equipment or transmission failure.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "García, Monterrey: ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "read less than half of what its neighbors did from March 3 to October 27, 2021. The 2022 jump is its return to normal.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Tepeapulco: ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "went from similar to nearby cities in 2019 to half in spring 2022, and almost caught up by late 2023. Probably a gradual loss of sensitivity.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Next step: ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "ask each network for its maintenance and calibration logs. Without the suspect periods, the other 18 cities keep their rank.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2A37"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

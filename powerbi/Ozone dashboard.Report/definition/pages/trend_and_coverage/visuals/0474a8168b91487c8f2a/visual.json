@@ -112,6 +112,17 @@
                   "Value": "'Where to invest in monitoring (cities without 5 complete years)'"
                 }
               }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A37'"
+                    }
+                  }
+                }
+              }
             }
           }
         }

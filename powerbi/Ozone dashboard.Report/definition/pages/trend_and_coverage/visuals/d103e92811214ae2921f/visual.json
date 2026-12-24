@@ -141,7 +141,18 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Change in days over the limit, 2019 to 2023'"
+                  "Value": "'Change in days over the limit, 2019 to 2023 (amber: suspect data)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A37'"
+                    }
+                  }
                 }
               }
             }

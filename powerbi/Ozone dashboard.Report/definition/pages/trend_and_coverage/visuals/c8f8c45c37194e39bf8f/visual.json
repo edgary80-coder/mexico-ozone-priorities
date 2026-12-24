@@ -110,6 +110,17 @@
                   "Value": "'Stations with sufficient data by year'"
                 }
               }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A37'"
+                    }
+                  }
+                }
+              }
             }
           }
         }

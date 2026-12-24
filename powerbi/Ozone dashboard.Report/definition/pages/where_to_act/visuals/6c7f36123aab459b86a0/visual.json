@@ -5,7 +5,7 @@
     "x": 20,
     "y": 186,
     "z": 8000,
-    "height": 488,
+    "height": 470,
     "width": 620
   },
   "visual": {
@@ -283,6 +283,17 @@
               "expr": {
                 "Literal": {
                   "Value": "'City map: size = population, color = suggested action'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A37'"
+                    }
+                  }
                 }
               }
             }

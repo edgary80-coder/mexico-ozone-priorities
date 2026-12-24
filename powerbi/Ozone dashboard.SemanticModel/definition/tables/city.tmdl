@@ -23,10 +23,6 @@ table city
 
 		formatStringDefinition = IF ( SELECTEDMEASURE () >= 1000000, "0\,000\,000", IF ( SELECTEDMEASURE () >= 1000, "0\,000", "0" ) )
 
-	measure 'People without complete monitoring (millions)' = [People without complete monitoring] + 0
-		formatString: 0,,.0"M"
-		lineageTag: 9f9c7043-53f1-471f-91b7-185b6b0fb7af
-
 	measure 'Days over the limit' = AVERAGE ( city_year[equivalent_days] )
 		formatString: 0
 		lineageTag: cbf994c6-1c8e-4102-905d-d52b20f2fbc2
@@ -86,11 +82,43 @@ table city
 		lineageTag: 15683b98-3b40-49c5-8668-17d10db1120e
 
 	measure 'Trend color' =
-			SWITCH ( SELECTEDVALUE ( city[trend] ),
-			    "Worsened", "#C0392B",
-			    "Improved", "#2E8B57",
-			    "#9E9E9E" )
+			IF ( [Suspect data] = 1, "#E0A100",
+			    SWITCH ( SELECTEDVALUE ( city[trend] ),
+			        "Worsened", "#C0392B",
+			        "Improved", "#2E8B57",
+			        "#9E9E9E" ) )
 		lineageTag: c467ee19-ee85-4c9b-95ff-bff8c31376fa
+
+	measure 'People without complete monitoring (millions)' = [People without complete monitoring] + 0
+		formatString: 0,,.0"M"
+		lineageTag: 9f9c7043-53f1-471f-91b7-185b6b0fb7af
+
+	measure 'Suspect data' =
+			VAR evaluated = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] <> "Not evaluated" ) )
+			VAR high = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] = "High" ) )
+			RETURN IF ( NOT ISBLANK ( high ) && high = evaluated, 1, 0 )
+		formatString: 0
+		lineageTag: 0be2e85a-b1a7-40de-8b16-f47df03ffc89
+
+	measure 'Stations evaluated' = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] <> "Not evaluated" ) ) + 0
+		formatString: 0
+		lineageTag: 8c120857-3bb6-4b4a-bd98-7b3af2fceb65
+
+	measure 'Stations with an alert' = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[rules_triggered] > 0 ) ) + 0
+		formatString: 0
+		lineageTag: c2af4c94-6011-43eb-8db2-714021469825
+
+	measure 'High-priority stations' = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] = "High" ) ) + 0
+		formatString: 0
+		lineageTag: a3e4b4c9-2d92-41a3-8835-14a8391d6381
+
+	measure 'Stations not evaluated' = CALCULATE ( COUNTROWS ( station ), KEEPFILTERS ( station[alert_priority] = "Not evaluated" ) ) + 0
+		formatString: 0
+		lineageTag: bd1b48e5-edad-42ca-9c37-d2b31bbe760c
+
+	measure 'Rules triggered' = CALCULATE ( SUM ( station[rules_triggered] ), KEEPFILTERS ( station[rules_triggered] > 0 ) )
+		formatString: 0
+		lineageTag: ee63b419-2e6c-46da-b92d-ccdf60737cf5
 
 	column city_id
 		dataType: int64
